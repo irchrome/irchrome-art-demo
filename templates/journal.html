@@ -29,17 +29,37 @@
   {% if section.pages | length > 0 %}
   <div class="journal-list">
     {% for post in section.pages %}
+    {% set read_mins = post.extra.reading_time | default(value=post.reading_time) %}
     <article>
-      <a class="journal-item" href="{{ post.permalink | safe }}">
-        <p class="eyebrow">
-          {% if post.date %}{{ post.date | date(format="%Y-%m-%d") }}{% endif %}
-          {% if post.extra.category %} · {{ post.extra.category }}{% endif %}
-          {% if post.reading_time %} · {{ post.reading_time }} min read{% endif %}
-        </p>
-        <h2 class="journal-item__title">{{ post.title }}</h2>
-        {% if post.description %}
-        <p class="panel__body">{{ post.description }}</p>
+      <a class="journal-item{% if post.extra.thumb %} journal-item--with-thumb{% endif %}" href="{{ post.permalink | safe }}">
+        {% if post.extra.thumb %}
+        <div class="journal-item__thumb">
+          <picture>
+            <source
+              type="image/webp"
+              srcset="{{ get_url(path=post.extra.thumb.webp_sm) }} 720w, {{ get_url(path=post.extra.thumb.webp_md) }} 1200w"
+              sizes="(max-width: 767px) 92vw, 320px">
+            <img
+              src="{{ get_url(path=post.extra.thumb.src_lg) }}"
+              width="{{ post.extra.thumb.width }}"
+              height="{{ post.extra.thumb.height }}"
+              alt="{{ post.extra.thumb.alt }}"
+              {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}
+              decoding="async">
+          </picture>
+        </div>
         {% endif %}
+        <div class="journal-item__body">
+          <p class="eyebrow">
+            {% if post.date %}{{ post.date | date(format="%Y-%m-%d") }}{% endif %}
+            {% if post.extra.category %} · {{ post.extra.category }}{% endif %}
+            {% if read_mins %} · {{ read_mins }} min read{% endif %}
+          </p>
+          <h2 class="journal-item__title">{{ post.title }}</h2>
+          {% if post.description %}
+          <p class="panel__body">{{ post.description }}</p>
+          {% endif %}
+        </div>
       </a>
     </article>
     {% endfor %}

@@ -5,6 +5,13 @@
 {% block og_type %}article{% endblock %}
 {% block og_title %}{{ page.title }} — {{ config.title }}{% endblock %}
 {% block og_description %}{{ page.description | default(value=config.description) }}{% endblock %}
+{% block og_image %}
+  {% if page.extra.thumb %}
+  <meta property="og:image" content="{{ get_url(path=page.extra.thumb.src_lg) }}">
+  {% else %}
+  <meta property="og:image" content="{{ get_url(path=config.extra.hero_image_lg) }}">
+  {% endif %}
+{% endblock %}
 
 {% block structured_data %}
 <script type="application/ld+json">
@@ -24,13 +31,14 @@
 {% endblock %}
 
 {% block content %}
+{% set read_mins = page.extra.reading_time | default(value=page.reading_time) %}
 <article class="container">
   <header class="page-header">
     <p class="eyebrow">
       <a href="{{ get_url(path='field-journal/') }}">Field Journal</a>
       {% if page.date %} · {{ page.date | date(format="%Y-%m-%d") }}{% endif %}
       {% if page.extra.category %} · {{ page.extra.category }}{% endif %}
-      {% if page.reading_time %} · {{ page.reading_time }} min read{% endif %}
+      {% if read_mins %} · {{ read_mins }} min read{% endif %}
     </p>
     <h1 class="page-header__title">{{ page.title }}</h1>
     {% if page.description %}
@@ -38,28 +46,85 @@
     {% endif %}
   </header>
 
-  {% if page.extra.cover %}
-  <figure class="plate" style="margin-bottom: 3rem;">
-    <img
-      src="{{ get_url(path=page.extra.cover.src_lg) }}"
-      {% if page.extra.cover.src_sm %}srcset="{{ get_url(path=page.extra.cover.src_sm) }} 720w, {{ get_url(path=page.extra.cover.src_lg) }} 1600w" sizes="100vw"{% endif %}
-      width="{{ page.extra.cover.width }}"
-      height="{{ page.extra.cover.height }}"
-      alt="{{ page.extra.cover.alt }}"
-      fetchpriority="high"
-      decoding="async">
-    {% if page.extra.cover.caption %}
-    <figcaption class="plate__caption">{{ page.extra.cover.caption }}</figcaption>
-    {% endif %}
-  </figure>
-  {% endif %}
-
   <div class="prose">
-    {{ page.content | safe }}
+    {% if page.extra.blocks %}
+      {% for blk in page.extra.blocks %}
+        {% if blk.type == "h2" %}
+          <h2>{{ blk.text }}</h2>
+        {% elif blk.type == "h3" %}
+          <h3>{{ blk.text }}</h3>
+        {% elif blk.type == "subtitle" %}
+          <p><em>{{ blk.text }}</em></p>
+        {% elif blk.type == "p" %}
+          <p>{{ blk.text }}</p>
+        {% elif blk.type == "quote" %}
+          <blockquote>
+            <p>{{ blk.text }}</p>
+            {% if blk.cite %}<p>{{ blk.cite }}</p>{% endif %}
+          </blockquote>
+        {% elif blk.type == "list" %}
+          <ul>
+            {% for item in blk.items %}
+              <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+        {% elif blk.type == "figure" %}
+          <figure class="about-figure{% if blk.portrait %} about-figure--portrait{% endif %}">
+            <a
+              class="about-figure__link"
+              href="{{ get_url(path=blk.src_lg) }}"
+              data-lightbox="journal"
+              data-alt="{{ blk.alt }}"
+              {% if blk.caption %}data-caption="{{ blk.caption }}"{% endif %}>
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="{{ get_url(path=blk.webp_sm) }} 720w, {{ get_url(path=blk.webp_md) }} 1200w"
+                  sizes="{% if blk.portrait %}(max-width: 767px) 88vw, 480px{% else %}(max-width: 767px) 92vw, 720px{% endif %}">
+                <img
+                  src="{{ get_url(path=blk.src_lg) }}"
+                  width="{{ blk.width }}"
+                  height="{{ blk.height }}"
+                  alt="{{ blk.alt }}"
+                  {% if blk.eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %}
+                  decoding="async">
+              </picture>
+            </a>
+            {% if blk.caption %}
+            <figcaption class="about-figure__caption">{{ blk.caption }}</figcaption>
+            {% endif %}
+          </figure>
+        {% elif blk.type == "callout" %}
+          <aside class="journal-callout">
+            {% if blk.eyebrow %}<p class="eyebrow eyebrow--accent">{{ blk.eyebrow }}</p>{% endif %}
+            {% if blk.heading %}<h2 class="journal-callout__title">{{ blk.heading }}</h2>{% endif %}
+            {% if blk.text %}<p class="journal-callout__body">{{ blk.text }}</p>{% endif %}
+            <div class="journal-callout__actions">
+              {% if blk.internal_path %}
+              <a class="btn btn--primary" href="{{ get_url(path=blk.internal_path) }}">{{ blk.cta_label }}</a>
+              {% endif %}
+              {% if blk.secondary_url %}
+              <a class="btn btn--ghost" href="{{ blk.secondary_url }}" target="_blank" rel="noopener noreferrer">{{ blk.secondary_label }}</a>
+              {% endif %}
+            </div>
+          </aside>
+        {% endif %}
+      {% endfor %}
+    {% else %}
+      {{ page.content | safe }}
+    {% endif %}
   </div>
 
   <nav class="series-nav" aria-label="Article navigation">
     <a class="btn btn--ghost" href="{{ get_url(path='field-journal/') }}">← Back to Field Journal</a>
+    <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
+      {% if page.higher %}
+      <a class="btn btn--ghost" href="{{ page.higher.permalink | safe }}">← {{ page.higher.title }}</a>
+      {% endif %}
+      {% if page.lower %}
+      <a class="btn btn--ghost" href="{{ page.lower.permalink | safe }}">{{ page.lower.title }} →</a>
+      {% endif %}
+    </div>
   </nav>
 </article>
 {% endblock %}

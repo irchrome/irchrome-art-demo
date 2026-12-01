@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -28,45 +28,46 @@
   {% block structured_data %}{% endblock %}
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
 
   {% if config.extra.demo_banner %}
-  <aside class="demo-bar" aria-label="Demo environment notice">
+  <aside class="demo-bar" aria-label="Уведомление о демо-версии">
     <div class="demo-bar__inner">
-      <span>Demo build · Non-indexed preview (noindex, follow)</span>
-      <span>Live site remains at <a href="https://irchrome.art/" rel="noopener noreferrer">irchrome.art</a></span>
+      <span>Демо-сборка (RU) · Не индексируется (noindex, follow)</span>
+      <span>Основной сайт: <a href="{{ config.extra.english_site_url }}" rel="noopener noreferrer">irchrome.art</a> · Текущее зеркало: <a href="https://ru.irchrome.art/" rel="noopener noreferrer">ru.irchrome.art</a></span>
     </div>
   </aside>
   {% endif %}
 
   <header class="site-header">
     <div class="container site-header__bar">
-      <a class="brand" href="{{ get_url(path='/') }}" aria-label="{{ config.title }} — Home">
+      <a class="brand" href="{{ get_url(path='/') }}" aria-label="{{ config.title }} — Главная">
         <span class="brand__mark" aria-hidden="true"></span>
         <span class="brand__name">{{ config.title }}</span>
       </a>
 
-      <nav class="nav-desktop" aria-label="Primary">
+      <nav class="nav-desktop" aria-label="Основная навигация">
         {% set cur = current_path | default(value="") %}
-        <a href="{{ get_url(path='research-archives/') }}"{% if "/research-archives" in cur %} aria-current="page"{% endif %}>Research Archives</a>
-        <a href="{{ get_url(path='field-journal/') }}"{% if "/field-journal" in cur %} aria-current="page"{% endif %}>Field Journal</a>
-        <a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Chronicle ↗</a>
-        <a href="{{ get_url(path='about/') }}"{% if "/about" in cur %} aria-current="page"{% endif %}>About</a>
-        <a href="{{ get_url(path='contacts/') }}"{% if "/contacts" in cur %} aria-current="page"{% endif %}>Contacts</a>
+        <a href="{{ get_url(path='research-archives/') }}"{% if "/research-archives" in cur %} aria-current="page"{% endif %}>Серии</a>
+        <a href="{{ get_url(path='field-journal/') }}"{% if "/field-journal" in cur %} aria-current="page"{% endif %}>Полевой журнал</a>
+        <a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Таймлайн ↗</a>
+        <a href="{{ get_url(path='about/') }}"{% if "/about" in cur %} aria-current="page"{% endif %}>Обо мне</a>
+        <a href="{{ get_url(path='contacts/') }}"{% if "/contacts" in cur %} aria-current="page"{% endif %}>Контакты</a>
       </nav>
 
       <details class="nav-mobile">
-        <summary class="nav-mobile__toggle">Menu</summary>
-        <nav class="nav-mobile__panel" aria-label="Mobile navigation">
+        <summary class="nav-mobile__toggle">Меню</summary>
+        <nav class="nav-mobile__panel" aria-label="Мобильное меню">
           <ul class="nav-mobile__list">
-            <li><a href="{{ get_url(path='/') }}">Home</a></li>
-            <li><a href="{{ get_url(path='research-archives/') }}">Research Archives</a></li>
-            <li><a href="{{ get_url(path='field-journal/') }}">Field Journal</a></li>
-            <li><a href="{{ get_url(path='about/') }}">About</a></li>
-            <li><a href="{{ get_url(path='contacts/') }}">Contacts</a></li>
-            <li class="nav-mobile__sep"><a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Historical Timeline (1910–2025) ↗</a></li>
-            <li><a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Digital Era Timeline ↗</a></li>
-            <li><a href="{{ config.extra.russian_mirror_url }}" target="_blank" rel="noopener noreferrer">Russian Site (Wfolio) ↗</a></li>
+            <li><a href="{{ get_url(path='/') }}">Главная</a></li>
+            <li><a href="{{ get_url(path='research-archives/') }}">Серии</a></li>
+            <li><a href="{{ get_url(path='field-journal/') }}">Полевой журнал</a></li>
+            <li><a href="{{ get_url(path='bibliography/') }}">Библиография</a></li>
+            <li><a href="{{ get_url(path='about/') }}">Обо мне</a></li>
+            <li><a href="{{ get_url(path='contacts/') }}">Контакты</a></li>
+            <li class="nav-mobile__sep"><a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Исторический таймлайн (1910–2026) ↗</a></li>
+            <li><a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Таймлайн цифровой эры ↗</a></li>
+            <li><a href="{{ config.extra.english_site_url }}" target="_blank" rel="noopener noreferrer">English Site (irchrome.art) ↗</a></li>
           </ul>
         </nav>
       </details>
@@ -84,14 +85,15 @@
         <span class="brand__name">{{ config.title }}</span>
       </div>
 
-      <nav class="footer-nav" aria-label="Footer">
-        <a href="{{ get_url(path='research-archives/') }}">Research Archives</a>
-        <a href="{{ get_url(path='field-journal/') }}">Field Journal</a>
-        <a href="{{ get_url(path='about/') }}">About</a>
-        <a href="{{ get_url(path='contacts/') }}">Contacts</a>
-        <a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Historical Timeline ↗</a>
-        <a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Digital Era Timeline ↗</a>
-        <a href="{{ config.extra.russian_mirror_url }}" target="_blank" rel="noopener noreferrer">RU Site (Wfolio) ↗</a>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="{{ get_url(path='research-archives/') }}">Серии</a>
+        <a href="{{ get_url(path='field-journal/') }}">Полевой журнал</a>
+        <a href="{{ get_url(path='bibliography/') }}">Библиография</a>
+        <a href="{{ get_url(path='about/') }}">Обо мне</a>
+        <a href="{{ get_url(path='contacts/') }}">Контакты</a>
+        <a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Исторический таймлайн ↗</a>
+        <a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Таймлайн цифровой эры ↗</a>
+        <a href="{{ config.extra.english_site_url }}" target="_blank" rel="noopener noreferrer">English Site (irchrome.art) ↗</a>
       </nav>
 
       <p class="footer-note">© 2026 {{ config.extra.author_name }} · {{ config.extra.author_location }}</p>

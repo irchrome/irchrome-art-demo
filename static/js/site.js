@@ -28,19 +28,19 @@
 
   var dialog = document.createElement("dialog");
   dialog.className = "lightbox";
-  dialog.setAttribute("aria-label", "Photograph viewer");
+  dialog.setAttribute("aria-label", "Просмотр фотографии");
   dialog.innerHTML =
     '<div class="lightbox__inner">' +
     '  <div class="lightbox__top">' +
     '    <span class="eyebrow" data-lb-counter></span>' +
-    '    <button type="button" class="btn btn--ghost" data-lb-close>Close</button>' +
+    '    <button type="button" class="btn btn--ghost" data-lb-close>Закрыть</button>' +
     "  </div>" +
     '  <div class="lightbox__stage"><img alt="" data-lb-img></div>' +
     '  <div class="lightbox__bottom">' +
     '    <p class="lightbox__caption" data-lb-caption></p>' +
     '    <div class="lightbox__controls">' +
-    '      <button type="button" class="btn btn--ghost" data-lb-prev>Prev</button>' +
-    '      <button type="button" class="btn btn--ghost" data-lb-next>Next</button>' +
+    '      <button type="button" class="btn btn--ghost" data-lb-prev>Назад</button>' +
+    '      <button type="button" class="btn btn--ghost" data-lb-next>Вперёд</button>' +
     "    </div>" +
     "  </div>" +
     "</div>";
@@ -57,7 +57,7 @@
     imgEl.src = a.getAttribute("href");
     imgEl.alt = a.getAttribute("data-alt") || "";
     capEl.textContent = a.getAttribute("data-caption") || a.getAttribute("data-alt") || "";
-    cntEl.textContent = "Plate " + (current + 1) + " / " + links.length;
+    cntEl.textContent = "Кадр " + (current + 1) + " / " + links.length;
   }
 
   links.forEach(function (a, idx) {
@@ -85,4 +85,87 @@
   dialog.addEventListener("click", function (e) {
     if (e.target === dialog) dialog.close();
   });
+})();
+
+/* Progressive enhancement: live search & section filter on /bibliography/.
+   All 194 entries remain fully readable and indexed without JS. */
+(function () {
+  "use strict";
+
+  var root = document.querySelector("[data-bib-root]");
+  if (!root) return;
+
+  var toolbar = root.querySelector("[data-bib-toolbar]");
+  var input = root.querySelector("[data-bib-input]");
+  var resetBtn = root.querySelector("[data-bib-reset]");
+  var statusEl = root.querySelector("[data-bib-status]");
+  var pills = Array.prototype.slice.call(root.querySelectorAll("[data-bib-filter]"));
+  var sections = Array.prototype.slice.call(root.querySelectorAll("[data-bib-section]"));
+  var entries = Array.prototype.slice.call(root.querySelectorAll("[data-bib-entry]"));
+
+  if (!toolbar || !input || !entries.length) return;
+  toolbar.removeAttribute("hidden");
+
+  var activeSection = "all";
+  var total = entries.length;
+
+  function applyFilter() {
+    var q = (input.value || "").trim().toLowerCase();
+    var shown = 0;
+
+    sections.forEach(function (sec) {
+      var secId = sec.getAttribute("data-bib-section");
+      var secMatches = activeSection === "all" || activeSection === secId;
+      var secEntries = Array.prototype.slice.call(sec.querySelectorAll("[data-bib-entry]"));
+      var secVisible = 0;
+
+      secEntries.forEach(function (li) {
+        var textMatch = !q || li.textContent.toLowerCase().indexOf(q) !== -1;
+        var visible = secMatches && textMatch;
+        if (visible) {
+          li.removeAttribute("hidden");
+          secVisible += 1;
+          shown += 1;
+        } else {
+          li.setAttribute("hidden", "");
+        }
+      });
+
+      var countEl = sec.querySelector("[data-bib-sec-count]");
+      if (countEl) countEl.textContent = String(secVisible);
+
+      if (secVisible > 0) {
+        sec.removeAttribute("hidden");
+      } else {
+        sec.setAttribute("hidden", "");
+      }
+    });
+
+    if (statusEl) {
+      statusEl.textContent = "Показано " + shown + " из " + total + " записей";
+    }
+  }
+
+  input.addEventListener("input", applyFilter);
+
+  pills.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      activeSection = btn.getAttribute("data-bib-filter") || "all";
+      pills.forEach(function (p) {
+        p.classList.toggle("is-active", p === btn);
+      });
+      applyFilter();
+    });
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", function () {
+      input.value = "";
+      activeSection = "all";
+      pills.forEach(function (p) {
+        p.classList.toggle("is-active", p.getAttribute("data-bib-filter") === "all");
+      });
+      applyFilter();
+    });
+  }
 })();

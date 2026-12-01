@@ -1,17 +1,17 @@
 +++
-title = "The Cradle of Civilization"
-description = "Three hills where a beginning was excavated, invented, or simply walked away from — Neolithic Çatalhöyük, nine-layered Troy, and Urartian Erebuni."
+title = "Колыбель цивилизации"
+description = "Три холма, на которых начало откопали, придумали заново или просто оставили: неолитический Чатал-Гуюк, девятислойная Троя и урартский Эребуни."
 date = 2025-10-11
 weight = 30
 path = "/research-archives/cradle-of-civilization/"
-aliases = ["/stories/cradle-of-civilization/", "/ircheology-chapter-i/"]
+aliases = ["/stories/cradle-of-civilization/", "/ircheology-chapter-i/", "/kolybel-tsivilizatsii/"]
 
 [extra]
-eyebrow = "Ircheology, Part I"
-location = "Turkey · Armenia"
+eyebrow = "Ирхеология · Часть I"
+location = "Турция · Армения"
 period = "2021–2025"
-technique = "Colour Infrared · 720nm"
-meta_line = "Çatalhöyük · Troy · Erebuni · 2021–2025 · colour infrared · 720nm"
+technique = "Цветное ИК · 720nm"
+meta_line = "Чатал-Гуюк · Троя · Эребуни · 2021–2025 · цветное ИК · 720nm"
 plate_count = 28
 
 [extra.cover]
@@ -20,18 +20,17 @@ webp_md = "media/cradle-of-civilization/01-cradle-catalhoyuk-mound-from-plain-12
 src_lg = "media/cradle-of-civilization/01-cradle-catalhoyuk-mound-from-plain-1600.jpg"
 width = 1600
 height = 779
-alt = "The Cradle of Civilization — catalhoyuk mound from plain"
+alt = "Холм со стороны равнины, крыша северного навеса на фоне грозового неба, силуэты тополей на горизонте."
 
 [[extra.sections]]
-heading = "PART I — Çatalhöyük (Konya Plain, winter 2021/22)"
+heading = "Часть I — Чатал-Гуюк (Конийская равнина, зима 2021/22)"
 paragraphs = [
-  "On the eve of the new year 2022 I went not to celebrate but to investigate. The logic was simple: New Year is a ritual of repetition, and I wanted to see the place where humanity once tried living in a new way. There was also a convenient train from Istanbul to Konya, and a winter ride across the Konya Plain. And so I stood before a twin-humped mound whose name no two people spell the same way twice: Çatalhöyük — literally, the “fork mound.”",
-  "Nine thousand years ago a town stood here, home to several thousand people — before the Flood and before the first pyramids. The word “town” comes with caveats: no streets, no doors, no squares. Houses pressed wall to wall like honeycomb. You entered your home down a ladder through a hole in the roof; you left it across your neighbours’ rooftops. The dead were buried under the floor — right beneath the platforms where the living slept. A family lived above its ancestors, generation after generation. And when a house grew old, it was carefully filled with earth and a new one was built exactly on the outline of the old. Over a thousand-odd years this grew into more than twenty metres of cultural deposit — a town that methodically kept repeating itself.",
-  "In winter the place is empty, without tourists: a caretaker, a reconstructed house, and two vast shelters over the excavations — the southern one from 2003, the northern from 2008. I photographed the mound in colour infrared, squeezing false colour out of the frozen ground.",
-  "The history of Çatalhöyük’s study is a ready-made screenplay whose genre keeps shifting. It opens as an adventure: in 1958 the Briton James Mellaart spots the mound while surveying the plain, digs four seasons in 1961–65 and hands the world sensation after sensation — wall paintings, bull skulls set into interiors, clay figurines. It continues as a crime story: next comes the Dorak affair — Mellaart claims to have seen another hoard in a private house in İzmir, but neither the house nor its owner can ever be traced; suspected of antiquities smuggling, he is banned from the dig, then from the country. The mound falls silent for twenty-eight years. In 1993 the academic saga begins: Ian Hodder unfolds here one of the most meticulous archaeological projects in history — twenty-five seasons, laboratories right on the site, a UNESCO listing in 2012. And the finale is a detective story again: after Mellaart’s death, his London flat yields “tracings” of murals and ancient inscriptions that he had drawn himself. The discoverer of a great site turned out to be its forger as well — and now every publication of his without a field photograph has to be split in two.",
-  "The museumification came out true to the town — distributed in layers. The originals have scattered: I saw only a part of them in the archaeological museum of Konya. I went on to Ankara for the Museum of Anatolian Civilizations — and got a false-positive COVID test instead.",
-  "I rang in 2022 as properly as one can: among excavations under shelters, in a reconstructed house. In a town where a new house was built inside the outline of the old one — and which now itself exists several times over: the original in the ground, a replica beside it, display cases three hundred kilometres away. No Christmas tree, no champagne at midnight — but continuity between generations has never been better kept than here.",
-  "1 · The mound seen from the plain, the North Shelter’s roof against a storm sky, poplar silhouettes on the horizon.2 · From the mound: a stone cairn marker in the foreground, the shelter and a water tower beyond, red infrared fields to the horizon.3 · Inside the North Shelter (2008): a mosaic of mudbrick house walls under a glazed roof, sandbags bracing the excavation.4 · The trench from above: layered house walls, the shelter’s roof panels against the sky.5 · Excavation floor, detail: the round burial platforms cut into the clay — where the dead lay beneath the living.6 · Detail: an oval niche-platform cut into a house wall, sandbags and dry stalks around it.7 · The mound in winter: frost-bitten grass rendered bright red by infrared, the shelter on the horizon.8 · Inside the shelter: the caretaker, a lone figure by the display stand, beneath the roof’s arches and the floor’s burial platforms.9 · The reconstructed house: two oval openings built to the pattern of the roof-entrances residents once climbed down through.10 · The shelter seen across the empty winter plain — no one else here.",
+  "Накануне нового 2022 года я поехал не праздновать, а исследовать. Логика простая: новый год — это ритуал повторения, а я хотел посмотреть, где человечество однажды попробовало жить по-новому. А еще был попутный поезд из Стамбула в Конью, и попутка зимой до Конийской равнины. И вот я у двугорбого холма с именем, которое по-русски не пишется одинаково двумя людьми подряд: Чатал-Гуюк, он же Чатал-Хёюк, буквально — «вилочный холм».",
+  "Девять тысяч лет назад здесь стоял город и жили несколько тысяч человек — до всемирного потопа и до первых пирамид. При слове «город» нужна оговорка: улиц нет, дверей нет, площадей нет. Дома лепились стена к стене, как пчелиные соты. Человек заходил домой по приставной лестнице через дыру в крыше. Из дома он шел по чужим кровлям. Своих мертвецов хоронили под полом — прямо под платформами, на которых спали живые. Семья жила над своими предками, поколение за поколением. А когда дом ветшал, его аккуратно засыпали землей и строили новый точно по контуру старого. За тысячу с лишним лет так наросло больше двадцати метров культурного слоя — город методично повторял сам себя.",
+  "Зимой здесь пусто и нет туристов: смотритель, реконструкция дома и два огромных навеса над раскопами — южный 2003 года и северный 2008-го. Я снимал холм в цветном инфракрасном и выжимал из мерзлой земли ложный цвет.",
+  "История изучения Чатал-Гуюка — готовый сценарий, только жанр меняется по ходу. Начинается как приключение: в 1958 году британец Джеймс Мелларт замечает холм при разведке равнины, в 1961–65 копает четыре сезона и выдаёт миру сенсацию за сенсацией — настенные росписи, бычьи черепа в интерьерах, глиняные фигуры. Продолжается как криминальная хроника: следом всплывает «дело Дорак» — Мелларт заявляет, что видел ещё один клад в частном доме в Измире, но ни дом, ни его хозяйку так и не находят; его подозревают в контрабанде древностей, и Турция запрещает ему раскопки, а потом и въезд в страну. Холм замирает на двадцать восемь лет. В 1993-м начинается академическая сага: Иэн Ходдер разворачивает здесь один из самых дотошных археологических проектов в истории — двадцать пять сезонов, лаборатории прямо на раскопе, в 2012-м — список ЮНЕСКО. А финал — снова детектив: уже после смерти Мелларта в его лондонской квартире находят «прориси» росписей и древних надписей, которые он сделал сам. Первооткрыватель великого памятника оказался и его фальсификатором — и теперь каждую его публикацию без полевого фото приходится делить надвое.",
+  "Музеефикация вышла под стать городу — распределённой по слоям. Подлинники разъехались: я увидел только часть в археологическом музее Коньи. Приехал в Анкару посмотреть на Музей анатолийских цивилизаций, но получил ложно-положительный COVID-тест.",
+  "2022 год я встретил правильнее некуда: с раскопами под навесами в реконструированном доме. В городе, где новый дом строили внутри контура старого и который сам существует в нескольких экземплярах: оригинал в земле, реплика рядом, витрины за триста километров. Никакой ёлки и салатов — но с преемственностью поколений тут всё было и есть в полном порядке, как нигде.",
 ]
 
 [[extra.sections.plates]]
@@ -40,7 +39,8 @@ webp_md = "media/cradle-of-civilization/01-cradle-catalhoyuk-mound-from-plain-12
 src_lg = "media/cradle-of-civilization/01-cradle-catalhoyuk-mound-from-plain-1600.jpg"
 width = 1600
 height = 779
-alt = "The Cradle of Civilization — PART I — Çatalhöyük (Konya Plain, winter 2021/22) — catalhoyuk mound from plain"
+alt = "Холм со стороны равнины, крыша северного навеса на фоне грозового неба, силуэты тополей на горизонте."
+caption = "Холм со стороны равнины, крыша северного навеса на фоне грозового неба, силуэты тополей на горизонте."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/02-cradle-catalhoyuk-cairn-marker-panorama-720.webp"
@@ -48,7 +48,8 @@ webp_md = "media/cradle-of-civilization/02-cradle-catalhoyuk-cairn-marker-panora
 src_lg = "media/cradle-of-civilization/02-cradle-catalhoyuk-cairn-marker-panorama-1600.jpg"
 width = 1600
 height = 759
-alt = "The Cradle of Civilization — PART I — Çatalhöyük (Konya Plain, winter 2021/22) — catalhoyuk cairn marker panorama"
+alt = "С холма: каменная выкладка-маркер на переднем плане, навес и водонапорная башня вдали, красные инфракрасные поля до горизонта."
+caption = "С холма: каменная выкладка-маркер на переднем плане, навес и водонапорная башня вдали, красные инфракрасные поля до горизонта."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/03-cradle-catalhoyuk-shelter-interior-fisheye-720.webp"
@@ -56,7 +57,8 @@ webp_md = "media/cradle-of-civilization/03-cradle-catalhoyuk-shelter-interior-fi
 src_lg = "media/cradle-of-civilization/03-cradle-catalhoyuk-shelter-interior-fisheye-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART I — Çatalhöyük (Konya Plain, winter 2021/22) — catalhoyuk shelter interior fisheye"
+alt = "Внутри северного навеса (2008 г.): мозаика стен мазанковых домов под стеклянной кровлей, мешки с песком укрепляют раскоп."
+caption = "Внутри северного навеса (2008 г.): мозаика стен мазанковых домов под стеклянной кровлей, мешки с песком укрепляют раскоп."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/04-cradle-catalhoyuk-excavation-overhead-720.webp"
@@ -64,7 +66,8 @@ webp_md = "media/cradle-of-civilization/04-cradle-catalhoyuk-excavation-overhead
 src_lg = "media/cradle-of-civilization/04-cradle-catalhoyuk-excavation-overhead-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART I — Çatalhöyük (Konya Plain, winter 2021/22) — catalhoyuk excavation overhead"
+alt = "Раскоп сверху: слоистые стены домов, панели кровли навеса на фоне неба."
+caption = "Раскоп сверху: слоистые стены домов, панели кровли навеса на фоне неба."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/05-cradle-catalhoyuk-burial-platforms-detail-720.webp"
@@ -72,7 +75,8 @@ webp_md = "media/cradle-of-civilization/05-cradle-catalhoyuk-burial-platforms-de
 src_lg = "media/cradle-of-civilization/05-cradle-catalhoyuk-burial-platforms-detail-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART I — Çatalhöyük (Konya Plain, winter 2021/22) — catalhoyuk burial platforms detail"
+alt = "Пол раскопа, деталь: круглые платформы-погребения в глинистой поверхности — там, где мёртвые лежали под живыми."
+caption = "Пол раскопа, деталь: круглые платформы-погребения в глинистой поверхности — там, где мёртвые лежали под живыми."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/06-cradle-catalhoyuk-wall-niche-detail-720.webp"
@@ -80,7 +84,8 @@ webp_md = "media/cradle-of-civilization/06-cradle-catalhoyuk-wall-niche-detail-1
 src_lg = "media/cradle-of-civilization/06-cradle-catalhoyuk-wall-niche-detail-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART I — Çatalhöyük (Konya Plain, winter 2021/22) — catalhoyuk wall niche detail"
+alt = "Деталь: овальная ниша-платформа, врезанная в стену дома, вокруг — мешки с песком и сухие стебли."
+caption = "Деталь: овальная ниша-платформа, врезанная в стену дома, вокруг — мешки с песком и сухие стебли."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/07-cradle-catalhoyuk-frozen-grass-shelter-720.webp"
@@ -88,7 +93,8 @@ webp_md = "media/cradle-of-civilization/07-cradle-catalhoyuk-frozen-grass-shelte
 src_lg = "media/cradle-of-civilization/07-cradle-catalhoyuk-frozen-grass-shelter-1600.jpg"
 width = 1116
 height = 1600
-alt = "The Cradle of Civilization — PART I — Çatalhöyük (Konya Plain, winter 2021/22) — catalhoyuk frozen grass shelter"
+alt = "Холм зимой: подмёрзшая трава в инфракрасном становится ярко-красной, навес — на горизонте."
+caption = "Холм зимой: подмёрзшая трава в инфракрасном становится ярко-красной, навес — на горизонте."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/08-cradle-catalhoyuk-caretaker-arches-720.webp"
@@ -96,7 +102,8 @@ webp_md = "media/cradle-of-civilization/08-cradle-catalhoyuk-caretaker-arches-12
 src_lg = "media/cradle-of-civilization/08-cradle-catalhoyuk-caretaker-arches-1600.jpg"
 width = 1067
 height = 1600
-alt = "The Cradle of Civilization — PART I — Çatalhöyük (Konya Plain, winter 2021/22) — catalhoyuk caretaker arches"
+alt = "Внутри навеса: смотритель, одинокая фигура у стенда, под арками кровли и платформами-погребениями на полу."
+caption = "Внутри навеса: смотритель, одинокая фигура у стенда, под арками кровли и платформами-погребениями на полу."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/09-cradle-catalhoyuk-reconstructed-house-doorways-720.webp"
@@ -104,7 +111,8 @@ webp_md = "media/cradle-of-civilization/09-cradle-catalhoyuk-reconstructed-house
 src_lg = "media/cradle-of-civilization/09-cradle-catalhoyuk-reconstructed-house-doorways-1600.jpg"
 width = 1600
 height = 978
-alt = "The Cradle of Civilization — PART I — Çatalhöyük (Konya Plain, winter 2021/22) — catalhoyuk reconstructed house doorways"
+alt = "Реконструированный дом: два овальных проёма — по образцу тех входов через крышу, через которые спускались жители города."
+caption = "Реконструированный дом: два овальных проёма — по образцу тех входов через крышу, через которые спускались жители города."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/10-cradle-catalhoyuk-empty-winter-plain-720.webp"
@@ -112,19 +120,20 @@ webp_md = "media/cradle-of-civilization/10-cradle-catalhoyuk-empty-winter-plain-
 src_lg = "media/cradle-of-civilization/10-cradle-catalhoyuk-empty-winter-plain-1600.jpg"
 width = 1600
 height = 885
-alt = "The Cradle of Civilization — PART I — Çatalhöyük (Konya Plain, winter 2021/22) — catalhoyuk empty winter plain"
+alt = "Навес через пустую зимнюю равнину — больше никого."
+caption = "Навес через пустую зимнюю равнину — больше никого."
 
 [[extra.sections]]
-heading = "PART II — Troy (Hisarlık, Çanakkale, January 2022)"
+heading = "Часть II — Троя (Гиссарлык, Чанаккале, январь 2022)"
 paragraphs = [
-  "The first thing I ever learned about archaeology was the story of Schliemann’s search for ancient Troy. In my history teacher’s telling it was flawless: a self-taught merchant takes Homer literally, travels to the Turkish hill of Hisarlık with the Iliad in hand — and finds the city the professors had dismissed as a fairy tale. A beautiful story. The trouble is that almost every word of it needs a footnote.",
-  "To begin with, it wasn’t Schliemann who found Troy. He was pointed to Hisarlık by Frank Calvert — a British consul whose family owned part of the hill and had dug it long before the famous guest. What Schliemann brought was not intuition but money, obsession, and methods that would make a modern archaeologist’s blood run cold: he cut a trench through the mound as deep as a five-storey building, demolishing everything that stood between him and “Priam’s city.” Today such people are called looters, and despised.",
-  "And then comes the central irony of this biography. Hisarlık is not a city but a layer cake: nine cities, some fifty building horizons, three and a half thousand years of continuous life. Schliemann was convinced Homer’s Troy lay at the very bottom — and cut straight through the layers of Troy VI and VIIa, the very ones considered Homeric candidates today. The man who found Troy demolished it in passing.",
-  "“Priam’s Treasure” is cut from the same cloth. The gold unearthed in 1873 (by his account under dramatic circumstances, with his wife Sophia carrying the treasure out in her shawl — the account changed from letter to letter) belongs to Troy II, a city a thousand years older than any conceivable Trojan War. Priam could have worn those diadems about as plausibly as Ivan the Terrible could have doom-scrolled his morning feed on an iPhone.",
-  "The treasure’s fate is a history of cultural terrorism. Under the agreement with the Ottomans half the finds were due to Istanbul — Schliemann smuggled everything to Athens, and from there the gold moved to Berlin. In 1945 it left for Moscow in a trophy train and spent half a century officially nonexistent: Russia acknowledged it in 1994, and the Pushkin Museum put it on display in 1996. The remaining Trojan hoards scattered across the world, and a part settled in the Istanbul Archaeological Museum — where the true history of the true Troy is now being reassembled. The hill itself waited for a museum of its own until 2018 — nearly a century and a half after the first blow of the spade.",
-  "Troy keeps multiplying. The Hittite archives know Wilusa — a city the great powers of the Bronze Age corresponded and quarrelled over. In the 1990s Manfred Korfmann proved the existence of a lower city: Troy turned out to be many times larger than the citadel that bears Schliemann’s and his heirs’ name. Rüstem Aslan’s expedition is lifting, right now, from the layer dating to the turn of the twelfth century BCE, clay sling bullets, arrowheads, burnt ruins and hastily buried skeletons. There was certainly a war here. Whether it was the war is a question every generation answers with a Troy of its own.",
-  "And that is the moral my school lessons never contained. There is no Troy — there is a multitude of Troys, and every historian picks their own: Schliemann the golden one, Dörpfeld the sixth, Blegen the seventh-A, the Hittitologists Wilusa, the Turkish ministry of culture the one in the museum with the ticket gate. If you are searching for the city of your dreams, be prepared to demolish a few real ones on the way.",
-  "1 · The fortification wall of Troy VI, its stones leaning under their own age; a lone tree grows from the top.2 · A paved street between the walls — the road every school telling of Troy imagines Schliemann walking, Iliad in hand.3 · View from the excavation cut across the Trojan plain — the scale of a trench that reached the depth of a five-storey building.4 · The Roman Odeon, Troy IX — the latest of nine cities stacked on this hill, seen from above its stone tiers.5 · The Odeon at ground level: its tiers rising behind a wooden viewing platform.6 · A wooden stairway through golden foliage, down to a round tower of the ruins — the same soil that gave up “Priam’s Treasure,” a thousand years too old for Priam.7 · Bare masonry under a stormy sky — the cold, high-contrast register in which this hill kept the memory of a treasure scattered across four capitals.8 · Overview of the excavation: foundations, altar-like structures, viewing platforms — a fraction of a city that turned out many times larger than Schliemann’s citadel.9 · The outer rampart, beyond the citadel walls — the edge of the lower city Manfred Korfmann proved existed only in the 1990s.10 · The excavation under a violet, indecisive sky — no single colour dominates, much like no single Troy does.11 · Closing view: a wall of the ruins against improbably purple trees — the city of dreams every seeker of Troy eventually builds for himself.",
+  "Первым в жизни, что я узнал об археологии, была история поиска Шлиманом древней Трои. В рассказах школьного учителя истории она выглядела безупречно: коммерсант-самоучка верит Гомеру буквально, едет с «Илиадой» в руках на турецкий холм Гиссарлык — и находит город, который профессора считали сказкой. Красивая история. Проблема в том, что почти каждое слово в ней требует сноски.",
+  "Начать с того, что Трою нашёл не Шлиман. На Гиссарлык ему указал Фрэнк Калверт — британский консул, чья семья владела частью холма и копала его задолго до знаменитого гостя. Шлиман принёс не интуицию, а деньги, одержимость и методы, от которых у современного археолога потемнеет в глазах: через холм он прорубил траншею глубиной с пятиэтажный дом, снося всё, что стояло между ним и «городом Приама». Сейчас таких людей называют «чёрными копателями» и презирают.",
+  "А дальше будет главная ирония этой биографии. Гиссарлык — это не город, а слоёный пирог: девять городов, около полусотни строительных горизонтов, три с половиной тысячи лет непрерывной жизни. Шлиман был уверен, что гомеровская Троя лежит в самом основании, — и прошёл насквозь слои Трои VI и VIIa, тех самых, которые сегодня считаются кандидатами в гомеровские. Человек, нашедший Трою, попутно её и снёс.",
+  "«Клад Приама» — из той же оперы. Золото, добытое в 1873 году (по его версии — при драматических обстоятельствах, с женой Софией, выносившей сокровища в шали; версия менялась от письма к письму), принадлежит Трое II — городу на тысячу лет старше любой мыслимой Троянской войны. Приам мог носить эти диадемы с тем же успехом, с каким Иван Грозный мог залипать в утреннюю ленту с айфона.",
+  "Судьба клада — это история культурного терроризма. По договору с османами половина находок причиталась Стамбулу — Шлиман контрабандой вывез всё в Афины, оттуда золото уехало в Берлин. В 1945-м в трофейном вагоне уехало в Москву, где полвека числилось несуществующим: Россия признала его в 1994-м, показали в Пушкинском в 1996-м. Остальные троянские клады разошлись по миру, и часть осела в Стамбульском археологическом музее — там же теперь реконструируется подлинная история подлинной Трои. Сам холм дождался собственного музея только в 2018 году — через сто сорок с лишним лет после первого удара лопатой.",
+  "Троя продолжает умножаться. Хеттские архивы знают Вилусу — город, из-за которого переписывались и ссорились великие державы бронзового века. Манфред Корфманн в девяностых доказал существование нижнего города: Троя оказалась в разы больше цитадели имени Шлимана и его наследников. Экспедиция Рюстема Аслана прямо сейчас достаёт из слоя рубежа XII века до н. э. глиняные ядра для пращи, наконечники стрел, горелые руины и наспех захороненные скелеты. Война здесь точно была. Была ли она той самой — вопрос, на который каждое поколение отвечает собственной Троей.",
+  "В этом и состоит мораль, которой не было в школьных уроках. Трои нет — есть множество Трой, и каждый историк выбирает свою: Шлиман — золотую, Дёрпфельд — шестую, Блеген — седьмую-а, хеттологи — Вилусу.",
+  "А турецкий минкульт — ту, что в музее и со входом по билетам. Ищешь город мечты — будь готов по дороге к нему снести несколько настоящих.",
 ]
 
 [[extra.sections.plates]]
@@ -133,7 +142,8 @@ webp_md = "media/cradle-of-civilization/11-cradle-troy-wall-of-troy-vi-1200.webp
 src_lg = "media/cradle-of-civilization/11-cradle-troy-wall-of-troy-vi-1600.jpg"
 width = 1067
 height = 1600
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy wall of troy vi"
+alt = "Крепостная стена Трои VI, камни которой клонятся под собственным возрастом; на вершине растёт одинокое дерево."
+caption = "Крепостная стена Трои VI, камни которой клонятся под собственным возрастом; на вершине растёт одинокое дерево."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/12-cradle-troy-paved-street-720.webp"
@@ -141,7 +151,8 @@ webp_md = "media/cradle-of-civilization/12-cradle-troy-paved-street-1200.webp"
 src_lg = "media/cradle-of-civilization/12-cradle-troy-paved-street-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy paved street"
+alt = "Мощёная улица между стенами — та самая дорога, по которой в школьных пересказах Шлиман идёт с «Илиадой» в руках."
+caption = "Мощёная улица между стенами — та самая дорога, по которой в школьных пересказах Шлиман идёт с «Илиадой» в руках."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/13-cradle-troy-excavation-cut-plain-720.webp"
@@ -149,7 +160,8 @@ webp_md = "media/cradle-of-civilization/13-cradle-troy-excavation-cut-plain-1200
 src_lg = "media/cradle-of-civilization/13-cradle-troy-excavation-cut-plain-1600.jpg"
 width = 1223
 height = 1600
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy excavation cut plain"
+alt = "Вид со среза раскопа на Троянскую равнину — масштаб траншеи, дошедшей до глубины пятиэтажного дома."
+caption = "Вид со среза раскопа на Троянскую равнину — масштаб траншеи, дошедшей до глубины пятиэтажного дома."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/14-cradle-troy-odeon-from-above-720.webp"
@@ -157,7 +169,8 @@ webp_md = "media/cradle-of-civilization/14-cradle-troy-odeon-from-above-1200.web
 src_lg = "media/cradle-of-civilization/14-cradle-troy-odeon-from-above-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy odeon from above"
+alt = "Одеон, Троя IX — последний из девяти городов на этом холме, вид сверху на каменные ряды."
+caption = "Одеон, Троя IX — последний из девяти городов на этом холме, вид сверху на каменные ряды."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/15-cradle-troy-odeon-ground-level-720.webp"
@@ -165,7 +178,8 @@ webp_md = "media/cradle-of-civilization/15-cradle-troy-odeon-ground-level-1200.w
 src_lg = "media/cradle-of-civilization/15-cradle-troy-odeon-ground-level-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy odeon ground level"
+alt = "Одеон снизу: его ряды поднимаются за деревянным настилом."
+caption = "Одеон снизу: его ряды поднимаются за деревянным настилом."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/16-cradle-troy-golden-stairway-720.webp"
@@ -173,7 +187,8 @@ webp_md = "media/cradle-of-civilization/16-cradle-troy-golden-stairway-1200.webp
 src_lg = "media/cradle-of-civilization/16-cradle-troy-golden-stairway-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy golden stairway"
+alt = "Деревянная лестница сквозь золотую листву — вниз, к круглой башне руин, той самой земле, что отдала «клад Приама», на тысячу лет старше самого Приама."
+caption = "Деревянная лестница сквозь золотую листву — вниз, к круглой башне руин, той самой земле, что отдала «клад Приама», на тысячу лет старше самого Приама."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/17-cradle-troy-stormy-masonry-720.webp"
@@ -181,7 +196,8 @@ webp_md = "media/cradle-of-civilization/17-cradle-troy-stormy-masonry-1200.webp"
 src_lg = "media/cradle-of-civilization/17-cradle-troy-stormy-masonry-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy stormy masonry"
+alt = "Голая кладка под грозовым небом — холодный, контрастный регистр, в котором холм хранил память о кладе, рассеянном по четырём столицам."
+caption = "Голая кладка под грозовым небом — холодный, контрастный регистр, в котором холм хранил память о кладе, рассеянном по четырём столицам."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/18-cradle-troy-excavation-overview-720.webp"
@@ -189,7 +205,8 @@ webp_md = "media/cradle-of-civilization/18-cradle-troy-excavation-overview-1200.
 src_lg = "media/cradle-of-civilization/18-cradle-troy-excavation-overview-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy excavation overview"
+alt = "Общий вид раскопа: фундаменты, алтаревидные структуры, смотровые настилы — лишь часть города, оказавшегося в разы больше цитадели Шлимана."
+caption = "Общий вид раскопа: фундаменты, алтаревидные структуры, смотровые настилы — лишь часть города, оказавшегося в разы больше цитадели Шлимана."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/19-cradle-troy-outer-rampart-720.webp"
@@ -197,7 +214,8 @@ webp_md = "media/cradle-of-civilization/19-cradle-troy-outer-rampart-1200.webp"
 src_lg = "media/cradle-of-civilization/19-cradle-troy-outer-rampart-1600.jpg"
 width = 1600
 height = 1290
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy outer rampart"
+alt = "Внешний вал за пределами стен цитадели — граница нижнего города, существование которого Манфред Корфманн доказал только в девяностых."
+caption = "Внешний вал за пределами стен цитадели — граница нижнего города, существование которого Манфред Корфманн доказал только в девяностых."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/20-cradle-troy-violet-sky-excavation-720.webp"
@@ -205,7 +223,8 @@ webp_md = "media/cradle-of-civilization/20-cradle-troy-violet-sky-excavation-120
 src_lg = "media/cradle-of-civilization/20-cradle-troy-violet-sky-excavation-1600.jpg"
 width = 1112
 height = 1600
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy violet sky excavation"
+alt = "Раскоп под фиолетовым, нерешительным небом — ни один цвет не берёт верх, как и ни одна из Трой."
+caption = "Раскоп под фиолетовым, нерешительным небом — ни один цвет не берёт верх, как и ни одна из Трой."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/21-cradle-troy-purple-ruins-finale-720.webp"
@@ -213,19 +232,19 @@ webp_md = "media/cradle-of-civilization/21-cradle-troy-purple-ruins-finale-1200.
 src_lg = "media/cradle-of-civilization/21-cradle-troy-purple-ruins-finale-1600.jpg"
 width = 1071
 height = 1600
-alt = "The Cradle of Civilization — PART II — Troy (Hisarlık, Çanakkale, January 2022) — troy purple ruins finale"
+alt = "Финальный вид: стена руин на фоне невероятно пурпурных деревьев — город мечты, который в итоге строит для себя каждый искатель Трои."
+caption = "Финальный вид: стена руин на фоне невероятно пурпурных деревьев — город мечты, который в итоге строит для себя каждый искатель Трои."
 
 [[extra.sections]]
-heading = "PART III — Erebuni (Arin-Berd, Yerevan, October 2025)"
+heading = "Часть III — Эребуни (Арин-Берд, Ереван, октябрь 2025)"
 paragraphs = [
-  "In October 2025 I climbed the hill of Arin-Berd on the edge of Yerevan, where the fortress of Erebuni has stood since 782 BC — one of the few places on Earth with a birthday chiselled in stone. I shot it at 720 nanometres, and this time I decided not to be the narrator. The chronology of Urartu’s last kings is a tangle even by the standards of ancient history: the king-lists argue with each other, the dates drift by half a century, and the man I am handing the floor to cannot be named with any certainty. So let him speak nameless. And if he loses count of the years — be lenient: the academic literature loses count in exactly the same places.",
-  "My ancestor Argishti, son of Menua, built this fortress and had it proclaimed in stone: by the greatness of the god Haldi, for the might of the land of Biainili and for the terror of its enemies. “The land was deserted,” says the inscription, “mighty deeds I accomplished here.” The land was not deserted: there were people on it, and the people had objections. But the objections found no room on the stone. Every fortress begins as an advertisement — ours was simply carved to last.",
-  "I know this hill the way you know the house you grew up in. The temple of Haldi with its painted walls — the god was owed a share of every campaign, and he collected. The granaries — they swallowed the harvest of the whole Ararat plain and paid it back out in rations. Stone below, mudbrick above. And the water. Our masons cut pipes from tufa and basalt, tenon into socket, pipe into pipe, and the water walked into the citadel on its own — downhill from the springs, needing no slave and no wheel. A stone pipe is heavy, crude work; in Egypt they do the same thing in clay, and lighter. Clay breaks. Ours I would give another thousand years.",
-  "Then the accounts stopped balancing. Not the grain accounts — those always balanced; the accounts of years and borders. My predecessors lost battles I would rather not enumerate; the scribes are confused about which of us reigned when, and I have decided not to help them. One thing matters: the order was mine. The garrison leaves. There was no siege under these walls. Nothing was breached. We walked out of the fortress through its own gate, in marching order, and the gate did not even need repairing after us. The new capital was appointed: Teishebaini, the next hill over — newer walls, bigger storerooms. Everything that could be carried, we carried. What could not be carried — the walls, the water, the name — we left where it stood.",
-  "I remember every stone — not out of tenderness: those stones were my charge. Going down the hill, I did not look back. A king is required to know a manoeuvre from a farewell; the whole trick is that the column must not see the difference. I knew I would not return. The fortress built for the terror of enemies fell to no enemy at all. It simply stayed standing — full of water and empty of us.",
-  "About the manoeuvre he was right; about “never” he was wrong — though he had no way to check. The fall of Urartu happened elsewhere: Teishebaini, where the column went, was stormed and burned. Erebuni, surrendered without a fight, was the one that survived: the Persians patched the walls and lived in the fortress for about another century and a half — the satrap of the new province sat where the kings of Biainili had once been received. Then they left too. Around 330 BC, as Alexander was taking the Persian empire apart, somebody buried a clay jar at the foot of the citadel — three crumpled rhytons, a horse, a bull’s head, a horseman — and never came back for it. After that, twenty-three centuries of silence.",
-  "The stone water-line was never repeated after Urartu: the Hellenistic world switched to lighter materials, and the basalt pipes with their tenon-and-socket joints stayed in the ground — they are in the museum now. The hill itself kept its silence until the middle of the twentieth century, when stones with cuneiform turned up — about the founding of the city and the building of a granary; the excavations began with those, and the jar with the rhytons was found in 1968 by construction workers. The name outlived everyone: Erebuni became Yerevan. The fortress that surrendered without a fight is now a city of a million-plus — and it counts its birthdays from Argishti’s stones.",
-  "1 · Approaching Arin-Berd: a modern equestrian monument at the site entrance, horses’ heads catching what light there is.2 · Where the masonry changes: rough, untouched stone gives way to the even blocks of twentieth-century reconstruction.3 · The reconstructed inner courtyard, three doorways in the wall — a figure at the far one gives the scale of what stood here.4 · Stone bases in the courtyard floor — the granaries once returned the Ararat plain’s whole harvest here, ration by ration.5 · A doorway in the fortress wall, looking out along the stone path to the city beyond — the view of a man walking out and not looking back.6 · A plant grown through the seam of the wall — twenty-three centuries of silence, measured in root and stone.7 · Closing view: the fortress wall in the foreground, modern Yerevan rising on the hill beyond — the name that outlived the crown it was built for.",
+  "В октябре 2025-го я поднялся на холм Арин-Берд на окраине Еревана — здесь с 782 года до нашей эры стоит крепость Эребуни, одно из немногих мест на земле, у которого день рождения высечен в камне. Снимал на 720 нанометрах, а рассказчиком в этот раз решил не быть. Хронология последних царей Урарту — путаница даже по меркам древней истории: списки царей спорят между собой, даты гуляют в пределах полувека, и человека, которому я передаю слово, наверняка не назовёшь по имени. Пусть говорит безымянным. А если он собьётся в счёте лет — не судите строго: в научной литературе сбиваются точно так же.",
+  "Мой предок Аргишти, сын Менуа, построил эту крепость и велел объявить об этом в камне: величием бога Халди, для могущества страны Биайни и для устрашения вражеской страны. «Земля была пустынной, — сказано в надписи, — могучие дела я тут совершил». Земля не была пустынной: на ней жили люди, и у людей были возражения. Но возражениям места на камне не нашлось. Всякая крепость начинается с рекламы — наша просто высечена на века.",
+  "Я знаю этот холм, как знают дом, в котором выросли. Храм Халди с расписными стенами — богу причиталась доля с каждого похода, и он её получал. Зернохранилища — они глотали урожай всей Араратской долины и возвращали его пайками. Внизу камень, выше сырцовый кирпич. И вода. Наши мастера тесали трубы из туфа и базальта, шип входил во втулку, труба в трубу, и вода сама шла в цитадель от источников — под уклон, без раба и без колеса. Каменная труба — тяжёлая, грубая работа, в Египте то же самое делают из глины и легче. Глина бьётся. Нашим я дал бы ещё тысячу лет.",
+  "А потом перестали сходиться счета. Не зерновые — те сходились всегда; счета лет и границ. Мои предшественники проигрывали битвы, которые мне не хочется перечислять; писцы путаются, кто из нас когда правил, и я решил им не помогать. Важно одно: приказ отдал я. Гарнизон уходит. Под этими стенами не было осады. Никто ничего не проломил. Мы вышли из крепости через её собственные ворота, походной колонной, и ворота после нас даже не пришлось чинить. Новой столицей назначен Тейшебаини — соседний холм: стены новее, кладовые больше. Всё, что можно унести, мы унесли. Что унести нельзя — стены, воду, имя — оставили на месте.",
+  "Я помню каждый камень — не из нежности: за эти камни я отвечал. Спускаясь с холма, я не оглядывался. Царь обязан отличать манёвр от прощания; вся хитрость в том, чтобы колонна этой разницы не увидела. Я знал, что не вернусь. Крепость, поставленная для устрашения врагов, не досталась ни одному врагу. Она просто осталась стоять — полная воды и пустая от нас.",
+  "Насчёт манёвра он был прав, насчёт «навсегда» — ошибся, хотя проверить эту ошибку ему было нечем. Падение Урарту случилось в другом месте: Тейшебаини, куда ушла колонна, взяли штурмом и сожгли. Эребуни, сданный без боя, уцелел: персы подлатали стены и прожили в крепости ещё около полутора веков — наместник новой провинции сидел там, где прежде принимали царей Биайни. Потом ушли и они. Около 330 года до нашей эры, когда Александр разбирал персидскую державу на части, кто-то зарыл у подножия цитадели кувшин с тремя смятыми ритонами — конь, голова быка, всадник — и не вернулся за ним. Дальше — двадцать три века тишины.",
+  "Каменный водопровод после Урарту никто не повторил: эллинистический мир перешёл на материалы полегче, а базальтовые трубы со втулкой и шипом остались лежать в земле — теперь они в музее. Сам холм молчал до середины двадцатого века, пока не нашлись камни с клинописью — об основании города и постройке зернохранилища; с них начались раскопки, а клад с ритонами в 1968-м и вовсе нашли строители. Имя пережило всех: Эребуни стало Ереваном. Крепость, сдавшаяся без боя, — сегодня город в миллион с лишним жителей, и свои дни рождения он отсчитывает от камней Аргишти.",
 ]
 
 [[extra.sections.plates]]
@@ -234,7 +253,8 @@ webp_md = "media/cradle-of-civilization/22-cradle-erebuni-entrance-statues-1200.
 src_lg = "media/cradle-of-civilization/22-cradle-erebuni-entrance-statues-1600.jpg"
 width = 1600
 height = 1164
-alt = "The Cradle of Civilization — PART III — Erebuni (Arin-Berd, Yerevan, October 2025) — erebuni entrance statues"
+alt = "Подход к Арин-Берду: современная конная скульптурная группа у входа, головы коней ловят скудный свет."
+caption = "Подход к Арин-Берду: современная конная скульптурная группа у входа, головы коней ловят скудный свет."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/23-cradle-erebuni-masonry-stitch-720.webp"
@@ -242,7 +262,8 @@ webp_md = "media/cradle-of-civilization/23-cradle-erebuni-masonry-stitch-1200.we
 src_lg = "media/cradle-of-civilization/23-cradle-erebuni-masonry-stitch-1600.jpg"
 width = 1067
 height = 1600
-alt = "The Cradle of Civilization — PART III — Erebuni (Arin-Berd, Yerevan, October 2025) — erebuni masonry stitch"
+alt = "Место, где меняется кладка: грубый нетронутый камень сменяется ровными блоками реконструкции XX века."
+caption = "Место, где меняется кладка: грубый нетронутый камень сменяется ровными блоками реконструкции XX века."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/24-cradle-erebuni-courtyard-doorways-720.webp"
@@ -250,7 +271,8 @@ webp_md = "media/cradle-of-civilization/24-cradle-erebuni-courtyard-doorways-120
 src_lg = "media/cradle-of-civilization/24-cradle-erebuni-courtyard-doorways-1600.jpg"
 width = 1600
 height = 759
-alt = "The Cradle of Civilization — PART III — Erebuni (Arin-Berd, Yerevan, October 2025) — erebuni courtyard doorways"
+alt = "Реконструированный внутренний двор, три дверных проёма в стене — фигура у дальнего даёт масштаб того, что здесь стояло."
+caption = "Реконструированный внутренний двор, три дверных проёма в стене — фигура у дальнего даёт масштаб того, что здесь стояло."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/25-cradle-erebuni-courtyard-querns-720.webp"
@@ -258,7 +280,8 @@ webp_md = "media/cradle-of-civilization/25-cradle-erebuni-courtyard-querns-1200.
 src_lg = "media/cradle-of-civilization/25-cradle-erebuni-courtyard-querns-1600.jpg"
 width = 1600
 height = 1073
-alt = "The Cradle of Civilization — PART III — Erebuni (Arin-Berd, Yerevan, October 2025) — erebuni courtyard querns"
+alt = "Каменные базы на полу двора — здесь зернохранилища возвращали урожай всей Араратской долины, паёк за пайком."
+caption = "Каменные базы на полу двора — здесь зернохранилища возвращали урожай всей Араратской долины, паёк за пайком."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/26-cradle-erebuni-doorway-outward-720.webp"
@@ -266,7 +289,8 @@ webp_md = "media/cradle-of-civilization/26-cradle-erebuni-doorway-outward-1200.w
 src_lg = "media/cradle-of-civilization/26-cradle-erebuni-doorway-outward-1600.jpg"
 width = 1067
 height = 1600
-alt = "The Cradle of Civilization — PART III — Erebuni (Arin-Berd, Yerevan, October 2025) — erebuni doorway outward"
+alt = "Проём в крепостной стене, вид наружу вдоль каменной дорожки к городу за оградой — взгляд того, кто уходит и не оглядывается."
+caption = "Проём в крепостной стене, вид наружу вдоль каменной дорожки к городу за оградой — взгляд того, кто уходит и не оглядывается."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/27-cradle-erebuni-plant-in-wall-720.webp"
@@ -274,7 +298,8 @@ webp_md = "media/cradle-of-civilization/27-cradle-erebuni-plant-in-wall-1200.web
 src_lg = "media/cradle-of-civilization/27-cradle-erebuni-plant-in-wall-1600.jpg"
 width = 1600
 height = 1067
-alt = "The Cradle of Civilization — PART III — Erebuni (Arin-Berd, Yerevan, October 2025) — erebuni plant in wall"
+alt = "Растение, проросшее в шве кладки, — двадцать три века тишины, отмеренные корнем и камнем."
+caption = "Растение, проросшее в шве кладки, — двадцать три века тишины, отмеренные корнем и камнем."
 
 [[extra.sections.plates]]
 webp_sm = "media/cradle-of-civilization/28-cradle-erebuni-wall-and-yerevan-finale-720.webp"
@@ -282,5 +307,7 @@ webp_md = "media/cradle-of-civilization/28-cradle-erebuni-wall-and-yerevan-final
 src_lg = "media/cradle-of-civilization/28-cradle-erebuni-wall-and-yerevan-finale-1600.jpg"
 width = 1600
 height = 759
-alt = "The Cradle of Civilization — PART III — Erebuni (Arin-Berd, Yerevan, October 2025) — erebuni wall and yerevan finale"
+alt = "Финальный вид: крепостная стена на переднем плане, за ней — современный Ереван на холме; имя пережило корону, ради которой её выстроили."
+caption = "Финальный вид: крепостная стена на переднем плане, за ней — современный Ереван на холме; имя пережило корону, ради которой её выстроили."
+
 +++

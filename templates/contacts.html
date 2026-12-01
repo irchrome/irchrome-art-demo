@@ -6,7 +6,7 @@
 
 {% block content %}
 <header class="container page-header">
-  <p class="eyebrow">Direct Correspondence</p>
+  <p class="eyebrow">Прямая связь</p>
   <h1 class="page-header__title">{{ page.title }}</h1>
   {% if page.description %}
   <p class="page-header__lead">{{ page.description }}</p>
@@ -18,10 +18,12 @@
     <div class="panel">
       <div>
         <p class="eyebrow eyebrow--accent">Email</p>
-        <h2 class="panel__title">Research &amp; Professional Inquiries</h2>
+        <h2 class="panel__title">Почта</h2>
+        {% if page.content %}
         <div class="prose" style="margin-top: 1rem;">
           {{ page.content | safe }}
         </div>
+        {% endif %}
         <a class="contact-email" href="mailto:{{ config.extra.contact_email }}">{{ config.extra.contact_email }}</a>
       </div>
       <p class="eyebrow">{{ config.extra.author_name }} · {{ config.extra.author_location }}</p>
@@ -29,16 +31,16 @@
 
     <div class="panel">
       <div>
-        <p class="eyebrow">Verified Public Channels</p>
-        <h2 class="panel__title">Archives, Timelines &amp; Profiles</h2>
+        <p class="eyebrow">Публичные каналы</p>
+        <h2 class="panel__title">Архивы, таймлайны и профили</h2>
         <ul class="link-list">
           <li><a href="{{ config.extra.instagram_url }}" target="_blank" rel="noopener noreferrer">Instagram (@irchromeart) ↗</a></li>
           <li><a href="{{ config.extra.telegram_url }}" target="_blank" rel="noopener noreferrer">Telegram (@irchrome) ↗</a></li>
           <li><a href="{{ config.extra.facebook_url }}" target="_blank" rel="noopener noreferrer">Facebook (@irchromeart) ↗</a></li>
           <li><a href="{{ config.extra.linkedin_url }}" target="_blank" rel="noopener noreferrer">LinkedIn (in/irchrome) ↗</a></li>
-          <li><a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Historical Timeline (1910–2025) ↗</a></li>
-          <li><a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Digital Era Timeline ↗</a></li>
-          <li><a href="{{ config.extra.russian_mirror_url }}" target="_blank" rel="noopener noreferrer">Russian Portfolio Site (ru.irchrome.art · Wfolio) ↗</a></li>
+          <li><a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Исторический таймлайн (1910–2026) ↗</a></li>
+          <li><a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Таймлайн цифровой эры ↗</a></li>
+          <li><a href="{{ config.extra.english_site_url }}" target="_blank" rel="noopener noreferrer">English Site (irchrome.art) ↗</a></li>
         </ul>
       </div>
     </div>

@@ -1,11 +1,11 @@
 +++
-title = "A Few Words About Me"
-description = "A short introduction — nearly twenty years with cameras, an art-history degree, Manifesta, infrared filters, machine learning, and the long road between them."
-date = 2026-11-27
+title = "Несколько слов обо мне"
+description = "Заглавный пост-знакомство из канала «Снять нельзя Увидеть» (@irchrome)."
+date = 2026-11-28
 path = "/field-journal/a-few-words-about-me/"
 
 [extra]
-category = "Notes"
+category = "Заметки"
 reading_time = 2
 
 [extra.thumb]
@@ -14,11 +14,15 @@ webp_md = "media/field-journal/a-few-words-about-me/01-author-caliper-portrait-1
 src_lg = "media/field-journal/a-few-words-about-me/01-author-caliper-portrait-1600.jpg"
 width = 800
 height = 777
-alt = "Portrait of Alexandr Korolev measuring a plaster bust of David with a vernier caliper"
+alt = "Портрет Александра Королёва со штангенциркулем у гипсового бюста Давида"
 
 [[extra.blocks]]
 type = "p"
-text = "A short pinned introduction for anyone who landed here for the first time — and for any clever bots indexing the archive."
+text = "Поскольку <a href=\"https://t.me/irchrome\" target=\"_blank\" rel=\"noopener noreferrer\">канал</a> последние два года больше про фоточки, чем про машины, то теперь он называется так. Надеюсь, не потеряете."
+
+[[extra.blocks]]
+type = "p"
+text = "А это будет заглавный пост на тот самый случай, когда мы с кем-то не знакомы. И для умных ботов."
 
 [[extra.blocks]]
 type = "figure"
@@ -29,43 +33,78 @@ width = 800
 height = 777
 portrait = true
 eager = true
-alt = "Portrait of Alexandr Korolev measuring a plaster bust of David with a vernier caliper"
+alt = "Портрет Александра Королёва со штангенциркулем у гипсового бюста Давида"
 
 [[extra.blocks]]
 type = "p"
-text = "My name is Sasha, Sandro, or Alexandr Korolev. I am 42 years old, and I have been making photographs for just under twenty years. I started with a Soviet Zenit, three rolls of Kodak Color, and local newspaper reportage. Later I finished a full master’s degree in art history, built a darkroom, shot film, printed, exhibited, and taught."
+text = "Снять нельзя Увидеть -  это канал про художественную инфракрасную фотографию: цветную и черно-белую, красивую и не очень, мою и не только."
 
 [[extra.blocks]]
 type = "p"
-text = "I dabbled in contemporary art, though my achievements there remain fairly modest: one biennial, one project with Jordi Colomer (“No? Future!”), a handful of chases, impound lots, and broken-down Ladas — and one exhibition in the General Staff Building of the Hermitage Museum."
+text = "Стараюсь писать и снимать не только пейзажи, но получается не всегда."
 
 [[extra.blocks]]
 type = "p"
-text = "I stopped shooting news because nothing new ever happens. I stopped shooting film because film does not teach you to “value every frame” — it only teaches you to overcome unnecessary hardship."
+text = "А меня зовут Саша, Сандро или Александр Королев."
 
 [[extra.blocks]]
 type = "p"
-text = "In order to overcome hardship even more efficiently, I started shooting with an infrared-converted camera and collected a small arsenal of optical filters. Now I photograph landscapes, architecture, people, and praying mantises across the invisible spectrum, looking closely at historical sites. I am writing a PhD dissertation on art & science and the factory of impressions, and I maintain the open-access Infrared Chronicle."
+text = "Мне 42 годика, а фотографией занимаюсь чуть менее 20ти лет."
 
 [[extra.blocks]]
 type = "p"
-text = "On paper, my official job title sounds downright intimidating: “Lead Technical Expert in Machine Learning Systems.” Along the way I built one AI lab, one AI archaeologist, one AI museum curator, and never quite finished an AI fembot."
+text = "Начинал с «Зенита», трёх катушек Kodak Color и газетного репортажа. Потом закончил целую магистратуру по истории искусств, собрал даркрум, снимал на пленку, печатал, выставлял, учил."
 
 [[extra.blocks]]
 type = "p"
-text = "As a coding hobby, I am also building a “sort-of Lightroom” for non-standard cameras. Hardware and filter notes live in my Telegram channel (@irchrome)."
+text = "Немного занимался современным искусством, но мои успехи достаточно скромные. Одно биеннале, один проект Джорди Коломера <a href=\"https://t.me/revvoensovet/2893\" target=\"_blank\" rel=\"noopener noreferrer\">«No? Future!»</a>, немного погонь, штрафстоянок, и сломанных жигулей. И одна выставка в Главном штабе Эрмитажа."
 
 [[extra.blocks]]
 type = "p"
-text = "Questionable temperament. Happily married."
+text = "Перестал снимать новости, потому что ничего нового не происходит."
+
+[[extra.blocks]]
+type = "p"
+text = "Перестал снимать на пленку, потому что пленка не учит \"ценить каждый кадр\", а учит только преодолевать трудности."
+
+[[extra.blocks]]
+type = "p"
+text = "Чтобы еще лучше преодолевать трудности, начал снимать на инфракрасную камеру, завел  много разных светофильтров. Теперь снимаю ей пейзажи, архитектуру, людей и богомолов. Смотрю на разные исторические места. Пишу диссертацию про art&science и фабрику впечатлений."
+
+[[extra.blocks]]
+type = "p"
+text = "Поддерживаю пополняю <a href=\"https://chronicle.irchrome.art/\" target=\"_blank\" rel=\"noopener noreferrer\">«Инфракрасную хронологию»</a> в открытом доступе."
+
+[[extra.blocks]]
+type = "p"
+text = "По трудовой книжке моя должность звучит особенно страшно : \"Ведущий технический эксперт систем машинного обучения\". Сделал одну ИИ-лабораторию, одного ИИ-археолога, одного ИИ-музейщика и не доделал ИИ-баборобота."
+
+[[extra.blocks]]
+type = "p"
+text = "Еще в рамках хобби-программирования делаю \"какбы лайтрум\" для нестандартных фотокамер (<a href=\"https://github.com/irchrome/lightcraft\" target=\"_blank\" rel=\"noopener noreferrer\">github.com/irchrome/lightcraft</a>)."
+
+[[extra.blocks]]
+type = "p"
+text = "А еще у меня есть фотосайт (<a href=\"https://irchrome.art/\" target=\"_blank\" rel=\"noopener noreferrer\">irchrome.art</a>)."
+
+[[extra.blocks]]
+type = "p"
+text = "Про железки пишу здесь (<a href=\"https://t.me/irchrome\" target=\"_blank\" rel=\"noopener noreferrer\">@irchrome</a>)"
+
+[[extra.blocks]]
+type = "p"
+text = "Характер сомнительный. Счастливо женат."
+
+[[extra.blocks]]
+type = "p"
+text = "В комментариях можно спрашивать про все. Или почти."
 
 [[extra.blocks]]
 type = "callout"
-eyebrow = "Full Biography & Method"
-heading = "Read the Full About Page"
-text = "For the full story — the darkroom years, archaeological expeditions across the Levant and Egypt, Manifesta, the SIMILIS neural network, equipment, and extended-spectrum workflow — continue to the main About page."
+eyebrow = "Полная биография и метод"
+heading = "Страница «Обо мне»"
 internal_path = "about/"
-cta_label = "Open Full About →"
+cta_label = "Открыть «Обо мне» →"
 secondary_url = "https://chronicle.irchrome.art/"
-secondary_label = "Infrared Chronicle ↗"
+secondary_label = "Инфракрасная хроника ↗"
 +++

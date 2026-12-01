@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} — {{ config.title }}{% endblock %}
+{% block description %}{{ page.description | default(value=config.description) }}{% endblock %}
+{% block og_title %}{{ page.title }} — {{ config.title }}{% endblock %}
+{% block og_description %}{{ page.description | default(value=config.description) }}{% endblock %}
+
+{% block structured_data %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "{{ page.title }} — Инфракрасная фотография (1800–2026)",
+  "description": "{{ page.description | default(value=config.description) }}",
+  "url": "{{ page.permalink | safe }}",
+  "inLanguage": "ru",
+  "dateModified": "{{ page.extra.updated | default(value='2026-11-28') }}",
+  "about": "Инфракрасная фотография",
+  "author": {
+    "@type": "Person",
+    "name": "{{ config.extra.author_name }}",
+    "url": "{{ get_url(path='about/') }}"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "{{ config.title }}",
+    "url": "{{ get_url(path='/') }}"
+  }
+}
+</script>
+{% endblock %}
+
+{% block content %}
+<article class="container bib-page" data-bib-root>
+  <header class="page-header">
+    <p class="eyebrow eyebrow--accent">Исследовательский аппарат · 1800–2026</p>
+    <h1 class="page-header__title">{{ page.title }}</h1>
+    {% if page.description %}
+    <p class="page-header__lead">{{ page.description }}</p>
+    {% endif %}
+
+    <div class="series-meta-bar">
+      <span>{{ page.extra.entry_count }} записей (B-001–B-194)</span>
+      <span>Дата среза: {{ page.extra.updated }}</span>
+      <span>{{ page.extra.standards }}</span>
+    </div>
+
+    <div class="bib-actions">
+      <a class="btn btn--primary" href="{{ get_url(path=page.extra.ru_download) }}" download>Скачать список по ГОСТ (.txt) ↓</a>
+      <a class="btn btn--ghost" href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Хроника I (1910–2026) ↗</a>
+      <a class="btn btn--ghost" href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Хроника II (Цифровая эра) ↗</a>
+    </div>
+  </header>
+
+  <section class="panel bib-standards" aria-label="Стандарт оформления">
+    <div>
+      <p class="eyebrow">Стандарт оформления</p>
+      <h2 class="panel__title">Четыре стандарта ГОСТ · Библиографический аппарат</h2>
+      <div class="prose" style="margin-top: 1rem; max-width: 78ch;">
+        <p>
+          Библиографические описания составлены по <strong>ГОСТ Р 7.0.100–2018</strong> (описание), <strong>ГОСТ Р 7.0.80–2023</strong> (заголовок записи) и <strong>ГОСТ Р 7.0.12–2011</strong> (сокращения на русском языке; для латиницы — в согласовании с ГОСТ 7.11–2004). Правила использования списка для внутритекстовых, подстрочных и затекстовых ссылок по <strong>ГОСТ Р 7.0.5–2008</strong> приведены в конце страницы.
+        </p>
+        <p>
+          База составления: таймлайны главы 1 (<code>IR_Timeline.md</code> v2.1, 419 событий) и главы 2 (<code>IR_Timeline_ch2.md</code> v0.1.8, 284 события). Полная текстовая версия (<code>B-001</code>–<code>B-194</code>) доступна для скачивания в формате <code>.txt</code> по кнопке выше.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <nav class="bib-toc" aria-label="Содержание библиографии">
+    <p class="eyebrow">Содержание</p>
+    <ul class="bib-toc__list">
+      <li><a href="#sec-1">1. Истоки и научный метод ИК-фотографии (1800–1939)</a></li>
+      <li><a href="#sec-2">2. Военная технология, наука, медицина и советская школа (1940–1991)</a></li>
+      <li><a href="#sec-3">3. Художественная плёночная ИК-фотография, фотокниги и каталоги (1969–2020)</a></li>
+      <li><a href="#sec-4">4. Цифровая трансформация, руководства и сообщества (1993–2026)</a></li>
+      <li><a href="#sec-5">5. Современная физика, консервация, вычислительная фотография и ИИ (2006–2026)</a></li>
+      <li><a href="#sec-6">6. Теория фотографии, визуальные исследования, источниковедение и эстетика ИИ</a></li>
+      <li><a href="#citation-guide">7. Памятка по оформлению ссылок (ГОСТ Р 7.0.5–2008)</a></li>
+    </ul>
+  </nav>
+
+  <section class="bib-toolbar" aria-label="Поиск и фильтр по библиографии" hidden data-bib-toolbar>
+    <div class="bib-search">
+      <label class="eyebrow" for="bib-query">Поиск (автор, название, год, DOI, B-ID или метка ch1/ch2)</label>
+      <div class="bib-search__row">
+        <input id="bib-query" class="bib-search__input" type="search" placeholder="Например: Вуд, Соловьёв, Aerochrome, 1957, B-041, ch2-" autocomplete="off" data-bib-input>
+        <button type="button" class="btn btn--ghost" data-bib-reset>Сбросить</button>
+      </div>
+    </div>
+    <div class="bib-pills" role="group" aria-label="Фильтр по разделу">
+      <button type="button" class="bib-pill is-active" data-bib-filter="all">Все ({{ page.extra.entry_count }})</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-1">1 · 1800–1939</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-2">2 · 1940–1991</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-3">3 · Плёнка и арт</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-4">4 · Цифра</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-5">5 · Наука и ИИ</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-6">6 · Теория</button>
+    </div>
+    <p class="eyebrow bib-status" aria-live="polite" data-bib-status>Показано {{ page.extra.entry_count }} из {{ page.extra.entry_count }} записей</p>
+  </section>
+
+  <div class="bib-body">
+    {{ page.content | safe }}
+  </div>
+</article>
+{% endblock %}

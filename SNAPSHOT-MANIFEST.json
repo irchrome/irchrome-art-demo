@@ -1,10 +1,11 @@
 {
   "source_repo": "irchrome/irchrome-art",
-  "source_subdir": "site-zola",
-  "source_commit_sha": "a91b1e50a5c86ea8ea1dbde0a76c177a9f764ddb",
+  "source_subdir": "site-zola-ru",
+  "target": "demo",
+  "source_commit_sha": "a92c785cbfe808cc1c92240cebc669e3ff7f3de4",
   "source_dirty_at_export": false,
   "zola_version": "0.23.6",
-  "file_count": 627,
-  "total_mib": 166.77,
-  "snapshot_sha256": "41d1f295474c2e9d19f503bc4ce99a158a2d08167f156c3a800c9b3e97b2fb23"
+  "file_count": 634,
+  "total_mib": 167.78,
+  "snapshot_sha256": "c75ba92a65ff9e7c7b620231e8d5b5919e49fa6ebc521defdf672330e002ebbe"
 }

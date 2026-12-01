@@ -1,17 +1,17 @@
 +++
-title = "Road to Damascus"
-description = "Beirut to Damascus, 2023 — Levantine heritage read in infrared, between what survived and what was destroyed on camera."
+title = "Дорога в Дамаск"
+description = "Бейрут, Сидон, Баальбек, Маалюля, Хомс, Пальмира, Босра и Дамаск — маршрут марта 2023 года в расширенном спектре 590 и 720 нм. Инфракрасная серия о дороге, на которой меняется зрение."
 date = 2023-03-19
 weight = 10
 path = "/research-archives/road-to-damascus/"
-aliases = ["/stories/road-to-damascus/"]
+aliases = ["/stories/road-to-damascus/", "/doroga-v-damask/"]
 
 [extra]
-eyebrow = "Series I"
-location = "Lebanon · Syria"
-period = "March 2023"
+eyebrow = "Серия I"
+location = "Ливан · Сирия"
+period = "Март 2023"
 technique = "590nm · 720nm · IR Chrome"
-meta_line = "Lebanon · Syria · 2023 · 590nm · 720nm · IR Chrome"
+meta_line = "Бейрут · Сидон · Баальбек · Млита · Маалюля · Хомс · Пальмира · Босра · Дамаск · 2023 · 590nm · 720nm"
 plate_count = 39
 
 [extra.cover]
@@ -20,13 +20,10 @@ webp_md = "media/road-to-damascus/01-rtd-beirut-port-memorial-1200.webp"
 src_lg = "media/road-to-damascus/01-rtd-beirut-port-memorial-1600.jpg"
 width = 1600
 height = 1241
-alt = "Road to Damascus — beirut port memorial"
+alt = "Дорога в Дамаск — Бейрут, порт"
 
 [[extra.sections]]
-heading = "Plate I · Beirut, the port"
-paragraphs = [
-  "A figure welded from steel twisted by the 2020 blast. · B&W",
-]
+heading = "Часть I · Бейрут, порт"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/01-rtd-beirut-port-memorial-720.webp"
@@ -34,13 +31,10 @@ webp_md = "media/road-to-damascus/01-rtd-beirut-port-memorial-1200.webp"
 src_lg = "media/road-to-damascus/01-rtd-beirut-port-memorial-1600.jpg"
 width = 1600
 height = 1241
-alt = "Road to Damascus — Plate I · Beirut, the port — beirut port memorial"
+alt = "Дорога в Дамаск — Часть I · Бейрут, порт — кадр 1"
 
 [[extra.sections]]
-heading = "Plate II · Beirut, downtown"
-paragraphs = [
-  "Cranes, billboards and open excavation over a city half-rebuilt. · 590nm",
-]
+heading = "Часть II · Бейрут, центр"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/02-rtd-beirut-downtown-aqueduct-skyline-720.webp"
@@ -48,7 +42,7 @@ webp_md = "media/road-to-damascus/02-rtd-beirut-downtown-aqueduct-skyline-1200.w
 src_lg = "media/road-to-damascus/02-rtd-beirut-downtown-aqueduct-skyline-1600.jpg"
 width = 1067
 height = 1600
-alt = "Road to Damascus — Plate II · Beirut, downtown — beirut downtown aqueduct skyline"
+alt = "Дорога в Дамаск — Часть II · Бейрут, центр — кадр 2"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/03-rtd-beirut-downtown-ruin-silhouettes-720.webp"
@@ -56,7 +50,7 @@ webp_md = "media/road-to-damascus/03-rtd-beirut-downtown-ruin-silhouettes-1200.w
 src_lg = "media/road-to-damascus/03-rtd-beirut-downtown-ruin-silhouettes-1600.jpg"
 width = 1600
 height = 780
-alt = "Road to Damascus — Plate II · Beirut, downtown — beirut downtown ruin silhouettes"
+alt = "Дорога в Дамаск — Часть II · Бейрут, центр — кадр 3"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/04-rtd-beirut-downtown-cross-and-minarets-720.webp"
@@ -64,7 +58,7 @@ webp_md = "media/road-to-damascus/04-rtd-beirut-downtown-cross-and-minarets-1200
 src_lg = "media/road-to-damascus/04-rtd-beirut-downtown-cross-and-minarets-1600.jpg"
 width = 1600
 height = 1280
-alt = "Road to Damascus — Plate II · Beirut, downtown — beirut downtown cross and minarets"
+alt = "Дорога в Дамаск — Часть II · Бейрут, центр — кадр 4"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/05-rtd-beirut-downtown-revolution-wall-720.webp"
@@ -72,13 +66,10 @@ webp_md = "media/road-to-damascus/05-rtd-beirut-downtown-revolution-wall-1200.we
 src_lg = "media/road-to-damascus/05-rtd-beirut-downtown-revolution-wall-1600.jpg"
 width = 1600
 height = 1280
-alt = "Road to Damascus — Plate II · Beirut, downtown — beirut downtown revolution wall"
+alt = "Дорога в Дамаск — Часть II · Бейрут, центр — кадр 5"
 
 [[extra.sections]]
-heading = "Plate III · Beirut, National Museum"
-paragraphs = [
-  "The anthropomorphic sarcophagi, saved in concrete on the front line. · IR",
-]
+heading = "Часть III · Бейрут, Национальный музей"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/06-rtd-beirut-museum-atrium-720.webp"
@@ -86,7 +77,7 @@ webp_md = "media/road-to-damascus/06-rtd-beirut-museum-atrium-1200.webp"
 src_lg = "media/road-to-damascus/06-rtd-beirut-museum-atrium-1600.jpg"
 width = 1600
 height = 1181
-alt = "Road to Damascus — Plate III · Beirut, National Museum — beirut museum atrium"
+alt = "Дорога в Дамаск — Часть III · Бейрут, Национальный музей — кадр 6"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/07-rtd-beirut-museum-mirrored-sarcophagi-720.webp"
@@ -94,7 +85,7 @@ webp_md = "media/road-to-damascus/07-rtd-beirut-museum-mirrored-sarcophagi-1200.
 src_lg = "media/road-to-damascus/07-rtd-beirut-museum-mirrored-sarcophagi-1600.jpg"
 width = 1600
 height = 1600
-alt = "Road to Damascus — Plate III · Beirut, National Museum — beirut museum mirrored sarcophagi"
+alt = "Дорога в Дамаск — Часть III · Бейрут, Национальный музей — кадр 7"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/08-rtd-beirut-museum-sarcophagi-diptych-720.webp"
@@ -102,13 +93,10 @@ webp_md = "media/road-to-damascus/08-rtd-beirut-museum-sarcophagi-diptych-1200.w
 src_lg = "media/road-to-damascus/08-rtd-beirut-museum-sarcophagi-diptych-1600.jpg"
 width = 1600
 height = 1423
-alt = "Road to Damascus — Plate III · Beirut, National Museum — beirut museum sarcophagi diptych"
+alt = "Дорога в Дамаск — Часть III · Бейрут, Национальный музей — кадр 8"
 
 [[extra.sections]]
-heading = "Plate IV · Sidon, the Sea Castle"
-paragraphs = [
-  "A causeway built of reused antiquity; the eternal repair crew at work. · 720nm",
-]
+heading = "Часть IV · Сидон, Морской замок"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/09-rtd-sidon-castle-gate-passage-720.webp"
@@ -116,7 +104,7 @@ webp_md = "media/road-to-damascus/09-rtd-sidon-castle-gate-passage-1200.webp"
 src_lg = "media/road-to-damascus/09-rtd-sidon-castle-gate-passage-1600.jpg"
 width = 1600
 height = 1192
-alt = "Road to Damascus — Plate IV · Sidon, the Sea Castle — sidon castle gate passage"
+alt = "Дорога в Дамаск — Часть IV · Сидон, Морской замок — кадр 9"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/10-rtd-sidon-castle-causeway-workers-720.webp"
@@ -124,7 +112,7 @@ webp_md = "media/road-to-damascus/10-rtd-sidon-castle-causeway-workers-1200.webp
 src_lg = "media/road-to-damascus/10-rtd-sidon-castle-causeway-workers-1600.jpg"
 width = 1067
 height = 1600
-alt = "Road to Damascus — Plate IV · Sidon, the Sea Castle — sidon castle causeway workers"
+alt = "Дорога в Дамаск — Часть IV · Сидон, Морской замок — кадр 10"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/11-rtd-sidon-castle-hall-interior-720.webp"
@@ -132,7 +120,7 @@ webp_md = "media/road-to-damascus/11-rtd-sidon-castle-hall-interior-1200.webp"
 src_lg = "media/road-to-damascus/11-rtd-sidon-castle-hall-interior-1600.jpg"
 width = 1600
 height = 1067
-alt = "Road to Damascus — Plate IV · Sidon, the Sea Castle — sidon castle hall interior"
+alt = "Дорога в Дамаск — Часть IV · Сидон, Морской замок — кадр 11"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/12-rtd-sidon-castle-dome-light-720.webp"
@@ -140,13 +128,10 @@ webp_md = "media/road-to-damascus/12-rtd-sidon-castle-dome-light-1200.webp"
 src_lg = "media/road-to-damascus/12-rtd-sidon-castle-dome-light-1600.jpg"
 width = 1067
 height = 1600
-alt = "Road to Damascus — Plate IV · Sidon, the Sea Castle — sidon castle dome light"
+alt = "Дорога в Дамаск — Часть IV · Сидон, Морской замок — кадр 12"
 
 [[extra.sections]]
-heading = "Plate V · Sidon (Saida)"
-paragraphs = [
-  "The fish market that gives the city its name. · 590nm",
-]
+heading = "Часть V · Сидон (Сайда)"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/13-rtd-sidon-market-street-scene-720.webp"
@@ -154,7 +139,7 @@ webp_md = "media/road-to-damascus/13-rtd-sidon-market-street-scene-1200.webp"
 src_lg = "media/road-to-damascus/13-rtd-sidon-market-street-scene-1600.jpg"
 width = 1600
 height = 1280
-alt = "Road to Damascus — Plate V · Sidon (Saida) — sidon market street scene"
+alt = "Дорога в Дамаск — Часть V · Сидон (Сайда) — кадр 13"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/14-rtd-sidon-fish-market-stall-720.webp"
@@ -162,13 +147,10 @@ webp_md = "media/road-to-damascus/14-rtd-sidon-fish-market-stall-1200.webp"
 src_lg = "media/road-to-damascus/14-rtd-sidon-fish-market-stall-1600.jpg"
 width = 1600
 height = 1280
-alt = "Road to Damascus — Plate V · Sidon (Saida) — sidon fish market stall"
+alt = "Дорога в Дамаск — Часть V · Сидон (Сайда) — кадр 14"
 
 [[extra.sections]]
-heading = "Plate VI · Baalbek"
-paragraphs = [
-  "The temple colonnade; blocks too large for antiquity to scale. · 590nm",
-]
+heading = "Часть VI · Баальбек"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/15-rtd-baalbek-columns-framed-720.webp"
@@ -176,7 +158,7 @@ webp_md = "media/road-to-damascus/15-rtd-baalbek-columns-framed-1200.webp"
 src_lg = "media/road-to-damascus/15-rtd-baalbek-columns-framed-1600.jpg"
 width = 1199
 height = 1600
-alt = "Road to Damascus — Plate VI · Baalbek — baalbek columns framed"
+alt = "Дорога в Дамаск — Часть VI · Баальбек — кадр 15"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/16-rtd-baalbek-columns-figure-scale-720.webp"
@@ -184,7 +166,7 @@ webp_md = "media/road-to-damascus/16-rtd-baalbek-columns-figure-scale-1200.webp"
 src_lg = "media/road-to-damascus/16-rtd-baalbek-columns-figure-scale-1600.jpg"
 width = 1600
 height = 1254
-alt = "Road to Damascus — Plate VI · Baalbek — baalbek columns figure scale"
+alt = "Дорога в Дамаск — Часть VI · Баальбек — кадр 16"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/17-rtd-baalbek-hotel-palmyra-interior-720.webp"
@@ -192,13 +174,10 @@ webp_md = "media/road-to-damascus/17-rtd-baalbek-hotel-palmyra-interior-1200.web
 src_lg = "media/road-to-damascus/17-rtd-baalbek-hotel-palmyra-interior-1600.jpg"
 width = 1600
 height = 1145
-alt = "Road to Damascus — Plate VI · Baalbek — baalbek hotel palmyra interior"
+alt = "Дорога в Дамаск — Часть VI · Баальбек — кадр 17"
 
 [[extra.sections]]
-heading = "Plate VII · Mount Lebanon"
-paragraphs = [
-  "A roadside war memorial, then storm light over the terraced highlands. · IR Chrome",
-]
+heading = "Часть VII · Горный Ливан"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/18-rtd-mount-lebanon-war-memorial-720.webp"
@@ -206,7 +185,7 @@ webp_md = "media/road-to-damascus/18-rtd-mount-lebanon-war-memorial-1200.webp"
 src_lg = "media/road-to-damascus/18-rtd-mount-lebanon-war-memorial-1600.jpg"
 width = 1600
 height = 1042
-alt = "Road to Damascus — Plate VII · Mount Lebanon — mount lebanon war memorial"
+alt = "Дорога в Дамаск — Часть VII · Горный Ливан — кадр 18"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/19-rtd-mount-lebanon-storm-panorama-720.webp"
@@ -214,13 +193,10 @@ webp_md = "media/road-to-damascus/19-rtd-mount-lebanon-storm-panorama-1200.webp"
 src_lg = "media/road-to-damascus/19-rtd-mount-lebanon-storm-panorama-1600.jpg"
 width = 1600
 height = 780
-alt = "Road to Damascus — Plate VII · Mount Lebanon — mount lebanon storm panorama"
+alt = "Дорога в Дамаск — Часть VII · Горный Ливан — кадр 19"
 
 [[extra.sections]]
-heading = "Plate VIII · Maaloula"
-paragraphs = [
-  "A burnt-out car among the ruins of the Aramaic town. · IR",
-]
+heading = "Часть VIII · Маалюля"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/20-rtd-maaloula-town-panorama-720.webp"
@@ -228,7 +204,7 @@ webp_md = "media/road-to-damascus/20-rtd-maaloula-town-panorama-1200.webp"
 src_lg = "media/road-to-damascus/20-rtd-maaloula-town-panorama-1600.jpg"
 width = 1600
 height = 1067
-alt = "Road to Damascus — Plate VIII · Maaloula — maaloula town panorama"
+alt = "Дорога в Дамаск — Часть VIII · Маалюля — кадр 20"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/21-rtd-maaloula-ruined-facade-signage-720.webp"
@@ -236,7 +212,7 @@ webp_md = "media/road-to-damascus/21-rtd-maaloula-ruined-facade-signage-1200.web
 src_lg = "media/road-to-damascus/21-rtd-maaloula-ruined-facade-signage-1600.jpg"
 width = 1600
 height = 1067
-alt = "Road to Damascus — Plate VIII · Maaloula — maaloula ruined facade signage"
+alt = "Дорога в Дамаск — Часть VIII · Маалюля — кадр 21"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/22-rtd-maaloula-burnt-car-ruins-720.webp"
@@ -244,13 +220,10 @@ webp_md = "media/road-to-damascus/22-rtd-maaloula-burnt-car-ruins-1200.webp"
 src_lg = "media/road-to-damascus/22-rtd-maaloula-burnt-car-ruins-1600.jpg"
 width = 1600
 height = 1599
-alt = "Road to Damascus — Plate VIII · Maaloula — maaloula burnt car ruins"
+alt = "Дорога в Дамаск — Часть VIII · Маалюля — кадр 22"
 
 [[extra.sections]]
-heading = "Plate IX · Homs"
-paragraphs = [
-  "Apartment blocks after three years and three days of siege. · IR",
-]
+heading = "Часть IX · Хомс"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/23-rtd-homs-apartment-blocks-720.webp"
@@ -258,7 +231,7 @@ webp_md = "media/road-to-damascus/23-rtd-homs-apartment-blocks-1200.webp"
 src_lg = "media/road-to-damascus/23-rtd-homs-apartment-blocks-1600.jpg"
 width = 1600
 height = 905
-alt = "Road to Damascus — Plate IX · Homs — homs apartment blocks"
+alt = "Дорога в Дамаск — Часть IX · Хомс — кадр 23"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/24-rtd-homs-man-amid-ruins-720.webp"
@@ -266,7 +239,7 @@ webp_md = "media/road-to-damascus/24-rtd-homs-man-amid-ruins-1200.webp"
 src_lg = "media/road-to-damascus/24-rtd-homs-man-amid-ruins-1600.jpg"
 width = 1600
 height = 1067
-alt = "Road to Damascus — Plate IX · Homs — homs man amid ruins"
+alt = "Дорога в Дамаск — Часть IX · Хомс — кадр 24"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/25-rtd-homs-motorcyclist-blur-720.webp"
@@ -274,13 +247,10 @@ webp_md = "media/road-to-damascus/25-rtd-homs-motorcyclist-blur-1200.webp"
 src_lg = "media/road-to-damascus/25-rtd-homs-motorcyclist-blur-1600.jpg"
 width = 1600
 height = 1371
-alt = "Road to Damascus — Plate IX · Homs — homs motorcyclist blur"
+alt = "Дорога в Дамаск — Часть IX · Хомс — кадр 25"
 
 [[extra.sections]]
-heading = "Plate X · Palmyra"
-paragraphs = [
-  "The colonnade and the monumental gate of the sanctuary. · 590nm",
-]
+heading = "Часть X · Пальмира"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/26-rtd-palmyra-colonnade-street-720.webp"
@@ -288,7 +258,7 @@ webp_md = "media/road-to-damascus/26-rtd-palmyra-colonnade-street-1200.webp"
 src_lg = "media/road-to-damascus/26-rtd-palmyra-colonnade-street-1600.jpg"
 width = 1600
 height = 1112
-alt = "Road to Damascus — Plate X · Palmyra — palmyra colonnade street"
+alt = "Дорога в Дамаск — Часть X · Пальмира — кадр 26"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/27-rtd-palmyra-monumental-portal-720.webp"
@@ -296,7 +266,7 @@ webp_md = "media/road-to-damascus/27-rtd-palmyra-monumental-portal-1200.webp"
 src_lg = "media/road-to-damascus/27-rtd-palmyra-monumental-portal-1600.jpg"
 width = 1600
 height = 1167
-alt = "Road to Damascus — Plate X · Palmyra — palmyra monumental portal"
+alt = "Дорога в Дамаск — Часть X · Пальмира — кадр 27"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/28-rtd-palmyra-carved-portals-detail-720.webp"
@@ -304,7 +274,7 @@ webp_md = "media/road-to-damascus/28-rtd-palmyra-carved-portals-detail-1200.webp
 src_lg = "media/road-to-damascus/28-rtd-palmyra-carved-portals-detail-1600.jpg"
 width = 1067
 height = 1600
-alt = "Road to Damascus — Plate X · Palmyra — palmyra carved portals detail"
+alt = "Дорога в Дамаск — Часть X · Пальмира — кадр 28"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/29-rtd-palmyra-carved-frieze-detail-720.webp"
@@ -312,13 +282,10 @@ webp_md = "media/road-to-damascus/29-rtd-palmyra-carved-frieze-detail-1200.webp"
 src_lg = "media/road-to-damascus/29-rtd-palmyra-carved-frieze-detail-1600.jpg"
 width = 1600
 height = 780
-alt = "Road to Damascus — Plate X · Palmyra — palmyra carved frieze detail"
+alt = "Дорога в Дамаск — Часть X · Пальмира — кадр 29"
 
 [[extra.sections]]
-heading = "Plate XI · Palmyra, the museum"
-paragraphs = [
-  "The doorway and the mural of Khaled al-Asaad, the archaeologist who hid the collection. · IR",
-]
+heading = "Часть XI · Пальмира, музей"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/30-rtd-palmyra-museum-doorway-portrait-720.webp"
@@ -326,13 +293,10 @@ webp_md = "media/road-to-damascus/30-rtd-palmyra-museum-doorway-portrait-1200.we
 src_lg = "media/road-to-damascus/30-rtd-palmyra-museum-doorway-portrait-1600.jpg"
 width = 1217
 height = 1600
-alt = "Road to Damascus — Plate XI · Palmyra, the museum — palmyra museum doorway portrait"
+alt = "Дорога в Дамаск — Часть XI · Пальмира, музей — кадр 30"
 
 [[extra.sections]]
-heading = "Plate XII · Bosra"
-paragraphs = [
-  "Colleagues on the basalt fortress, held to the war’s end. · IR Chrome",
-]
+heading = "Часть XII · Босра"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/31-rtd-bosra-fortress-corridor-720.webp"
@@ -340,7 +304,7 @@ webp_md = "media/road-to-damascus/31-rtd-bosra-fortress-corridor-1200.webp"
 src_lg = "media/road-to-damascus/31-rtd-bosra-fortress-corridor-1600.jpg"
 width = 1600
 height = 1600
-alt = "Road to Damascus — Plate XII · Bosra — bosra fortress corridor"
+alt = "Дорога в Дамаск — Часть XII · Босра — кадр 31"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/32-rtd-bosra-fortress-courtyard-flag-720.webp"
@@ -348,7 +312,7 @@ webp_md = "media/road-to-damascus/32-rtd-bosra-fortress-courtyard-flag-1200.webp
 src_lg = "media/road-to-damascus/32-rtd-bosra-fortress-courtyard-flag-1600.jpg"
 width = 1600
 height = 1356
-alt = "Road to Damascus — Plate XII · Bosra — bosra fortress courtyard flag"
+alt = "Дорога в Дамаск — Часть XII · Босра — кадр 32"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/33-rtd-bosra-fortress-colleagues-720.webp"
@@ -356,7 +320,7 @@ webp_md = "media/road-to-damascus/33-rtd-bosra-fortress-colleagues-1200.webp"
 src_lg = "media/road-to-damascus/33-rtd-bosra-fortress-colleagues-1600.jpg"
 width = 1600
 height = 1030
-alt = "Road to Damascus — Plate XII · Bosra — bosra fortress colleagues"
+alt = "Дорога в Дамаск — Часть XII · Босра — кадр 33"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/34-rtd-bosra-amphitheatre-overview-720.webp"
@@ -364,13 +328,10 @@ webp_md = "media/road-to-damascus/34-rtd-bosra-amphitheatre-overview-1200.webp"
 src_lg = "media/road-to-damascus/34-rtd-bosra-amphitheatre-overview-1600.jpg"
 width = 1600
 height = 1143
-alt = "Road to Damascus — Plate XII · Bosra — bosra amphitheatre overview"
+alt = "Дорога в Дамаск — Часть XII · Босра — кадр 34"
 
 [[extra.sections]]
-heading = "Plate XIII · Bosra"
-paragraphs = [
-  "A family in a stone house among the displaced. · IR",
-]
+heading = "Часть XIII · Босра"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/35-rtd-bosra-family-doorway-720.webp"
@@ -378,7 +339,7 @@ webp_md = "media/road-to-damascus/35-rtd-bosra-family-doorway-1200.webp"
 src_lg = "media/road-to-damascus/35-rtd-bosra-family-doorway-1600.jpg"
 width = 1600
 height = 1600
-alt = "Road to Damascus — Plate XIII · Bosra — bosra family doorway"
+alt = "Дорога в Дамаск — Часть XIII · Босра — кадр 35"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/36-rtd-bosra-children-portrait-720.webp"
@@ -386,13 +347,10 @@ webp_md = "media/road-to-damascus/36-rtd-bosra-children-portrait-1200.webp"
 src_lg = "media/road-to-damascus/36-rtd-bosra-children-portrait-1600.jpg"
 width = 1600
 height = 959
-alt = "Road to Damascus — Plate XIII · Bosra — bosra children portrait"
+alt = "Дорога в Дамаск — Часть XIII · Босра — кадр 36"
 
 [[extra.sections]]
-heading = "Plate XIV · Damascus"
-paragraphs = [
-  "Panorama at the road’s end (two processings, documentary and postcard). · 590nm",
-]
+heading = "Часть XIV · Дамаск"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/37-rtd-damascus-panorama-documentary-720.webp"
@@ -400,7 +358,7 @@ webp_md = "media/road-to-damascus/37-rtd-damascus-panorama-documentary-1200.webp
 src_lg = "media/road-to-damascus/37-rtd-damascus-panorama-documentary-1600.jpg"
 width = 1600
 height = 927
-alt = "Road to Damascus — Plate XIV · Damascus — damascus panorama documentary"
+alt = "Дорога в Дамаск — Часть XIV · Дамаск — кадр 37"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/38-rtd-damascus-panorama-postcard-720.webp"
@@ -408,13 +366,10 @@ webp_md = "media/road-to-damascus/38-rtd-damascus-panorama-postcard-1200.webp"
 src_lg = "media/road-to-damascus/38-rtd-damascus-panorama-postcard-1600.jpg"
 width = 1600
 height = 900
-alt = "Road to Damascus — Plate XIV · Damascus — damascus panorama postcard"
+alt = "Дорога в Дамаск — Часть XIV · Дамаск — кадр 38"
 
 [[extra.sections]]
-heading = "Plate XV · Damascus"
-paragraphs = [
-  "The Church of Saint Paul, Bab Kisan — the end of one road, to begin the next. · B&W (phone)",
-]
+heading = "Часть XV · Дамаск"
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/39-rtd-damascus-church-saint-paul-finale-720.webp"
@@ -422,17 +377,22 @@ webp_md = "media/road-to-damascus/39-rtd-damascus-church-saint-paul-finale-1200.
 src_lg = "media/road-to-damascus/39-rtd-damascus-church-saint-paul-finale-1600.jpg"
 width = 1153
 height = 1600
-alt = "Road to Damascus — Plate XV · Damascus — damascus church saint paul finale"
+alt = "Дорога в Дамаск — Часть XV · Дамаск — кадр 39"
+
 +++
 
-“I am the chief of earthly kings and king, Esarhaddon. … Sidon I overthrew, and cast its stones into the sea.” Bryusov’s line is one way to read this road. The other is older: the road to Damascus is where sight is supposed to change.
+«Я — вождь земных царей и царь, Ассаргадон. Владыки и вожди, вам говорю я: горе! Едва я принял власть, на нас восстал Сидон. Сидон я ниспроверг и камни бросил в море» — Брюсов, «Ассаргадон», 1897. Строка — один способ прочесть эту дорогу. Другой древнее: дорога в Дамаск — место, где, по преданию, должно измениться зрение.
 
-In March 2023 I drove from Beirut across Lebanon and into Syria, ending at Damascus — through Sidon and Baalbek, Maaloula, Homs, Palmyra and Bosra. I photographed in extended spectrum, at 590nm and 720nm, because these are places already photographed to exhaustion in ordinary light, and because infrared records what daylight politely omits: heat, haze, and the chlorophyll of trees now growing where buildings used to stand.
+В марте 2023 года я проехал от Бейрута через Ливан в Сирию и закончил в Дамаске — через Сидон и Баальбек, Маалюлю, Хомс, Пальмиру и Босру. Снимал в расширенном спектре, на 590nm и 720nm: эти места сфотографированы в обычном свете до полного изнеможения, а инфракрасное фиксирует то, что дневной свет вежливо опускает — жар, дымку и хлорофилл деревьев, выросших там, где раньше стояли дома.
 
-Beirut is a Middle-Eastern Paris still wearing fifteen years of civil war — shell-pocked façades, abandoned cranes, a downtown half in ruins. Its National Museum sat on the front line; the demarcation zone was known as “Museum Alley,” and its keepers saved the great anthropomorphic sarcophagi by casting them in concrete where they stood. The Crusader castle at Sidon is a tetris of reused Persian, Roman and Arab stone — whatever was hauled is worn. Baalbek raises blocks too large for the eye to scale.
+Бейрутский музей всю гражданскую войну простоял в буквальном смысле на линии фронта — демаркационная зона в центре города так и называлась, «Музейная аллея». Хранители спасали то, что можно было спасти: мелкие находки замуровывали в подвальных кладовых, а монументальную скульптуру и антропоморфные саркофаги обкладывали мешками с песком и заключали в бетон прямо на месте экспонирования. Реставрация и открытие этих подвалов завершились только в 2016 году. По ливанским законам частная собственность на предметы старше трёхсот лет не признаётся — но угрозы обстрелов и бомбардировок Бейрута со стороны Израиля никуда не делись и вряд ли денутся.
 
-Then Syria: Maaloula, where the liturgy is still spoken in Aramaic; Homs, three years and three days under siege; Palmyra, taken hostage on camera and detonated for the world to watch — its triumphal arch now rebuilt from strangers’ holiday photographs, which is exactly why I never strip the metadata from mine.
+Крепость крестоносцев в Сидоне — разноцветный культурный тетрис: персидский мегалит, римская мраморная колонна, арабский рельеф на римском блоке из морского песчаника, всё в дело, что стащили — то и носят. Дальше, в Баальбеке, блоки храма Юпитера — размером, который отказывается укладываться в кадр. Через дорогу, в первой большой шиитской мечети на моём пути, дерево растёт прямо сквозь потолок молельного зала, а у входа — портреты аятолл: античная монументальность и повседневная импровизация существуют здесь в одном квартале.
 
-This is visual archaeology as a journey — ancient sites reread under a different instrument, in the narrow band between what survived and what was deliberately destroyed.
+В горах над Млитой стоит музей сопротивления — трофейная техника израильской армии, в основном с войны 2006 года, разложена как открытая экспозиция посреди туманных троп и прожекторов. Памятник войне, которая для многих здесь ещё не совсем закончилась. Вечером с той же горы — панорама на Ливан внизу.
 
-The road ends at the Church of Saint Paul — the end of one road, to begin the next.
+Маалюля на полутора километрах высоты — христианский город, где литургию всё ещё ведут на арамейском. 4 сентября 2013 года его захватил Фронт ан-Нусра; часть жителей была убита, святыни разграблены, освобождение растянулось на месяцы. Хомс называл себя «столицей революции» с 18 марта 2011 года и провёл под осадой 1099 дней; мечеть Халида ибн аль-Валида была разрушена и восстановлена только недавно — международные СМИ по обе стороны конфликта в те годы писали об этом городе разное, и не всё из написанного было правдой.
+
+Пальмира уцелела как целостный градостроительный ансамбль там, где другие подобные города разрушили землетрясения — а затем её взорвали намеренно, напоказ, для мировой трансляции. Директора музея Халеда аль-Асаада, который организовал эвакуацию коллекции и не выдал, куда спрятал остальное, казнили 18 августа 2015 года; сегодня по руинам водит его внук. Триумфальную арку восстанавливали по 3D-сканам и любительским туристическим фотографиям прошлых лет — и главной технической проблемой оказалось отсутствие метаданных о фокусном расстоянии в этих снимках, без которых невозможно точно рассчитать геометрию искажений. Это ровно та причина, по которой я никогда не вычищаю метаданные из своих файлов.
+
+Театр в Босре по ошибке называют амфитеатром; у его стен по-прежнему торгуют краденым — артефактами и библиотечными книгами со штампами. Дорога заканчивается в Дамаске, который поворачивается к приезжему двумя разными лицами сразу: кварталом Харат-эль-Яхуд, откуда с начала войны ушла коренная община, жившая здесь с новозаветных времён, а дома теперь передают сирийцам, оставшимся без крова; и ремесленными мастерскими, которые в отсутствие туристов работают на грани окупаемости, но продолжают работать. Путь заканчивается у церкви Святого Павла, Баб-Кисан — конец одной дороги, чтобы начать следующую.

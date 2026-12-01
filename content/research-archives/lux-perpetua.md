@@ -1,17 +1,17 @@
 +++
 title = "Lux Perpetua"
-description = "An infrared camera inside the temple ritual — candle heat on the faces of the praying, the light the Requiem promised and the eye was never meant to see."
+description = "Инфракрасная камера в храме не видит чуда — она видит тепло. Серия о том, что происходит, когда свет веры и свет как излучение оказываются одним и тем же."
 date = 2025-05-01
 weight = 50
 path = "/research-archives/lux-perpetua/"
-aliases = ["/stories/lux-perpetua/", "/research-archives-lux-perpetua/"]
+aliases = ["/stories/lux-perpetua/", "/research-archives-lux-perpetua/", "/lux-perpetua/"]
 
 [extra]
-eyebrow = "Series V"
-location = "St Petersburg · Geghard · Bangkok · Dalat"
-period = "2023–2025"
-technique = "590nm · 650nm · 720nm · 850nm · IR Chrome"
-meta_line = "St Petersburg · Geghard · Bangkok · Dalat · 2023–2025 · 590nm–850nm · IR Chrome"
+eyebrow = "Серия V"
+location = "Санкт-Петербург · Гегард · Бангкок · Далат"
+period = "2023–2026"
+technique = "590nm · 650nm · 720nm · 850nm · IRChrome"
+meta_line = "Санкт-Петербург · Гегард · Бангкок · Далат, собор Святого Николая · 2023–2026 · ИК, ложный цвет · IRChrome"
 plate_count = 14
 
 [extra.cover]
@@ -20,12 +20,12 @@ webp_md = "media/lux-perpetua/20230416-172a7533-1200.webp"
 src_lg = "media/lux-perpetua/20230416-172a7533-1600.jpg"
 width = 1600
 height = 1371
-alt = "Lux Perpetua — Plate 1"
+alt = "Lux Perpetua — кадр 1"
 
 [[extra.sections]]
-heading = "Georgian Church of the Shestokovo Icon, Saint Petersburg"
+heading = "Грузинская Церковь Шестоковской иконы Божией Матери, Санкт-Петербург"
 paragraphs = [
-  "Easter service, 16 April 2023 · 590nm — and Easter service, 20 April 2025 · 850nm",
+  "Пасхальная служба, 16 апреля 2023 · 590nm — и пасхальная служба, 20 апреля 2025 · 850nm",
 ]
 
 [[extra.sections.plates]]
@@ -34,7 +34,7 @@ webp_md = "media/lux-perpetua/20230416-172a7519-1200.webp"
 src_lg = "media/lux-perpetua/20230416-172a7519-1600.jpg"
 width = 1600
 height = 1371
-alt = "Lux Perpetua — Georgian Church of the Shestokovo Icon, Saint Petersburg — Plate 1"
+alt = "Lux Perpetua — Грузинская Церковь Шестоковской иконы Божией Матери, Санкт-Петербург — кадр 1"
 
 [[extra.sections.plates]]
 webp_sm = "media/lux-perpetua/20250420-dsf8666-720.webp"
@@ -42,7 +42,7 @@ webp_md = "media/lux-perpetua/20250420-dsf8666-1200.webp"
 src_lg = "media/lux-perpetua/20250420-dsf8666-1600.jpg"
 width = 1600
 height = 1371
-alt = "Lux Perpetua — Georgian Church of the Shestokovo Icon, Saint Petersburg — Plate 2"
+alt = "Lux Perpetua — Грузинская Церковь Шестоковской иконы Божией Матери, Санкт-Петербург — кадр 2"
 
 [[extra.sections.plates]]
 webp_sm = "media/lux-perpetua/20250420-dsf8722-720.webp"
@@ -50,7 +50,7 @@ webp_md = "media/lux-perpetua/20250420-dsf8722-1200.webp"
 src_lg = "media/lux-perpetua/20250420-dsf8722-1600.jpg"
 width = 1600
 height = 1371
-alt = "Lux Perpetua — Georgian Church of the Shestokovo Icon, Saint Petersburg — Plate 3"
+alt = "Lux Perpetua — Грузинская Церковь Шестоковской иконы Божией Матери, Санкт-Петербург — кадр 3"
 
 [[extra.sections.plates]]
 webp_sm = "media/lux-perpetua/20230416-172a7533-720.webp"
@@ -58,7 +58,7 @@ webp_md = "media/lux-perpetua/20230416-172a7533-1200.webp"
 src_lg = "media/lux-perpetua/20230416-172a7533-1600.jpg"
 width = 1600
 height = 1371
-alt = "Lux Perpetua — Georgian Church of the Shestokovo Icon, Saint Petersburg — Plate 4"
+alt = "Lux Perpetua — Грузинская Церковь Шестоковской иконы Божией Матери, Санкт-Петербург — кадр 4"
 
 [[extra.sections.plates]]
 webp_sm = "media/lux-perpetua/20250420-dsf8801-720.webp"
@@ -66,7 +66,7 @@ webp_md = "media/lux-perpetua/20250420-dsf8801-1200.webp"
 src_lg = "media/lux-perpetua/20250420-dsf8801-1600.jpg"
 width = 1600
 height = 1280
-alt = "Lux Perpetua — Georgian Church of the Shestokovo Icon, Saint Petersburg — Plate 5"
+alt = "Lux Perpetua — Грузинская Церковь Шестоковской иконы Божией Матери, Санкт-Петербург — кадр 5"
 
 [[extra.sections.plates]]
 webp_sm = "media/lux-perpetua/20250420-dsf8843-720.webp"
@@ -74,12 +74,12 @@ webp_md = "media/lux-perpetua/20250420-dsf8843-1200.webp"
 src_lg = "media/lux-perpetua/20250420-dsf8843-1600.jpg"
 width = 1600
 height = 1600
-alt = "Lux Perpetua — Georgian Church of the Shestokovo Icon, Saint Petersburg — Plate 6"
+alt = "Lux Perpetua — Грузинская Церковь Шестоковской иконы Божией Матери, Санкт-Петербург — кадр 6"
 
 [[extra.sections]]
-heading = "Geghard Monastery, Armenia"
+heading = "Монастырь Гегард, Армения"
 paragraphs = [
-  "22 November 2023 · 650nm",
+  "22 ноября 2023 · 650nm",
 ]
 
 [[extra.sections.plates]]
@@ -88,12 +88,12 @@ webp_md = "media/lux-perpetua/20231122-dsc09519-1200.webp"
 src_lg = "media/lux-perpetua/20231122-dsc09519-1600.jpg"
 width = 1600
 height = 1280
-alt = "Lux Perpetua — Geghard Monastery, Armenia — Plate 7"
+alt = "Lux Perpetua — Монастырь Гегард, Армения — кадр 7"
 
 [[extra.sections]]
-heading = "Assumption Cathedral, Bangkok"
+heading = "Католический собор Успения Богородицы, Бангкок"
 paragraphs = [
-  "Christmas service, 24 December 2025 · 720nm",
+  "Рождественская служба, 24 декабря 2025 · 720nm",
 ]
 
 [[extra.sections.plates]]
@@ -102,7 +102,7 @@ webp_md = "media/lux-perpetua/20251224-dscf0558-1200.webp"
 src_lg = "media/lux-perpetua/20251224-dscf0558-1600.jpg"
 width = 1600
 height = 1200
-alt = "Lux Perpetua — Assumption Cathedral, Bangkok — Plate 8"
+alt = "Lux Perpetua — Католический собор Успения Богородицы, Бангкок — кадр 8"
 
 [[extra.sections.plates]]
 webp_sm = "media/lux-perpetua/20251224-dscf0543-720.webp"
@@ -110,7 +110,7 @@ webp_md = "media/lux-perpetua/20251224-dscf0543-1200.webp"
 src_lg = "media/lux-perpetua/20251224-dscf0543-1600.jpg"
 width = 1600
 height = 1371
-alt = "Lux Perpetua — Assumption Cathedral, Bangkok — Plate 9"
+alt = "Lux Perpetua — Католический собор Успения Богородицы, Бангкок — кадр 9"
 
 [[extra.sections.plates]]
 webp_sm = "media/lux-perpetua/20251224-dscf0572-720.webp"
@@ -118,12 +118,12 @@ webp_md = "media/lux-perpetua/20251224-dscf0572-1200.webp"
 src_lg = "media/lux-perpetua/20251224-dscf0572-1600.jpg"
 width = 1600
 height = 1371
-alt = "Lux Perpetua — Assumption Cathedral, Bangkok — Plate 10"
+alt = "Lux Perpetua — Католический собор Успения Богородицы, Бангкок — кадр 10"
 
 [[extra.sections]]
-heading = "Catholic Cathedral, Dalat, Vietnam"
+heading = "Католический собор Святого Николая, Далат, Вьетнам"
 paragraphs = [
-  "Easter service, 2025 · 720nm",
+  "Пасхальная служба, 2025 · 720nm",
 ]
 
 [[extra.sections.plates]]
@@ -132,7 +132,7 @@ webp_md = "media/lux-perpetua/20160101-p1010569-1200.webp"
 src_lg = "media/lux-perpetua/20160101-p1010569-1600.jpg"
 width = 1371
 height = 1600
-alt = "Lux Perpetua — Catholic Cathedral, Dalat, Vietnam — Plate 11"
+alt = "Lux Perpetua — Католический собор Святого Николая, Далат, Вьетнам — кадр 11"
 
 [[extra.sections.plates]]
 webp_sm = "media/lux-perpetua/20260404-dsc-0788-720.webp"
@@ -140,7 +140,7 @@ webp_md = "media/lux-perpetua/20260404-dsc-0788-1200.webp"
 src_lg = "media/lux-perpetua/20260404-dsc-0788-1600.jpg"
 width = 1600
 height = 1371
-alt = "Lux Perpetua — Catholic Cathedral, Dalat, Vietnam — Plate 12"
+alt = "Lux Perpetua — Католический собор Святого Николая, Далат, Вьетнам — кадр 12"
 
 [[extra.sections.plates]]
 webp_sm = "media/lux-perpetua/20260404-dsc-0826-720.webp"
@@ -148,7 +148,7 @@ webp_md = "media/lux-perpetua/20260404-dsc-0826-1200.webp"
 src_lg = "media/lux-perpetua/20260404-dsc-0826-1600.jpg"
 width = 1600
 height = 1371
-alt = "Lux Perpetua — Catholic Cathedral, Dalat, Vietnam — Plate 13"
+alt = "Lux Perpetua — Католический собор Святого Николая, Далат, Вьетнам — кадр 13"
 
 [[extra.sections.plates]]
 webp_sm = "media/lux-perpetua/20160101-p1010640-720.webp"
@@ -156,23 +156,22 @@ webp_md = "media/lux-perpetua/20160101-p1010640-1200.webp"
 src_lg = "media/lux-perpetua/20160101-p1010640-1600.jpg"
 width = 1600
 height = 1371
-alt = "Lux Perpetua — Catholic Cathedral, Dalat, Vietnam — Plate 14"
+alt = "Lux Perpetua — Католический собор Святого Николая, Далат, Вьетнам — кадр 14"
+
 +++
 
-“Et lux perpetua luceat eis” — and let perpetual light shine upon them. This formula from the Catholic Requiem never assumed that we would see this light, much less through special technical means. And yet.
+«Et lux perpetua luceat eis» — свет вечный пусть светит им. Эта формула из католического Реквиема никогда не предполагала, что мы будем видеть его, тем более — с помощью техники.
 
-For my dissertation on the history of infrared photography and its digital transformations, I decided to conduct a visual experiment — offering a mechanical scientific instrument (a full-spectrum camera modification) the opportunity to capture one form of invisible entities: infrared radiation during temple rituals.
+Но тем не менее.
 
-Infrared photography has existed since 1931 and throughout its history has been used to detect what the human eye cannot see: invisible stars, contours beneath layers of paint, damaged manuscripts, landscapes hidden in atmospheric haze. Internal reflections of infrared radiation in digital camera optics have become subject to the photographer’s visual control — and before our very eyes, they are becoming one of the new creative techniques.
+Инфракрасная камера посреди храмового действа, направленная на молящихся, фиксирует не чудо. Она видит огонь как тепловую энергию — в этом её особенность. Тепло свечей, отражённое от лиц верующих. Тепло, которое паламизм назвал бы нетварной энергией, томизм — божественной помощью, а инженер просто назвал бы излучением. Но в этом промежутке находится что-то о сути поиска света в современном мире.
 
-An infrared camera placed in the midst of a temple ritual, directed at those praying, does not capture a miracle. It photographs the ritual participants in a very bright yet wavering “light” — thermal radiation from living flame, hidden from the eye. It captures almost no light from modern ubiquitous LED lamps. It sees fire as thermal energy — herein lies its uniqueness: the heat of candles reflected on the faces of believers. Heat that Palamism would call uncreated energy, Thomism divine assistance, and an engineer simply radiation. But in this interval, in this space, lies something about the essence of the search for light in the modern world.
+Здесь инфракрасная камера показывает зрителю то, что обычно скрыто в самой ткани обряда: тепло, необходимое для храмового действа, но невидимое глазу.
 
-The infrared camera here helps the viewer connect with the conditions of artistic existence: warmth that is vital for the temple ritual but invisible to the natural eye. This series is a visual meditation on how eternal light becomes visible only at the moment of disappearance, how the praying are already partly inaccessible to this world, held here only by the faint glow of candles and their own warmth.
+Эта серия — визуальная медитация о том, как свет вечный становится видим только в момент исчезновения, как молящиеся уже отчасти недоступны этому миру, удерживаемые здесь лишь слабым мерцанием свечей и собственным теплом.
 
-In the Catholic tradition, eternal light is granted only after death, only to the worthy. In the Orthodox tradition, true light is present in the world but is never visible to natural sight. The temple action takes place in semi-darkness; the eye sees what is happening by the wavering light of a lamp. The infrared camera captures precisely this “wavering light” — that thermal spectrum which is hidden from the natural eye, but which Pavel Florensky would call an integral condition of the temple action.
+В католической традиции свет вечный дарован только после смерти, только достойным. В православной традиции истинный свет присутствует и в мире, но никогда не видим натуральному зрению. Богослужение идёт в полутьме: глаз различает происходящее лишь в колеблющемся свете лампады. Инфракрасная камера улавливает именно этот «волнующийся свет» — тот тепловой спектр, который скрыт от натурального глаза, но который Флоренский назвал бы неотъемлемым условием храмового действа. Отпечаток тепла, созданного взаимодействием свечей и медленного движения воздуха в храме. Инфракрасная камера видит это как единое поле, как синтез условий, в которых только и возможна истинная молитва в мире, где религии становится всё меньше.
 
-It is an imprint of warmth created by the interaction of candles and the slow movement of air in the temple. The infrared camera sees this as a single field, as a synthesis of conditions in which true prayer is only possible in a world that is becoming less and less religious.
+Исидор Севильский говорил: «In absentia lucis, tenebrae vincunt» — в отсутствие света тьма побеждает. Но что если свет здесь, но невидим? Что если молящиеся живут в мире, где lux perpetua существует, но видна только мёртвым?
 
-Isidore of Seville said: “In absentia lucis, tenebrae vincunt” — in the absence of light, darkness prevails. But what if the light is here, but invisible? What if those praying live in a world where lux perpetua exists but is visible only to the dead?
-
-As Florensky wrote: “In the temple, we stand face to face before the Platonic world of ideas.” Does the light fade or last forever? The history does not end — it unfolds into the invisible.
+Как писал Флоренский: «В храме мы стоим лицом к лицу перед платоновским миром идей». Свет погасает или длится вечно? История не завершается — она разворачивается в невидимое.

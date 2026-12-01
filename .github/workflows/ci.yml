@@ -44,4 +44,4 @@ jobs:
         run: zola --config config.toml build --output-dir public-prod
 
       - name: Verify production profile artifact
-        run: python3 scripts/verify_build.py --dir public-prod --base-url https://irchrome.art --mode production
+        run: python3 scripts/verify_build.py --dir public-prod --base-url https://ru.irchrome.art --mode production

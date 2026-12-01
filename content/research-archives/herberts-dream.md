@@ -1,17 +1,17 @@
 +++
-title = "Herbert’s Dream"
-description = "Dune read through the invisible spectrum — heroes, resource wars and the litany against fear, staged in the Sarykum dunes and Sulak canyon of Dagestan."
+title = "Мечтает ли Фрэнк о песках Дюны?"
+description = "Герои «Дюны» Фрэнка Герберта, разыгранные в дюнах Сарыкум и каньоне Сулак — Дагестан играет роль Арракиса. Инфракрасная фотосерия о страхе, войне за ресурсы и невидимом."
 date = 2024-04-24
 weight = 70
 path = "/research-archives/herberts-dream/"
-aliases = ["/stories/herberts-dream/"]
+aliases = ["/stories/herberts-dream/", "/mechtaet-li-frenk-o-peskah-dyuny/"]
 
 [extra]
-eyebrow = "Series VII"
-location = "Sarykum Dunes · Sulak Canyon · Dagestan"
-period = "March–April 2024"
-technique = "Infrared B&W · IR Chrome · Visible"
-meta_line = "Sarykum dunes · Sulak canyon · Dagestan · 2024 · infrared B&W · IR Chrome · visible"
+eyebrow = "Серия VII"
+location = "Дагестан (Сарыкум · Сулак · Дербент) · студия"
+period = "Март–апрель 2024"
+technique = "ИК ч/б (670 / 760 / 850 нм) · IRchrome · видимый свет"
+meta_line = "Дагестан (Сарыкум · Сулак · Дербент) · студия · 2024 · инфракрасное ч/б (670 / 760 / 850 нм), IRchrome, видимый свет"
 plate_count = 22
 
 [extra.cover]
@@ -20,15 +20,10 @@ webp_md = "media/herberts-dream/20240421-dsc01907-1200.webp"
 src_lg = "media/herberts-dream/20240421-dsc01907-1600.jpg"
 width = 1600
 height = 1575
-alt = "Herbert’s Dream — Plate 1"
+alt = "Читающий книгу Герберта на дюне — инфракрасное ч/б · 21.04.2024"
 
 [[extra.sections]]
-heading = "Introduction"
-paragraphs = [
-  "Dune presents the desert as a place where humanity’s true nature is revealed—its capacity for survival, adaptation, and spiritual growth. Infrared photography, revealing the invisible spectrum of light, becomes a metaphor for Herbert’s humanism—a belief in the hidden potential of man.",
-  "“To the people whose labors go beyond ideas into the realm of ‘real materials’ ― to the dry-land ecologists, wherever they may be, in whatever time they work, this effort at prediction is dedicated in humility and admiration.”",
-  "— Frank Herbert",
-]
+heading = "Вступление"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240421-dsc01907-720.webp"
@@ -36,14 +31,11 @@ webp_md = "media/herberts-dream/20240421-dsc01907-1200.webp"
 src_lg = "media/herberts-dream/20240421-dsc01907-1600.jpg"
 width = 1600
 height = 1575
-alt = "Herbert’s Dream — Plate 1"
+alt = "Читающий книгу Герберта на дюне — инфракрасное ч/б · 21.04.2024"
+caption = "Читающий книгу Герберта на дюне — инфракрасное ч/б · 21.04.2024"
 
 [[extra.sections]]
-heading = "Starring"
-paragraphs = [
-  "I decided not to adhere to the strict boundaries of the Dune heroes. It was important to me to create images of the characters in infrared, so one of the final characters in the shoot combines all the personality traits of the Baron and Feyd – deep cunning and reckless cruelty…",
-  "1 · Sarykum dune, power line — IRchrome, colour infrared2 · The Baron, before infrared — visible light, studio3 · Paul Atreides, before infrared — visible light, palace hall4 · Liet-Kynes, before infrared — visible colour, desert",
-]
+heading = "В ролях"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240420-dsc02274-720.webp"
@@ -51,7 +43,8 @@ webp_md = "media/herberts-dream/20240420-dsc02274-1200.webp"
 src_lg = "media/herberts-dream/20240420-dsc02274-1600.jpg"
 width = 1600
 height = 1219
-alt = "Herbert’s Dream — Starring — Plate 1"
+alt = "Холмы и опоры ЛЭП — инфракрасное ч/б, Сарыкум · 20.04.2024"
+caption = "Холмы и опоры ЛЭП — инфракрасное ч/б, Сарыкум · 20.04.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240322-dsc09906-720.webp"
@@ -59,7 +52,8 @@ webp_md = "media/herberts-dream/20240322-dsc09906-1200.webp"
 src_lg = "media/herberts-dream/20240322-dsc09906-1600.jpg"
 width = 1065
 height = 1600
-alt = "Herbert’s Dream — Starring — Plate 2"
+alt = "Фейд-Раута — инфракрасное ч/б, интерьер · 22.03.2024"
+caption = "Фейд-Раута — инфракрасное ч/б, интерьер · 22.03.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240403-dsc01619-720.webp"
@@ -67,7 +61,8 @@ webp_md = "media/herberts-dream/20240403-dsc01619-1200.webp"
 src_lg = "media/herberts-dream/20240403-dsc01619-1600.jpg"
 width = 1600
 height = 1068
-alt = "Herbert’s Dream — Starring — Plate 3"
+alt = "Пол Атрейдес, до инфракрасного — видимый свет, парадный зал · 03.04.2024"
+caption = "Пол Атрейдес, до инфракрасного — видимый свет, парадный зал · 03.04.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240421-dsc02578-720.webp"
@@ -75,13 +70,17 @@ webp_md = "media/herberts-dream/20240421-dsc02578-1200.webp"
 src_lg = "media/herberts-dream/20240421-dsc02578-1600.jpg"
 width = 1600
 height = 1200
-alt = "Herbert’s Dream — Starring — Plate 4"
+alt = "Лиет Кайнс, до инфракрасного — видимый цвет, пустыня · 21.04.2024"
+caption = "Лиет Кайнс, до инфракрасного — видимый цвет, пустыня · 21.04.2024"
 
 [[extra.sections]]
-heading = "Part 1: Introduce your heroes"
+heading = "Часть 1: Представление героев"
 paragraphs = [
-  "Herbert’s characters embody fundamental tensions between perception and reality that infrared photography makes literal. Paul Atreides’ prescience—his ability to perceive multiple futures simultaneously—parallels neuroscientific research showing how the brain constructs predictions through counterfactual modeling, generating futures from memorized patterns. Infrared imaging similarly reveals futures written in thermal signatures: vegetation stress patterns predict drought, thermal emissions forecast structural failure. Baron Harkonnen’s pale translucence under Giedi Prime’s black sun required 850nm infrared filters that render skin semi-transparent, exposing subdermal structures normally invisible—a technological manifestation of his moral grotesqueness made flesh. Feyd-Rautha embodies this aesthetic extreme: infrared transforms human subjects into alien spectres, just as his character represents humanity stripped to predatory essence. Liet Kynes, the planetologist, sees Arrakis through ecological time-scales that mirror infrared remote sensing’s capacity to detect subsurface moisture and track desert transformation processes invisible to human perception. Each character represents different spectral bandwidths of reality—visible versus invisible, present versus future, surface versus depth—unified through Herbert’s vision and infrared’s revelatory technology.",
-  "1 · Paul — infrared B&W, studio2 · Feyd-Rautha — infrared B&W, studio3 · Liet-Kynes, hooded — infrared B&W, dune",
+  "У Герберта каждый герой смотрит на мир в своей полосе спектра. Инфракрасная камера превращает это свойство характера в свойство матрицы: то, что в романе называется способом видеть, на снимке становится способом отражать свет.",
+  "Пол Атрейдес видит несколько будущих сразу. Нейронаука последних лет описывает мозг похоже — он не столько регистрирует настоящее, сколько всё время достраивает прогноз из запомненных образцов и сверяет его с тем, что пришло от глаз. Ближний инфракрасный делает то же самое с растениями: здоровый лист отражает его почти целиком, больной — заметно хуже, и в этой полосе засуха видна за недели до того, как трава пожелтеет для обычного зрения. Пол на снимке закрыл глаза; тень чужой руки легла ему на грудь раньше самой руки.",
+  "Барон Харконнен живёт под чёрным солнцем Гьеди Прайм, которое даёт один инфракрасный свет. Грег Фрейзер снимал эти сцены «Дюны: Часть вторая» на обычные Alexa, из которых вынули фильтр, отрезающий инфракрасное, и поставили другой — отрезающий видимое. Кожа в ближнем ИК делается восковой и бледной, вены темнеют: гемоглобин поглощает это излучение сильнее, чем ткани вокруг. Барону такой свет идёт больше любого грима. У меня Барон и Фейд-Раута сведены в одно тело двойной экспозицией — расчётливая хитрость и бездумная жестокость делят один кадр. Фейд — крайняя точка того, что инфракрасное делает с человеком: белёсые глаза, чужая кожа, лицо, с которого снято всё, кроме хищного.",
+  "Лиет Кайнс, планетолог, единственный на Арракисе считает воду планеты и раздаёт её дюнам по поколениям. С орбиты пустыню сегодня читают так же: радар с длиной волны в четверть метра проходит сквозь сухой песок на метр-два и показывает русла рек, которых не видел ни один живой человек. Лиет в капюшоне на дюне смотрит именно так — сквозь.",
+  "Три героя — три полосы одной шкалы: видимое и невидимое, настоящее и будущее, поверхность и глубина. Поэтому в разделе «В ролях» они сначала показаны в обычном свете, как есть, и только потом инфракрасное делает из них героев.",
 ]
 
 [[extra.sections.plates]]
@@ -90,7 +89,8 @@ webp_md = "media/herberts-dream/20240322-dsc09869-1200.webp"
 src_lg = "media/herberts-dream/20240322-dsc09869-1600.jpg"
 width = 1063
 height = 1600
-alt = "Herbert’s Dream — Part 1: Introduce your heroes — Plate 5"
+alt = "Пол, второй дубль — инфракрасное ч/б, интерьер · 22.03.2024"
+caption = "Пол, второй дубль — инфракрасное ч/б, интерьер · 22.03.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240322-dsc09879-720.webp"
@@ -98,7 +98,8 @@ webp_md = "media/herberts-dream/20240322-dsc09879-1200.webp"
 src_lg = "media/herberts-dream/20240322-dsc09879-1600.jpg"
 width = 1106
 height = 1600
-alt = "Herbert’s Dream — Part 1: Introduce your heroes — Plate 6"
+alt = "Пол — инфракрасное ч/б, интерьер · 22.03.2024"
+caption = "Пол — инфракрасное ч/б, интерьер · 22.03.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240420-dsc01981-720.webp"
@@ -106,15 +107,17 @@ webp_md = "media/herberts-dream/20240420-dsc01981-1200.webp"
 src_lg = "media/herberts-dream/20240420-dsc01981-1600.jpg"
 width = 1068
 height = 1600
-alt = "Herbert’s Dream — Part 1: Introduce your heroes — Plate 7"
+alt = "Лиет Кайнс, в капюшоне — инфракрасное ч/б, дюна · 20.04.2024"
+caption = "Лиет Кайнс, в капюшоне — инфракрасное ч/б, дюна · 20.04.2024"
 
 [[extra.sections]]
-heading = "Part 2: The battle for Arrakis"
+heading = "Часть 2: Битва за Арракис"
 paragraphs = [
-  "Herbert’s Dune prophetically dramatizes the convergence of ecological collapse and resource warfare that defines contemporary desert conflicts. Infrared remote sensing has become central to both military operations and environmental monitoring in arid regions, revealing thermal signatures invisible to the human eye—from subsurface water reserves to concealed military positions. Modern satellite thermal imaging systems detect desert vegetation stress and sand dune migration patterns with 1-2 meter penetration depth through L-band radar, echoing the Fremen’s intimate knowledge of spice blow locations and moisture indicators. The battle for Arrakis mirrors real-world struggles where ecological devastation and colonial resource extraction become inseparable: contemporary research demonstrates how desert warfare disrupts fragile ecosystem balances, while Herbert’s prescient ecological framework anticipated permaculture principles now applied to regenerate failing desert environments. Infrared photography transforms this narrative into visual testimony—capturing thermal anomalies that expose both environmental degradation and the technological apparatus of surveillance deployed across contested territories. Just as Paul Atreides learns to see desert patterns through Fremen ecology, infrared imaging reveals spectral signatures of vegetation, thermal emissions, and subsurface moisture that constitute the true battleground where human survival intersects with planetary limits.",
-  "“Arrakis teaches the attitude of the knife–chopping off what’s incomplete and saying: “Now, it’s complete because it’s ended here”",
-  "— from “Collected Sayings of Muad’Dib” by the Princess Irulan",
-  "1 · Paul, second exposure — infrared B&W, studio2 · Hills and power pylons — infrared B&W, Sarykum3 · Walking feet and a lizard — infrared B&W, dune4 · Foresight, double exposure — infrared B&W, studio5 · The Baron and Feyd merged — infrared B&W, double exposure, studio6 · Liet-Kynes falls — infrared B&W, dune7 · The fall, continued — infrared B&W, dune8 · The knife, wide — infrared B&W, studio9 · The knife, close — infrared B&W, studio10 · The Lun ekranoplan — infrared B&W, Caspiysk",
+  "«Дюна» началась с песка, который двигался. В 1957 году Герберт полетел во Флоренс, штат Орегон, писать журнальную статью о том, как Министерство сельского хозяйства США останавливает наступающие дюны посадками европейского колосняка. Статья «Они остановили движущиеся пески» так и осталась недописанной; вместо неё через восемь лет вышел роман, где война за ресурс и экология планеты — одна история. Посвящён он экологам засушливых земель, «где бы и в каком времени они ни работали».",
+  "С тех пор пустыню научились читать в невидимом свете, и делают это одни и те же приборы — для воды и для войны. В ноябре 1981 года радар с «Колумбии» просветил Восточную Сахару и под метром-двумя сухого песка показал сеть высохших рек и стоянки каменного века вдоль них. Плёнку Kodak Aerochrome, из которой вырос мой IRchrome, разрабатывали для обратной задачи: живая листва в ближнем инфракрасном отражает свет почти целиком, крашеная маскировочная сеть — нет, и с воздуха камуфляж проступал сквозь розовый лес. Фримены знали свою пустыню тем же способом — по цвету песка над пряностью, по кусту, который выдаёт воду.",
+  "Арракис здесь играет Дагестан. Бархан Сарыкум с опорами ЛЭП поперёк — единственный цветной кадр серии, и опоры из него не убраны: Арракис прежде всего месторождение. Дальше идут сцены самой войны. Пол видит несколько будущих сразу — двойная экспозиция. Барон и Фейд делят одно тело. Лиет Кайнс гибнет на склоне дюны; за ним падает следующий. Нож — сначала общим планом, потом у горла. Часть заканчивается на берегу у Дербента: ракетный экраноплан «Лунь», единственный достроенный, лежит ржавой горой, а у его борта — человек. Машина войны за ресурсы, которая пережила свою войну.",
+  "«Арракис учит „пути ножа“: отсекай незавершённое и говори — теперь оно завершено, ибо кончается здесь».",
+  "(Из «Собрания речений Муад’Диба» принцессы Ирулан)",
 ]
 
 [[extra.sections.plates]]
@@ -123,7 +126,8 @@ webp_md = "media/herberts-dream/20240321-dsc01085-1200.webp"
 src_lg = "media/herberts-dream/20240321-dsc01085-1600.jpg"
 width = 1600
 height = 1200
-alt = "Herbert’s Dream — Part 2: The battle for Arrakis — Plate 8"
+alt = "Барон, до инфракрасного — видимый свет, интерьер · 21.03.2024"
+caption = "Барон, до инфракрасного — видимый свет, интерьер · 21.03.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240420-dsc02274-720.webp"
@@ -131,7 +135,8 @@ webp_md = "media/herberts-dream/20240420-dsc02274-1200.webp"
 src_lg = "media/herberts-dream/20240420-dsc02274-1600.jpg"
 width = 1600
 height = 1219
-alt = "Herbert’s Dream — Part 2: The battle for Arrakis — Plate 9"
+alt = "Холмы и опоры ЛЭП — инфракрасное ч/б, Сарыкум · 20.04.2024"
+caption = "Холмы и опоры ЛЭП — инфракрасное ч/б, Сарыкум · 20.04.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240420-dsc01874-720.webp"
@@ -139,7 +144,8 @@ webp_md = "media/herberts-dream/20240420-dsc01874-1200.webp"
 src_lg = "media/herberts-dream/20240420-dsc01874-1600.jpg"
 width = 1395
 height = 1600
-alt = "Herbert’s Dream — Part 2: The battle for Arrakis — Plate 10"
+alt = "Ноги идущего и ящерица — инфракрасное ч/б, дюна · 20.04.2024"
+caption = "Ноги идущего и ящерица — инфракрасное ч/б, дюна · 20.04.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240322-dsc01122-720.webp"
@@ -147,7 +153,8 @@ webp_md = "media/herberts-dream/20240322-dsc01122-1200.webp"
 src_lg = "media/herberts-dream/20240322-dsc01122-1600.jpg"
 width = 1600
 height = 1410
-alt = "Herbert’s Dream — Part 2: The battle for Arrakis — Plate 11"
+alt = "Предвидение, двойная экспозиция — инфракрасное ч/б, интерьер · 22.03.2024"
+caption = "Предвидение, двойная экспозиция — инфракрасное ч/б, интерьер · 22.03.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240322-dsc01080-720.webp"
@@ -155,7 +162,8 @@ webp_md = "media/herberts-dream/20240322-dsc01080-1200.webp"
 src_lg = "media/herberts-dream/20240322-dsc01080-1600.jpg"
 width = 1576
 height = 1600
-alt = "Herbert’s Dream — Part 2: The battle for Arrakis — Plate 12"
+alt = "Барон и Фейд слиты — инфракрасное ч/б, двойная экспозиция, интерьер · 22.03.2024"
+caption = "Барон и Фейд слиты — инфракрасное ч/б, двойная экспозиция, интерьер · 22.03.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240420-dsc02010-720.webp"
@@ -163,7 +171,8 @@ webp_md = "media/herberts-dream/20240420-dsc02010-1200.webp"
 src_lg = "media/herberts-dream/20240420-dsc02010-1600.jpg"
 width = 1600
 height = 1068
-alt = "Herbert’s Dream — Part 2: The battle for Arrakis — Plate 13"
+alt = "Гибель Лиета Кайнса — инфракрасное ч/б, дюна · 20.04.2024"
+caption = "Гибель Лиета Кайнса — инфракрасное ч/б, дюна · 20.04.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240420-img-2829-720.webp"
@@ -171,7 +180,8 @@ webp_md = "media/herberts-dream/20240420-img-2829-1200.webp"
 src_lg = "media/herberts-dream/20240420-img-2829-1600.jpg"
 width = 1600
 height = 1365
-alt = "Herbert’s Dream — Part 2: The battle for Arrakis — Plate 14"
+alt = "Падение, продолжение — инфракрасное ч/б, дюна · 20.04.2024"
+caption = "Падение, продолжение — инфракрасное ч/б, дюна · 20.04.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240322-dsc01260-720.webp"
@@ -179,7 +189,8 @@ webp_md = "media/herberts-dream/20240322-dsc01260-1200.webp"
 src_lg = "media/herberts-dream/20240322-dsc01260-1600.jpg"
 width = 1600
 height = 1077
-alt = "Herbert’s Dream — Part 2: The battle for Arrakis — Plate 15"
+alt = "Нож, общий план — инфракрасное ч/б, интерьер · 22.03.2024"
+caption = "Нож, общий план — инфракрасное ч/б, интерьер · 22.03.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240322-dsc01368-720.webp"
@@ -187,7 +198,8 @@ webp_md = "media/herberts-dream/20240322-dsc01368-1200.webp"
 src_lg = "media/herberts-dream/20240322-dsc01368-1600.jpg"
 width = 1207
 height = 1600
-alt = "Herbert’s Dream — Part 2: The battle for Arrakis — Plate 16"
+alt = "Нож у горла — инфракрасное ч/б, интерьер · 22.03.2024"
+caption = "Нож у горла — инфракрасное ч/б, интерьер · 22.03.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240425-dsc04814-720.webp"
@@ -195,16 +207,16 @@ webp_md = "media/herberts-dream/20240425-dsc04814-1200.webp"
 src_lg = "media/herberts-dream/20240425-dsc04814-1600.jpg"
 width = 1600
 height = 1600
-alt = "Herbert’s Dream — Part 2: The battle for Arrakis — Plate 17"
+alt = "Экраноплан «Лунь» — инфракрасное ч/б, Дербент · 25.04.2024"
+caption = "Экраноплан «Лунь» — инфракрасное ч/б, Дербент · 25.04.2024"
 
 [[extra.sections]]
-heading = "Part 3: Fear is the little-death that brings total obliteration"
+heading = "Часть 3: Страх — это малая смерть, влекущая за собой полное уничтожение"
 paragraphs = [
-  "The Bene Gesserit litany against fear finds profound resonance in infrared photography’s revelation of invisible realities. Just as human vision confines us to 400-700 nanometers of the electromagnetic spectrum, fear constrains consciousness to equally narrow perceptual boundaries.",
-  "Neuroscientific research demonstrates that the amygdala processes threatening stimuli in under 120 milliseconds through pathways bypassing conscious awareness, creating fear responses to signals our mind never registers. This mirrors infrared photography’s fundamental premise: vast domains of reality exist beyond natural perception, requiring technological augmentation to overcome biological limitations.",
-  "When we photograph in infrared, materials appearing identical in visible light—black fabrics, human skin, foliage—reveal their true spectral signatures, exposing hidden differentiation independent of human perception.",
-  "Dune: Part II is the first major production to showcase infrared’s distinctive visual language as a primary storytelling element rather than a concealed technical.",
-  "1 · Sunburst over the dune — infrared B&W, Sarykum2 · Cave mouth above the canyon — infrared B&W, Sulak3 · Sulak canyon, a boat — infrared B&W, Sulak4 · The little-death — infrared B&W, river5 · The corpse pose — infrared B&W, studio floor",
+  "Литания Бене Гессерит против страха начинается с признания: страх сужает. Человеческий глаз устроен так же — из всего электромагнитного спектра он берёт полосу от 400 до 700 нанометров и называет её светом. Всё, что за краем, для нас даже не темнота, а отсутствие.",
+  "Страх работает быстрее зрения. В 2016 году нейрофизиологи записали активность миндалины напрямую, через электроды у пациентов с эпилепсией: на испуганное лицо она откликалась через 74 миллисекунды — раньше, чем на то же лицо отвечала зрительная кора, то есть раньше, чем человек понимал, что именно видит. Тело уже боится того, чего сознание ещё не заметило. Инфракрасная фотография стоит на том же допущении, только с обратным знаком: за краем восприятия лежит огромная область, и до неё можно дотянуться прибором.",
+  "В ближнем инфракрасном вещи, одинаковые для глаза, расходятся. Чёрная синтетика отражает его и выходит на снимке белой, чёрная шерсть остаётся чёрной; листва вспыхивает, кожа делается восковой, вода чернеет, потому что поглощает инфракрасное почти целиком. Серия снята сквозь три фильтра — 670, 760 и 850 нанометров, на NEX-6, ILCE-6000 и ILCE-7S; чем дальше от красного края, тем резче расхождение. Отсюда кадры этой части: вспышка солнца над гребнем Сарыкума, в которой человек почти растворяется; пещерный проём над чёрной водой каньона; тело в этой воде — та самая маленькая смерть; и последняя поза, «труп» на паркете.",
+  "Инфракрасное в кино почти сто лет прятали. На ИК-плёнку в старом Голливуде снимали ночь днём, а в «Nope» (2022) Хойте ван Хойтема делал то же самое на переделанной Alexa 65 — зритель не должен был ничего заметить. «Дюна: Часть вторая», пожалуй, первый большой фильм, где инфракрасное показано в лоб, как язык: арена Гьеди Прайм под чёрным солнцем снята именно так, и бледный Фейд-Раута на экране — просто человек в ближнем ИК. Мой Фейд снят 22 марта 2024 года, через три недели после премьеры.",
 ]
 
 [[extra.sections.plates]]
@@ -213,7 +225,8 @@ webp_md = "media/herberts-dream/20240420-dsc02065-1200.webp"
 src_lg = "media/herberts-dream/20240420-dsc02065-1600.jpg"
 width = 1068
 height = 1600
-alt = "Herbert’s Dream — Part 3: Fear is the little-death that brings total obliteration — Plate 18"
+alt = "Вспышка солнца над дюной — инфракрасное ч/б, Сарыкум · 20.04.2024"
+caption = "Вспышка солнца над дюной — инфракрасное ч/б, Сарыкум · 20.04.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240423-dsc03995-720.webp"
@@ -221,7 +234,8 @@ webp_md = "media/herberts-dream/20240423-dsc03995-1200.webp"
 src_lg = "media/herberts-dream/20240423-dsc03995-1600.jpg"
 width = 1600
 height = 1068
-alt = "Herbert’s Dream — Part 3: Fear is the little-death that brings total obliteration — Plate 19"
+alt = "Пещерный проём над каньоном — инфракрасное ч/б, Сулак · 23.04.2024"
+caption = "Пещерный проём над каньоном — инфракрасное ч/б, Сулак · 23.04.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240424-dsc02212-720.webp"
@@ -229,7 +243,8 @@ webp_md = "media/herberts-dream/20240424-dsc02212-1200.webp"
 src_lg = "media/herberts-dream/20240424-dsc02212-1600.jpg"
 width = 1452
 height = 1600
-alt = "Herbert’s Dream — Part 3: Fear is the little-death that brings total obliteration — Plate 20"
+alt = "Сулакский каньон, лодка — инфракрасное ч/б, Сулак · 24.04.2024"
+caption = "Сулакский каньон, лодка — инфракрасное ч/б, Сулак · 24.04.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240421-dsc02739-720.webp"
@@ -237,7 +252,8 @@ webp_md = "media/herberts-dream/20240421-dsc02739-1200.webp"
 src_lg = "media/herberts-dream/20240421-dsc02739-1600.jpg"
 width = 1600
 height = 1067
-alt = "Herbert’s Dream — Part 3: Fear is the little-death that brings total obliteration — Plate 21"
+alt = "Маленькая смерть — инфракрасное ч/б, река · 21.04.2024"
+caption = "Маленькая смерть — инфракрасное ч/б, река · 21.04.2024"
 
 [[extra.sections.plates]]
 webp_sm = "media/herberts-dream/20240322-dsc09982-720.webp"
@@ -245,7 +261,9 @@ webp_md = "media/herberts-dream/20240322-dsc09982-1200.webp"
 src_lg = "media/herberts-dream/20240322-dsc09982-1600.jpg"
 width = 1600
 height = 1154
-alt = "Herbert’s Dream — Part 3: Fear is the little-death that brings total obliteration — Plate 22"
+alt = "Поза «труп» — инфракрасное ч/б, пол студии · 22.03.2024"
+caption = "Поза «труп» — инфракрасное ч/б, пол студии · 22.03.2024"
+
 +++
 
-Dune read through the invisible spectrum — heroes, resource wars and the litany against fear, staged in the Sarykum dunes and Sulak canyon of Dagestan, standing in for Arrakis.
+«Дюна», прочитанная через невидимый спектр — герои, войны за ресурсы и литания против страха, разыгранные в дюнах Сарыкум и каньоне Сулак (Дагестан), которые здесь играют роль Арракиса. Каждая часть открывается исполнителями «как они есть», в обычном свете — а затем инфракрасное превращает их в героев Герберта: Пола, слитых воедино Барона и Фейда, Лиета Кайнса. Снято 21 марта — 25 апреля 2024 на конвертированных под ИК камерах Sony (ILCE-7S / ILCE-6000 / NEX-6) — чёрно-белое инфракрасное, один цветной IRchrome-кадр и четыре visible-портрета «до».

@@ -24,6 +24,9 @@ alt = "Дорога в Дамаск — Бейрут, порт"
 
 [[extra.sections]]
 heading = "Часть I · Бейрут, порт"
+paragraphs = [
+  "Фигура, сваренная из стали, искорёженной взрывом 2020 года. · Ч/Б",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/01-rtd-beirut-port-memorial-720.webp"
@@ -35,6 +38,9 @@ alt = "Дорога в Дамаск — Часть I · Бейрут, порт �
 
 [[extra.sections]]
 heading = "Часть II · Бейрут, центр"
+paragraphs = [
+  "Краны, билборды и открытый раскоп над наполовину отстроенным городом. · 590nm",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/02-rtd-beirut-downtown-aqueduct-skyline-720.webp"
@@ -70,6 +76,9 @@ alt = "Дорога в Дамаск — Часть II · Бейрут, цент�
 
 [[extra.sections]]
 heading = "Часть III · Бейрут, Национальный музей"
+paragraphs = [
+  "Антропоморфные саркофаги, спасённые в бетоне прямо на линии фронта. · ИК",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/06-rtd-beirut-museum-atrium-720.webp"
@@ -97,6 +106,9 @@ alt = "Дорога в Дамаск — Часть III · Бейрут, Наци
 
 [[extra.sections]]
 heading = "Часть IV · Сидон, Морской замок"
+paragraphs = [
+  "Дамба, сложенная из повторно использованных античных блоков; вечная ремонтная бригада за работой. · 720nm",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/09-rtd-sidon-castle-gate-passage-720.webp"
@@ -132,6 +144,9 @@ alt = "Дорога в Дамаск — Часть IV · Сидон, Морск�
 
 [[extra.sections]]
 heading = "Часть V · Сидон (Сайда)"
+paragraphs = [
+  "Рыбный рынок, давший городу его имя. · 590nm",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/13-rtd-sidon-market-street-scene-720.webp"
@@ -151,6 +166,9 @@ alt = "Дорога в Дамаск — Часть V · Сидон (Сайда) 
 
 [[extra.sections]]
 heading = "Часть VI · Баальбек"
+paragraphs = [
+  "Колоннада храма; блоки такого масштаба, который отказывается укладываться в глаз. · 590nm",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/15-rtd-baalbek-columns-framed-720.webp"
@@ -178,6 +196,9 @@ alt = "Дорога в Дамаск — Часть VI · Баальбек — к
 
 [[extra.sections]]
 heading = "Часть VII · Горный Ливан"
+paragraphs = [
+  "Придорожный военный мемориал, а дальше — грозовой свет над террасным нагорьем. · IRchrome",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/18-rtd-mount-lebanon-war-memorial-720.webp"
@@ -197,6 +218,9 @@ alt = "Дорога в Дамаск — Часть VII · Горный Лива�
 
 [[extra.sections]]
 heading = "Часть VIII · Маалюля"
+paragraphs = [
+  "Сгоревшая машина среди руин арамейского города. · ИК",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/20-rtd-maaloula-town-panorama-720.webp"
@@ -224,6 +248,9 @@ alt = "Дорога в Дамаск — Часть VIII · Маалюля — к
 
 [[extra.sections]]
 heading = "Часть IX · Хомс"
+paragraphs = [
+  "Жилые кварталы после трёх лет и трёх дней осады. · ИК",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/23-rtd-homs-apartment-blocks-720.webp"
@@ -251,6 +278,9 @@ alt = "Дорога в Дамаск — Часть IX · Хомс — кадр 2
 
 [[extra.sections]]
 heading = "Часть X · Пальмира"
+paragraphs = [
+  "Колоннада и монументальные ворота святилища. · 590nm",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/26-rtd-palmyra-colonnade-street-720.webp"
@@ -286,6 +316,9 @@ alt = "Дорога в Дамаск — Часть X · Пальмира — к�
 
 [[extra.sections]]
 heading = "Часть XI · Пальмира, музей"
+paragraphs = [
+  "Дверной проём и мурал с Халедом аль-Асаадом — археологом, который спрятал коллекцию. · ИК",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/30-rtd-palmyra-museum-doorway-portrait-720.webp"
@@ -297,6 +330,9 @@ alt = "Дорога в Дамаск — Часть XI · Пальмира, му�
 
 [[extra.sections]]
 heading = "Часть XII · Босра"
+paragraphs = [
+  "Коллеги на стене базальтовой крепости, продержавшейся до конца войны. · IRchrome",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/31-rtd-bosra-fortress-corridor-720.webp"
@@ -332,6 +368,9 @@ alt = "Дорога в Дамаск — Часть XII · Босра — кад�
 
 [[extra.sections]]
 heading = "Часть XIII · Босра"
+paragraphs = [
+  "Семья в каменном доме среди переселенцев. · ИК",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/35-rtd-bosra-family-doorway-720.webp"
@@ -351,6 +390,9 @@ alt = "Дорога в Дамаск — Часть XIII · Босра — кад
 
 [[extra.sections]]
 heading = "Часть XIV · Дамаск"
+paragraphs = [
+  "Панорама в конце дороги (две проявки — документальная и открыточная). · 590nm",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/37-rtd-damascus-panorama-documentary-720.webp"
@@ -370,6 +412,9 @@ alt = "Дорога в Дамаск — Часть XIV · Дамаск — ка�
 
 [[extra.sections]]
 heading = "Часть XV · Дамаск"
+paragraphs = [
+  "Церковь Святого Павла, Баб-Кисан — конец одной дороги, чтобы начать следующую. · Ч/Б (телефон)",
+]
 
 [[extra.sections.plates]]
 webp_sm = "media/road-to-damascus/39-rtd-damascus-church-saint-paul-finale-720.webp"

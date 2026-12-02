@@ -19,14 +19,14 @@
 
 {% block content %}
 <header class="container page-header">
-  <p class="eyebrow">Архив · {{ section.pages | length }} серий</p>
+  <p class="eyebrow">{{ trans(key="archive_label", lang=lang) }} · {{ section.pages | length }} {{ trans(key="series_word", lang=lang) }}</p>
   <h1 class="page-header__title">{{ section.title }}</h1>
   {% if section.description %}
   <p class="page-header__lead">{{ section.description }}</p>
   {% endif %}
 </header>
 
-<section class="container" aria-label="Список серий">
+<section class="container" aria-label="{{ section.title }}">
   <div class="archive-grid">
     {% for item in section.pages %}
     <article>
@@ -51,7 +51,7 @@
         <div class="series-card__head">
           <h2 class="series-card__title">{{ item.title }}</h2>
           {% if item.extra.plate_count %}
-          <span class="series-card__count">{{ item.extra.plate_count }} кадров</span>
+          <span class="series-card__count">{{ item.extra.plate_count }} {{ trans(key="plates_word", lang=lang) }}</span>
           {% endif %}
         </div>
         {% if item.description %}

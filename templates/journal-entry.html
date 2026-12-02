@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}{{ page.title }} — Полевой журнал · {{ config.title }}{% endblock %}
+{% block title %}{{ page.title }} — {{ trans(key="nav_journal", lang=lang) }} · {{ config.title }}{% endblock %}
 {% block description %}{{ page.description | default(value=config.description) }}{% endblock %}
 {% block og_type %}article{% endblock %}
 {% block og_title %}{{ page.title }} — {{ config.title }}{% endblock %}
@@ -25,7 +25,7 @@
   {% if page.date %}"datePublished": "{{ page.date | date(format='%Y-%m-%d') }}",{% endif %}
   "author": {
     "@type": "Person",
-    "name": "{{ config.extra.author_name }}"
+    "name": "{{ trans(key='author_name', lang=lang) }}"
   },
   "mainEntityOfPage": "{{ page.permalink | safe }}"
 }
@@ -37,10 +37,10 @@
 <article class="container">
   <header class="page-header">
     <p class="eyebrow">
-      <a href="{{ get_url(path='field-journal/') }}">Полевой журнал</a>
+      <a href="{{ get_url(path='field-journal/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_journal", lang=lang) }}</a>
       {% if page.date %} · {{ page.date | date(format="%Y-%m-%d") }}{% endif %}
       {% if page.extra.category %} · {{ page.extra.category }}{% endif %}
-      {% if read_mins %} · {{ read_mins }} мин чтения{% endif %}
+      {% if read_mins %} · {{ read_mins }} {{ trans(key="min_read", lang=lang) }}{% endif %}
     </p>
     <h1 class="page-header__title">{{ page.title }}</h1>
     {% if page.description %}
@@ -134,7 +134,7 @@
             {% if blk.text %}<p class="journal-callout__body">{{ blk.text }}</p>{% endif %}
             <div class="journal-callout__actions">
               {% if blk.internal_path %}
-              <a class="btn btn--primary" href="{{ get_url(path=blk.internal_path) }}">{{ blk.cta_label }}</a>
+              <a class="btn btn--primary" href="{{ get_url(path=blk.internal_path, lang=lang, trailing_slash=true) }}">{{ blk.cta_label }}</a>
               {% endif %}
               {% if blk.secondary_url %}
               <a class="btn btn--ghost" href="{{ blk.secondary_url }}" target="_blank" rel="noopener noreferrer">{{ blk.secondary_label }}</a>
@@ -148,8 +148,8 @@
     {% endif %}
   </div>
 
-  <nav class="series-nav" aria-label="Навигация по статьям">
-    <a class="btn btn--ghost" href="{{ get_url(path='field-journal/') }}">← Назад в Полевой журнал</a>
+  <nav class="series-nav" aria-label="Article navigation">
+    <a class="btn btn--ghost" href="{{ get_url(path='field-journal/', lang=lang, trailing_slash=true) }}">← {{ trans(key="back_journal", lang=lang) }}</a>
     <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
       {% if page.higher %}
       <a class="btn btn--ghost" href="{{ page.higher.permalink | safe }}">← {{ page.higher.title }}</a>

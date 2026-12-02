@@ -9,20 +9,19 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "{{ config.extra.author_name }}",
+  "name": "{{ trans(key='author_name', lang=lang) }}",
   "url": "{{ page.permalink | safe }}",
   "email": "mailto:{{ config.extra.contact_email }}",
-  "jobTitle": "{{ config.extra.author_role }}",
+  "jobTitle": "{{ trans(key='author_role', lang=lang) }}",
   "homeLocation": {
     "@type": "Place",
-    "name": "{{ config.extra.author_location }}"
+    "name": "{{ trans(key='author_location', lang=lang) }}"
   },
   "sameAs": [
     "{{ config.extra.instagram_url }}",
     "{{ config.extra.telegram_url }}",
     "{{ config.extra.facebook_url }}",
-    "{{ config.extra.linkedin_url }}",
-    "{{ config.extra.english_site_url }}"
+    "{{ config.extra.linkedin_url }}"
   ]
 }
 </script>
@@ -31,12 +30,20 @@
 {% block content %}
 <header class="container page-header about-hero">
   <div class="about-hero__text">
-    <p class="eyebrow">Обо мне · {{ config.extra.author_name }}</p>
+    <p class="eyebrow">{{ trans(key="nav_about", lang=lang) }} · {{ trans(key="author_name", lang=lang) }}</p>
+    {% if lang == "ru" %}
     <h1 class="page-header__title">
       Фотограф инфракрасного света.<br>
       Историк искусства.<br>
       <span style="color: #e06d61;">Визуальный археолог.</span>
     </h1>
+    {% else %}
+    <h1 class="page-header__title">
+      Infrared photographer.<br>
+      Art historian.<br>
+      <span style="color: #e06d61;">Visual archaeologist.</span>
+    </h1>
+    {% endif %}
     {% if page.description %}
     <p class="page-header__lead">{{ page.description }}</p>
     {% endif %}
@@ -46,7 +53,7 @@
       class="about-figure__link"
       href="{{ get_url(path='media/about/01-hero-portrait-1600.jpg') }}"
       data-lightbox="about"
-      data-alt="Портрет Александра Королёва со штангенциркулем у гипсового бюста Давида">
+      data-alt="{{ trans(key='about_portrait_alt', lang=lang) }}">
       <picture>
         <source
           type="image/webp"
@@ -56,7 +63,7 @@
           src="{{ get_url(path='media/about/01-hero-portrait-1600.jpg') }}"
           width="1084"
           height="1600"
-          alt="Портрет Александра Королёва со штангенциркулем у гипсового бюста Давида"
+          alt="{{ trans(key='about_portrait_alt', lang=lang) }}"
           fetchpriority="high"
           decoding="async">
       </picture>
@@ -64,19 +71,19 @@
   </figure>
 </header>
 
-<section class="container" aria-label="Краткая справка об авторе">
+<section class="container" aria-label="Author profile summary">
   <div class="facts-grid">
     <div>
-      <p class="eyebrow">Живёт</p>
-      <p class="display facts-grid__val">{{ config.extra.author_location }}</p>
+      <p class="eyebrow">{{ trans(key="facts_location", lang=lang) }}</p>
+      <p class="display facts-grid__val">{{ trans(key="author_location", lang=lang) }}</p>
     </div>
     <div>
-      <p class="eyebrow">Работает с</p>
-      <p class="display facts-grid__val">2017</p>
+      <p class="eyebrow">{{ trans(key="facts_since", lang=lang) }}</p>
+      <p class="display facts-grid__val">{{ trans(key="facts_since_val", lang=lang) }}</p>
     </div>
     <div>
-      <p class="eyebrow">Языки</p>
-      <p class="display facts-grid__val">Русский · Английский</p>
+      <p class="eyebrow">{{ trans(key="facts_langs", lang=lang) }}</p>
+      <p class="display facts-grid__val">{{ trans(key="facts_langs_val", lang=lang) }}</p>
     </div>
   </div>
 </section>
@@ -134,10 +141,10 @@
   </div>
 
   <div class="series-nav">
-    <a class="btn btn--primary" href="{{ get_url(path='contacts/') }}">Контакты</a>
+    <a class="btn btn--primary" href="{{ get_url(path='contacts/', lang=lang, trailing_slash=true) }}">{{ trans(key="about_cta_contacts", lang=lang) }}</a>
     <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
-      <a class="btn btn--ghost" href="{{ get_url(path='research-archives/') }}">Серии</a>
-      <a class="btn btn--ghost" href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Инфракрасная хроника ↗</a>
+      <a class="btn btn--ghost" href="{{ get_url(path='research-archives/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_archives", lang=lang) }}</a>
+      <a class="btn btn--ghost" href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">{{ trans(key="about_cta_chronicle", lang=lang) }} ↗</a>
     </div>
   </div>
 </article>

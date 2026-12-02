@@ -6,7 +6,7 @@
 
 {% block content %}
 <header class="container page-header">
-  <p class="eyebrow">Прямая связь</p>
+  <p class="eyebrow">{{ trans(key="contacts_eyebrow", lang=lang) }}</p>
   <h1 class="page-header__title">{{ page.title }}</h1>
   {% if page.description %}
   <p class="page-header__lead">{{ page.description }}</p>
@@ -18,29 +18,31 @@
     <div class="panel">
       <div>
         <p class="eyebrow eyebrow--accent">Email</p>
-        <h2 class="panel__title">Исследовательские и рабочие запросы</h2>
-        {% if page.content %}
+        <h2 class="panel__title">{{ trans(key="contacts_email_heading", lang=lang) }}</h2>
         <div class="prose" style="margin-top: 1rem;">
           {{ page.content | safe }}
         </div>
-        {% endif %}
         <a class="contact-email" href="mailto:{{ config.extra.contact_email }}">{{ config.extra.contact_email }}</a>
       </div>
-      <p class="eyebrow">{{ config.extra.author_name }} · {{ config.extra.author_location }}</p>
+      <p class="eyebrow">{{ trans(key="author_name", lang=lang) }} · {{ trans(key="author_location", lang=lang) }}</p>
     </div>
 
     <div class="panel">
       <div>
-        <p class="eyebrow">Публичные каналы</p>
-        <h2 class="panel__title">Архивы, таймлайны и профили</h2>
+        <p class="eyebrow">{{ trans(key="contacts_channels_eyebrow", lang=lang) }}</p>
+        <h2 class="panel__title">{{ trans(key="contacts_channels_heading", lang=lang) }}</h2>
         <ul class="link-list">
           <li><a href="{{ config.extra.instagram_url }}" target="_blank" rel="noopener noreferrer">Instagram (@irchromeart) ↗</a></li>
           <li><a href="{{ config.extra.telegram_url }}" target="_blank" rel="noopener noreferrer">Telegram (@irchrome) ↗</a></li>
           <li><a href="{{ config.extra.facebook_url }}" target="_blank" rel="noopener noreferrer">Facebook (@irchromeart) ↗</a></li>
           <li><a href="{{ config.extra.linkedin_url }}" target="_blank" rel="noopener noreferrer">LinkedIn (in/irchrome) ↗</a></li>
-          <li><a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Исторический таймлайн (1910–2026) ↗</a></li>
-          <li><a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Таймлайн цифровой эры ↗</a></li>
-          <li><a href="{{ config.extra.english_site_url }}" target="_blank" rel="noopener noreferrer">English Site (irchrome.art) ↗</a></li>
+          <li><a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">{{ trans(key="nav_timeline_hist", lang=lang) }} ↗</a></li>
+          <li><a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">{{ trans(key="nav_timeline_dig", lang=lang) }} ↗</a></li>
+          {% if lang == "ru" %}
+          <li><a href="{{ get_url(path='/', lang='en', trailing_slash=true) }}" hreflang="en">English version (irchrome.art)</a></li>
+          {% else %}
+          <li><a href="{{ get_url(path='/', lang='ru', trailing_slash=true) }}" hreflang="ru">Русская версия (/ru/)</a></li>
+          {% endif %}
         </ul>
       </div>
     </div>

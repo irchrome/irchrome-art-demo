@@ -3,6 +3,8 @@
 (function () {
   "use strict";
 
+  var isRu = ((document.documentElement.lang || "").toLowerCase().indexOf("ru") === 0);
+
   // Close native <details> mobile menu on Escape or link click
   var navDetails = document.querySelector(".nav-mobile");
   if (navDetails) {
@@ -28,19 +30,19 @@
 
   var dialog = document.createElement("dialog");
   dialog.className = "lightbox";
-  dialog.setAttribute("aria-label", "Просмотр фотографии");
+  dialog.setAttribute("aria-label", isRu ? "Просмотр фотографии" : "Photograph viewer");
   dialog.innerHTML =
     '<div class="lightbox__inner">' +
     '  <div class="lightbox__top">' +
     '    <span class="eyebrow" data-lb-counter></span>' +
-    '    <button type="button" class="btn btn--ghost" data-lb-close>Закрыть</button>' +
+    '    <button type="button" class="btn btn--ghost" data-lb-close>' + (isRu ? "Закрыть" : "Close") + '</button>' +
     "  </div>" +
     '  <div class="lightbox__stage"><img alt="" data-lb-img></div>' +
     '  <div class="lightbox__bottom">' +
     '    <p class="lightbox__caption" data-lb-caption></p>' +
     '    <div class="lightbox__controls">' +
-    '      <button type="button" class="btn btn--ghost" data-lb-prev>Назад</button>' +
-    '      <button type="button" class="btn btn--ghost" data-lb-next>Вперёд</button>' +
+    '      <button type="button" class="btn btn--ghost" data-lb-prev>' + (isRu ? "Назад" : "Prev") + '</button>' +
+    '      <button type="button" class="btn btn--ghost" data-lb-next>' + (isRu ? "Вперёд" : "Next") + '</button>' +
     "    </div>" +
     "  </div>" +
     "</div>";
@@ -57,7 +59,7 @@
     imgEl.src = a.getAttribute("href");
     imgEl.alt = a.getAttribute("data-alt") || "";
     capEl.textContent = a.getAttribute("data-caption") || a.getAttribute("data-alt") || "";
-    cntEl.textContent = "Кадр " + (current + 1) + " / " + links.length;
+    cntEl.textContent = (isRu ? "Кадр " : "Plate ") + (current + 1) + " / " + links.length;
   }
 
   links.forEach(function (a, idx) {
@@ -92,6 +94,7 @@
 (function () {
   "use strict";
 
+  var isRu = ((document.documentElement.lang || "").toLowerCase().indexOf("ru") === 0);
   var root = document.querySelector("[data-bib-root]");
   if (!root) return;
 
@@ -142,7 +145,9 @@
     });
 
     if (statusEl) {
-      statusEl.textContent = "Показано " + shown + " из " + total + " записей";
+      statusEl.textContent = isRu
+        ? ("Показано " + shown + " из " + total + " записей")
+        : ("Showing " + shown + " of " + total + " entries");
     }
   }
 

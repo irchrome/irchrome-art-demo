@@ -1,11 +1,10 @@
 +++
-title = "Контакты"
-description = "Прямая почта и публичные каналы — Александр Королёв (IR & Chrome ART)."
-path = "/contacts/"
+title = "Contacts"
+description = "Direct email for research, editorial, exhibition, and institutional inquiries, plus verified public channels."
 aliases = ["/contact/", "/book-a-shoot/"]
 template = "contacts.html"
 +++
 
-По исследовательской переписке, выставкам, редакционным публикациям, кураторским проектам и лицензированию изображений пишите напрямую на почту.
+For research correspondence, exhibitions, editorial publications, curatorial inquiries, or image licensing, write directly by email.
 
-На этом сайте нет интернет-магазина, прайс-листа и автоматических форм заказа: любые профессиональные и академические разговоры начинаются с прямого письма.
+There is no online shop, pricing list, or automated order form on this site; all professional and academic discussions begin with a direct message.

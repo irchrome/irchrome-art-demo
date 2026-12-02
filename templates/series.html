@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}{{ page.title }} — Серии · {{ config.title }}{% endblock %}
+{% block title %}{{ page.title }} — {{ trans(key="nav_archives", lang=lang) }} · {{ config.title }}{% endblock %}
 {% block description %}{{ page.description | default(value=config.description) }}{% endblock %}
 {% block og_type %}article{% endblock %}
 {% block og_title %}{{ page.title }} — {{ config.title }}{% endblock %}
@@ -23,7 +23,7 @@
   "url": "{{ page.permalink | safe }}",
   "author": {
     "@type": "Person",
-    "name": "{{ config.extra.author_name }}"
+    "name": "{{ trans(key='author_name', lang=lang) }}"
   }{% if page.extra.cover %},
   "image": {
     "@type": "ImageObject",
@@ -60,7 +60,7 @@
 
   <header class="container series-hero__header">
     <p class="eyebrow">
-      <a href="{{ get_url(path='research-archives/') }}">Серии</a>
+      <a href="{{ get_url(path='research-archives/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_archives", lang=lang) }}</a>
       {% if page.extra.eyebrow %} · {{ page.extra.eyebrow }}{% endif %}
     </p>
     <h1 class="page-header__title">{{ page.title }}</h1>
@@ -75,12 +75,12 @@
       {% if page.extra.location %}<span>{{ page.extra.location }}</span>{% endif %}
       {% if page.extra.period %}<span>{{ page.extra.period }}</span>{% endif %}
       {% if page.extra.technique %}<span>{{ page.extra.technique }}</span>{% endif %}
-      {% if page.extra.plate_count %}<span>{{ page.extra.plate_count }} кадров</span>{% endif %}
+      {% if page.extra.plate_count %}<span>{{ page.extra.plate_count }} {{ trans(key="plates_word", lang=lang) }}</span>{% endif %}
     </div>
   </header>
 
   {% if page.content %}
-  <section class="container" aria-label="Текст серии">
+  <section class="container" aria-label="Series essay">
     <div class="prose">
       {{ page.content | safe }}
     </div>
@@ -90,7 +90,7 @@
   {% if page.extra.sections %}
   <div class="container">
     {% for grp in page.extra.sections %}
-    <section class="series-section" aria-label="{{ grp.heading | default(value='Кадры') }}">
+    <section class="series-section" aria-label="{{ grp.heading | default(value='Plates') }}">
       {% if grp.heading %}
       <h2 class="series-section__heading">{{ grp.heading }}</h2>
       {% endif %}
@@ -138,8 +138,8 @@
   </div>
   {% endif %}
 
-  <nav class="container series-nav" aria-label="Навигация по сериям">
-    <a class="btn btn--ghost" href="{{ get_url(path='research-archives/') }}">← Все серии</a>
+  <nav class="container series-nav" aria-label="Series navigation">
+    <a class="btn btn--ghost" href="{{ get_url(path='research-archives/', lang=lang, trailing_slash=true) }}">← {{ trans(key="back_archives", lang=lang) }}</a>
     <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
       {% if page.higher %}
       <a class="btn btn--ghost" href="{{ page.higher.permalink | safe }}">← {{ page.higher.title }}</a>

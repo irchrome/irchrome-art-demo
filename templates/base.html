@@ -1,15 +1,33 @@
+{% set en_url = get_url(path="/", lang="en", trailing_slash=true) %}
+{% set ru_url = get_url(path="/", lang="ru", trailing_slash=true) %}
+{% if page is defined and page.translations %}
+  {% for tr in page.translations %}
+    {% if tr.lang == "en" %}{% set_global en_url = tr.permalink %}{% endif %}
+    {% if tr.lang == "ru" %}{% set_global ru_url = tr.permalink %}{% endif %}
+  {% endfor %}
+{% elif section is defined and section.translations %}
+  {% for tr in section.translations %}
+    {% if tr.lang == "en" %}{% set_global en_url = tr.permalink %}{% endif %}
+    {% if tr.lang == "ru" %}{% set_global ru_url = tr.permalink %}{% endif %}
+  {% endfor %}
+{% endif %}
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}{{ config.title }}{% endblock %}</title>
-  <meta name="description" content="{% block description %}{{ config.description }}{% endblock %}">
+  <meta name="description" content="{% block description %}{{ trans(key='site_description', lang=lang) }}{% endblock %}">
   <meta name="robots" content="{{ config.extra.robots_meta }}">
   {% block canonical %}
     {% if current_url %}
   <link rel="canonical" href="{{ current_url | safe }}">
     {% endif %}
+  {% endblock %}
+  {% block hreflang %}
+  <link rel="alternate" hreflang="en" href="{{ en_url | safe }}">
+  <link rel="alternate" hreflang="ru" href="{{ ru_url | safe }}">
+  <link rel="alternate" hreflang="x-default" href="{{ en_url | safe }}">
   {% endblock %}
   <link rel="icon" type="image/svg+xml" href="{{ get_url(path='favicon.svg') }}">
   <link rel="stylesheet" href="{{ get_url(path='css/site.css') }}">
@@ -17,7 +35,7 @@
   <meta property="og:site_name" content="{{ config.title }}">
   <meta property="og:type" content="{% block og_type %}website{% endblock %}">
   <meta property="og:title" content="{% block og_title %}{{ config.title }}{% endblock %}">
-  <meta property="og:description" content="{% block og_description %}{{ config.description }}{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}{{ trans(key='site_description', lang=lang) }}{% endblock %}">
   {% if current_url %}
   <meta property="og:url" content="{{ current_url | safe }}">
   {% endif %}
@@ -28,49 +46,63 @@
   {% block structured_data %}{% endblock %}
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+  <a class="skip-link" href="#main-content">{{ trans(key="skip_link", lang=lang) }}</a>
 
   {% if config.extra.demo_banner %}
-  <aside class="demo-bar" aria-label="Уведомление о демо-версии">
+  <aside class="demo-bar" aria-label="Demo environment notice">
     <div class="demo-bar__inner">
-      <span>Демо-сборка (RU) · Не индексируется (noindex, follow)</span>
-      <span>Основной сайт: <a href="{{ config.extra.english_site_url }}" rel="noopener noreferrer">irchrome.art</a> · Текущее зеркало: <a href="https://ru.irchrome.art/" rel="noopener noreferrer">ru.irchrome.art</a></span>
+      <span>{{ trans(key="demo_notice", lang=lang) }}</span>
+      <span>{{ trans(key="demo_live_label", lang=lang) }} <a href="https://irchrome.art/" rel="noopener noreferrer">irchrome.art</a></span>
     </div>
   </aside>
   {% endif %}
 
   <header class="site-header">
     <div class="container site-header__bar">
-      <a class="brand" href="{{ get_url(path='/') }}" aria-label="{{ config.title }} — Главная">
+      <a class="brand" href="{{ get_url(path='/', lang=lang, trailing_slash=true) }}" aria-label="{{ config.title }} — {{ trans(key='nav_home', lang=lang) }}">
         <span class="brand__mark" aria-hidden="true"></span>
         <span class="brand__name">{{ config.title }}</span>
       </a>
 
-      <nav class="nav-desktop" aria-label="Основная навигация">
-        {% set cur = current_path | default(value="") %}
-        <a href="{{ get_url(path='research-archives/') }}"{% if "/research-archives" in cur %} aria-current="page"{% endif %}>Серии</a>
-        <a href="{{ get_url(path='field-journal/') }}"{% if "/field-journal" in cur %} aria-current="page"{% endif %}>Полевой журнал</a>
-        <a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Таймлайн ↗</a>
-        <a href="{{ get_url(path='about/') }}"{% if "/about" in cur %} aria-current="page"{% endif %}>Обо мне</a>
-        <a href="{{ get_url(path='contacts/') }}"{% if "/contacts" in cur %} aria-current="page"{% endif %}>Контакты</a>
-      </nav>
-
-      <details class="nav-mobile">
-        <summary class="nav-mobile__toggle">Меню</summary>
-        <nav class="nav-mobile__panel" aria-label="Мобильное меню">
-          <ul class="nav-mobile__list">
-            <li><a href="{{ get_url(path='/') }}">Главная</a></li>
-            <li><a href="{{ get_url(path='research-archives/') }}">Серии</a></li>
-            <li><a href="{{ get_url(path='field-journal/') }}">Полевой журнал</a></li>
-            <li><a href="{{ get_url(path='bibliography/') }}">Библиография</a></li>
-            <li><a href="{{ get_url(path='about/') }}">Обо мне</a></li>
-            <li><a href="{{ get_url(path='contacts/') }}">Контакты</a></li>
-            <li class="nav-mobile__sep"><a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Исторический таймлайн (1910–2026) ↗</a></li>
-            <li><a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Таймлайн цифровой эры ↗</a></li>
-            <li><a href="{{ config.extra.english_site_url }}" target="_blank" rel="noopener noreferrer">English Site (irchrome.art) ↗</a></li>
-          </ul>
+      <div class="header-right">
+        <nav class="nav-desktop" aria-label="Primary">
+          {% set cur = current_path | default(value="") %}
+          <a href="{{ get_url(path='research-archives/', lang=lang, trailing_slash=true) }}"{% if "/research-archives" in cur %} aria-current="page"{% endif %}>{{ trans(key="nav_archives", lang=lang) }}</a>
+          <a href="{{ get_url(path='field-journal/', lang=lang, trailing_slash=true) }}"{% if "/field-journal" in cur %} aria-current="page"{% endif %}>{{ trans(key="nav_journal", lang=lang) }}</a>
+          <a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">{{ trans(key="nav_chronicle", lang=lang) }} ↗</a>
+          <a href="{{ get_url(path='about/', lang=lang, trailing_slash=true) }}"{% if "/about" in cur %} aria-current="page"{% endif %}>{{ trans(key="nav_about", lang=lang) }}</a>
+          <a href="{{ get_url(path='contacts/', lang=lang, trailing_slash=true) }}"{% if "/contacts" in cur %} aria-current="page"{% endif %}>{{ trans(key="nav_contacts", lang=lang) }}</a>
         </nav>
-      </details>
+
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="{{ en_url | safe }}" hreflang="en"{% if lang == "en" %} aria-current="true"{% endif %}>EN</a>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
+          <a href="{{ ru_url | safe }}" hreflang="ru"{% if lang == "ru" %} aria-current="true"{% endif %}>RU</a>
+        </div>
+
+        <details class="nav-mobile">
+          <summary class="nav-mobile__toggle">{{ trans(key="nav_menu", lang=lang) }}</summary>
+          <nav class="nav-mobile__panel" aria-label="Mobile navigation">
+            <ul class="nav-mobile__list">
+              <li><a href="{{ get_url(path='/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_home", lang=lang) }}</a></li>
+              <li><a href="{{ get_url(path='research-archives/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_archives", lang=lang) }}</a></li>
+              <li><a href="{{ get_url(path='field-journal/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_journal", lang=lang) }}</a></li>
+              <li><a href="{{ get_url(path='bibliography/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_bibliography", lang=lang) }}</a></li>
+              <li><a href="{{ get_url(path='about/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_about", lang=lang) }}</a></li>
+              <li><a href="{{ get_url(path='contacts/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_contacts", lang=lang) }}</a></li>
+              <li class="nav-mobile__sep"><a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">{{ trans(key="nav_timeline_hist", lang=lang) }} ↗</a></li>
+              <li><a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">{{ trans(key="nav_timeline_dig", lang=lang) }} ↗</a></li>
+              <li class="nav-mobile__sep">
+                {% if lang == "ru" %}
+                <a href="{{ en_url | safe }}" hreflang="en">English version (EN)</a>
+                {% else %}
+                <a href="{{ ru_url | safe }}" hreflang="ru">Русская версия (RU)</a>
+                {% endif %}
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </div>
     </div>
   </header>
 
@@ -85,18 +117,22 @@
         <span class="brand__name">{{ config.title }}</span>
       </div>
 
-      <nav class="footer-nav" aria-label="Навигация в подвале">
-        <a href="{{ get_url(path='research-archives/') }}">Серии</a>
-        <a href="{{ get_url(path='field-journal/') }}">Полевой журнал</a>
-        <a href="{{ get_url(path='bibliography/') }}">Библиография</a>
-        <a href="{{ get_url(path='about/') }}">Обо мне</a>
-        <a href="{{ get_url(path='contacts/') }}">Контакты</a>
-        <a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Исторический таймлайн ↗</a>
-        <a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Таймлайн цифровой эры ↗</a>
-        <a href="{{ config.extra.english_site_url }}" target="_blank" rel="noopener noreferrer">English Site (irchrome.art) ↗</a>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="{{ get_url(path='research-archives/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_archives", lang=lang) }}</a>
+        <a href="{{ get_url(path='field-journal/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_journal", lang=lang) }}</a>
+        <a href="{{ get_url(path='bibliography/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_bibliography", lang=lang) }}</a>
+        <a href="{{ get_url(path='about/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_about", lang=lang) }}</a>
+        <a href="{{ get_url(path='contacts/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_contacts", lang=lang) }}</a>
+        <a href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">{{ trans(key="nav_timeline_hist_short", lang=lang) }} ↗</a>
+        <a href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">{{ trans(key="nav_timeline_dig", lang=lang) }} ↗</a>
+        {% if lang == "ru" %}
+        <a href="{{ en_url | safe }}" hreflang="en">EN</a>
+        {% else %}
+        <a href="{{ ru_url | safe }}" hreflang="ru">RU</a>
+        {% endif %}
       </nav>
 
-      <p class="footer-note">© 2026 {{ config.extra.author_name }} · {{ config.extra.author_location }}</p>
+      <p class="footer-note">© 2026 {{ trans(key="author_name", lang=lang) }} · {{ trans(key="author_location", lang=lang) }}</p>
     </div>
   </footer>
 

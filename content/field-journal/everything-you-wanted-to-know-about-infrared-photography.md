@@ -1,11 +1,10 @@
 +++
-title = "Всё, что вы хотели знать об инфракрасной фотографии (и не боялись спросить)"
-description = "Три мифа, один вопрос про физику и одно тревожное подозрение насчёт закона — по вопросам с занятий."
+title = "Everything You Wanted to Know About Infrared Photography (and Were Afraid to Ask)"
+description = "Three myths, one question about physics, and one uneasy suspicion about the law — answered once from years of teaching infrared photography."
 date = 2026-11-27
-path = "/field-journal/everything-you-wanted-to-know-about-infrared-photography/"
 
 [extra]
-category = "Методы"
+category = "Methods"
 
 [extra.cover]
 webp_sm = "media/field-journal/f0-near-infrared-myths-720.webp"
@@ -13,23 +12,24 @@ webp_md = "media/field-journal/f0-near-infrared-myths-1200.webp"
 src_lg = "media/field-journal/f0-near-infrared-myths-1600.jpg"
 width = 1600
 height = 1250
-alt = "Ближний инфракрасный кадр: модернистское бетонное здание за светящейся янтарной листвой на фоне тёмного неба"
+alt = "Near-infrared view of a modernist concrete building and lattice tower behind glowing amber foliage and a darkened, high-contrast sky"
+caption = "Reflected near infrared: foliage glows brightly (the Wood effect) while sky and glass darken under the filter."
 +++
 
-*По вопросам с занятий — очных и по зуму, — ученики их не выдумывают, они просто повторяются из года в год.*
+*Questions from class — in person and over Zoom. My students don't invent them. They just repeat, year after year.*
 
-За несколько лет занятий я примерно понял, из чего состоит голова человека, который впервые слышит про инфракрасную фотографию. Там три мифа, один вопрос про физику и одно тревожное подозрение насчёт закона. Формулировки каждый раз разные, суть одна и та же — чтобы не отвечать на них заново на каждом занятии, отвечу один раз здесь.
+After a few years of teaching, I have more or less mapped out what goes through the head of someone hearing about infrared photography for the first time. Three myths, one question about physics, and one uneasy suspicion about the law. The wording changes every time; the substance doesn't. So instead of answering them again at the next class, I'll answer them once, here.
 
-Первый миф — тепловизор. Нет. Тепловизор ловит тепло, которое излучают сами предметы, — это дальний инфракрасный диапазон, 8–14 микрон, и для него нужен отдельный сенсор с разрешением на уровне веб-камеры из нулевых. Моя камера работает в ближнем отражённом ИК, 700–1000 нм: это тот же солнечный свет, только отражённый от травы и неба и пойманный обычным кремниевым сенсором. В темноте она не снимет ровным счётом ничего — отражаться нечему. Горячую батарею в темноте я не сниму, а вот тепловизор снимет. Один этот вопрос экономит на занятии минут десять.
+Myth one: thermal cameras. No. A thermal camera catches heat radiating from objects themselves — that is far infrared, 8 to 14 microns, and it needs a sensor built specifically for the job, usually with the resolution of a 2000s webcam. My camera works in the near infrared, the reflected kind, 700 to 1000 nanometers: still sunlight, just bounced off grass and sky and caught by an ordinary silicon sensor. In the dark it records nothing at all — there is nothing to reflect. I cannot photograph a hot battery in a dark room. A thermal camera can. That one question alone saves about ten minutes of class.
 
-Второй миф ждёт чуть дальше в программе, обычно на словах «а можно всё это получить в фотошопе из обычного кадра». Нельзя, и дело не в мастерстве, а в физике. Живая листва отражает ближний инфракрасный свет почти целиком — это эффект Вуда. Из-за него деревья на инфракрасном снимке становятся белыми, а небо и вода, которые ИК почти не отражают, проваливаются в почти чёрное. В обычном RGB-кадре этой информации попросту нет: камера, которая его снимала, вырезала ближний ИК тем же фильтром, что стоит перед сенсором в каждой серийной камере, — hot mirror, который нужен ровно для одного: чтобы цвета на отпускных снимках не разъезжались. Перекрасить листву в белый вручную можно, но это будет раскраска по мотивам, а не то, что реально отразила листва в невидимой части спектра. Про это будет отдельный, куда более подробный пост — на два абзаца тема не сжимается.
+Myth two shows up a little later, usually as: *"Can't you just fake all this in Photoshop from a normal photo?"* You can't, and it is not a matter of skill — it's physics. Living leaves reflect near infrared almost completely; that is the Wood effect, and it is why trees glow bright white or amber in an infrared frame while sky and water, which barely reflect it at all, sink toward black. A normal RGB frame simply does not contain that information: the camera that shot it stripped out the near infrared with the hot mirror sitting in front of every consumer sensor for one reason only — so colors in vacation photos don't drift. You can repaint the leaves white by hand, sure, but that is illustration, not a record of what the foliage actually reflected in a part of the spectrum you cannot see. There is a whole separate post coming on this — the topic doesn't fit in two paragraphs.
 
-Третий вопрос обычно звучит агрессивнее: «а правда, что без raw снимать бессмысленно, будет красная каша?» Отчасти правда, отчасти уже миф — с современным raw-конвертером и кастомным профилем из jpeg тоже можно вытащить приличный результат, просто с меньшим запасом на правки. Отдельный разговор, к нему ещё вернусь в одном из следующих постов — там, где буду разбирать первые недели с переделанной камерой день за днём.
+The third question usually comes out more aggressive: *"Isn't it true you have to shoot raw, or you get red mush?"* Partly true, partly already a myth — with a modern raw converter and a custom profile, you can pull a decent result out of a JPEG too, just with less room to fix things later. Worth its own conversation, and I'll get to it in a future post, walking through the first weeks with a freshly converted camera, day by day.
 
-И отдельным пунктом — вопрос, который на занятиях не звучит прямым текстом, а прячется за напряжённым лицом: законно ли это вообще, не просвечивает ли инфракрасная камера одежду и стены. Не просвечивает — это миф из интернета, физика тут ни при чём, а сама съёмка ничем не отличается от обычной: те же ограничения (режимные объекты, частная территория, чужая приватность), никаких дополнительных. На таможне я всё равно вожу камеру либо с накрученным hot mirror фильтром, либо в чёрно-белом режиме — не потому что это незаконно, а чтобы не тратить десять минут на то же самое объяснение, которое вы сейчас прочитали за две.
+And separately — a question that never comes up in class in so many words, but hides behind a tense face instead: is any of this even legal — does an infrared camera see through clothes or walls? It doesn't. That is an internet myth with no physics behind it, and the shoot itself is no different from any other: the same rules apply (restricted sites, private property, other people's privacy), nothing extra. At customs I still carry the camera either with a hot mirror filter screwed on or set to black and white — not because it is illegal, but so I don't have to spend ten minutes giving the exact explanation you just read in two.
 
-Ради чего всё это — вопрос, который на занятиях задают реже прочих, обычно уже после того, как отсняли первый кадр и увидели, что получилось. Инфракрасное показывает знакомое место так, будто видишь его впервые: это жёсткий тренажёр по балансу белого и цвету, работать «на автомате» тут не выходит, и после этой школы обычная съёмка тоже становится увереннее. И да, в этом есть немного магии — я давно перестал этого стесняться.
+Why bother with any of it — a question that comes up less often than the rest, usually after someone has taken their first frame and seen what came out. Infrared shows a familiar place as if you were seeing it for the first time: it is a hard drill for white balance and color, autopilot doesn't work here, and after this kind of training ordinary shooting gets more confident too. And yes, there is a bit of magic in it. I stopped being embarrassed about that a while ago.
 
-За несколько лет вопросы почти не меняются, меняются только люди, которые их задают. Каждый раз кажется, что вот этот ученик наконец спросит что-то новое, — и почти каждый раз это снова тепловизор, фотошоп или таможня, просто в другом порядке. Человеческое любопытство работает предсказуемо: сталкиваясь с невидимым, почти все спрашивают одно и то же — и это интереснее самой инфракрасной физики.
+The questions barely change from year to year — only the people asking them do. Every time it feels like this student will finally ask something new, and almost every time it is the thermal camera, or Photoshop, or customs again, just in a different order. Human curiosity is predictable: faced with the invisible, almost everyone asks the same handful of things — and that is more interesting than the infrared physics itself.
 
-Дальше — подробно и по отдельности: почему ИК-пейзаж превратился в заезженный штамп и что в нём на самом деле трудно, почему инфракрасную фотографию нельзя правильно подделать в фотошопе (пост уже на следующей неделе), и откуда вообще взялась мода на розовые джунгли, которых в природе не бывает.
+More on each of these, one at a time: why the infrared landscape became such a worn-out cliché, and what is actually hard about it; why you cannot properly fake infrared in Photoshop; and where the fashion for pink jungles that do not exist in nature actually came from.

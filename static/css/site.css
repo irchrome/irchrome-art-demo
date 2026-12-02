@@ -375,6 +375,50 @@ ol {
   }
 }
 
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  .header-right {
+    gap: 1.5rem;
+  }
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding-left: 0.85rem;
+  border-left: 1px solid var(--border-strong);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.lang-switch a {
+  color: var(--muted-fg);
+  padding: 0.35rem 0.1rem;
+}
+
+.lang-switch a:hover {
+  color: var(--fg);
+}
+
+.lang-switch a[aria-current="true"] {
+  color: var(--fg);
+  border-bottom: 2px solid var(--accent);
+}
+
+.lang-switch__sep {
+  color: var(--border-strong);
+}
+
 /* Native <details> mobile navigation — works with zero JS */
 .nav-mobile {
   display: block;

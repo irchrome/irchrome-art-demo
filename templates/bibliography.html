@@ -10,21 +10,21 @@
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "{{ page.title }} — Инфракрасная фотография (1800–2026)",
+  "name": "{% if lang == 'ru' %}{{ page.title }} — Инфракрасная фотография (1800–2026){% else %}{{ page.title }} — Infrared Photography (1800–2026){% endif %}",
   "description": "{{ page.description | default(value=config.description) }}",
   "url": "{{ page.permalink | safe }}",
-  "inLanguage": "ru",
+  "inLanguage": "{{ lang }}",
   "dateModified": "{{ page.extra.updated | default(value='2026-11-28') }}",
-  "about": "Инфракрасная фотография",
+  "about": "{% if lang == 'ru' %}Инфракрасная фотография{% else %}Infrared Photography{% endif %}",
   "author": {
     "@type": "Person",
-    "name": "{{ config.extra.author_name }}",
-    "url": "{{ get_url(path='about/') }}"
+    "name": "{{ trans(key='author_name', lang=lang) }}",
+    "url": "{{ get_url(path='about/', lang=lang, trailing_slash=true) }}"
   },
   "isPartOf": {
     "@type": "WebSite",
     "name": "{{ config.title }}",
-    "url": "{{ get_url(path='/') }}"
+    "url": "{{ get_url(path='/', lang=lang, trailing_slash=true) }}"
   }
 }
 </script>
@@ -32,6 +32,7 @@
 
 {% block content %}
 <article class="container bib-page" data-bib-root>
+  {% if lang == "ru" %}
   <header class="page-header">
     <p class="eyebrow eyebrow--accent">Исследовательский аппарат · 1800–2026</p>
     <h1 class="page-header__title">{{ page.title }}</h1>
@@ -99,6 +100,75 @@
     </div>
     <p class="eyebrow bib-status" aria-live="polite" data-bib-status>Показано {{ page.extra.entry_count }} из {{ page.extra.entry_count }} записей</p>
   </section>
+  {% else %}
+  <header class="page-header">
+    <p class="eyebrow eyebrow--accent">PhD Research Apparatus · 1800–2026</p>
+    <h1 class="page-header__title">{{ page.title }}</h1>
+    {% if page.description %}
+    <p class="page-header__lead">{{ page.description }}</p>
+    {% endif %}
+
+    <div class="series-meta-bar">
+      <span>{{ page.extra.entry_count }} Verified Entries (B-001–B-194)</span>
+      <span>Cut-off {{ page.extra.updated }}</span>
+      <span>{{ page.extra.standards }}</span>
+    </div>
+
+    <div class="bib-actions">
+      <a class="btn btn--primary" href="{{ get_url(path=page.extra.ru_download) }}" download>Download Russian GOST Edition (.txt) ↓</a>
+      <a class="btn btn--ghost" href="{{ config.extra.chronicle_historical_url }}" target="_blank" rel="noopener noreferrer">Chronicle I (1910–2026) ↗</a>
+      <a class="btn btn--ghost" href="{{ config.extra.chronicle_digital_url }}" target="_blank" rel="noopener noreferrer">Chronicle II (Digital Era) ↗</a>
+    </div>
+  </header>
+
+  <section class="panel bib-standards" aria-label="Bibliographic standards">
+    <div>
+      <p class="eyebrow">Standards &amp; Conventions</p>
+      <h2 class="panel__title">Four GOST Standards · Bilingual Apparatus</h2>
+      <div class="prose" style="margin-top: 1rem; max-width: 78ch;">
+        <p>
+          Compiled under <strong>GOST R 7.0.100–2018</strong> (full ISBD-compatible bibliographic description, unabbreviated places of publication, content/media qualifiers), <strong>GOST R 7.0.80–2023</strong> (author heading with mandatory comma; works with four or more authors and edited volumes entered under title), <strong>GOST R 7.0.12–2011 / ISO 832</strong> (permitted abbreviations), and <strong>GOST R 7.0.5–2008</strong> (in-text, footnote, and endnote citation rules).
+        </p>
+        <p>
+          Russian, Japanese, and Chinese works appear here in Romanized transliteration with English title translations in square brackets <code>[...]</code> and language notes. The complete Cyrillic Russian GOST edition (sharing identical <code>B-001</code>–<code>B-194</code> IDs) is available via the <code>.txt</code> download above or on the <a href="{{ get_url(path='bibliography/', lang='ru', trailing_slash=true) }}" hreflang="ru">Russian bibliography page</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <nav class="bib-toc" aria-label="Bibliography sections">
+    <p class="eyebrow">Sections</p>
+    <ul class="bib-toc__list">
+      <li><a href="#sec-1">1. Origins &amp; Scientific Method (1800–1939)</a></li>
+      <li><a href="#sec-2">2. Military, Science &amp; Soviet School (1940–1991)</a></li>
+      <li><a href="#sec-3">3. Fine-Art Film &amp; Photobooks (1969–2020)</a></li>
+      <li><a href="#sec-4">4. Digital Turn &amp; Communities (1993–2026)</a></li>
+      <li><a href="#sec-5">5. Physics, Conservation &amp; Generative AI (2006–2026)</a></li>
+      <li><a href="#sec-6">6. Photography Theory &amp; Visual Studies</a></li>
+      <li><a href="#citation-guide">7. Citation Guide (GOST R 7.0.5–2008)</a></li>
+    </ul>
+  </nav>
+
+  <section class="bib-toolbar" aria-label="Filter bibliography" hidden data-bib-toolbar>
+    <div class="bib-search">
+      <label class="eyebrow" for="bib-query">Search entries (author, title, year, DOI, B-ID, or ch1/ch2 tag)</label>
+      <div class="bib-search__row">
+        <input id="bib-query" class="bib-search__input" type="search" placeholder="e.g. Wood, Aerochrome, 1957, Soloviev, B-041, ch2-" autocomplete="off" data-bib-input>
+        <button type="button" class="btn btn--ghost" data-bib-reset>Reset</button>
+      </div>
+    </div>
+    <div class="bib-pills" role="group" aria-label="Filter by section">
+      <button type="button" class="bib-pill is-active" data-bib-filter="all">All ({{ page.extra.entry_count }})</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-1">1 · 1800–1939</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-2">2 · 1940–1991</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-3">3 · Film Art</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-4">4 · Digital</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-5">5 · Science &amp; AI</button>
+      <button type="button" class="bib-pill" data-bib-filter="sec-6">6 · Theory</button>
+    </div>
+    <p class="eyebrow bib-status" aria-live="polite" data-bib-status>Showing {{ page.extra.entry_count }} of {{ page.extra.entry_count }} entries</p>
+  </section>
+  {% endif %}
 
   <div class="bib-body">
     {{ page.content | safe }}

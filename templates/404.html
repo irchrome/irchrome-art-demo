@@ -1,20 +1,21 @@
 {% extends "base.html" %}
 
-{% block title %}404 — Страница не найдена · {{ config.title }}{% endblock %}
-{% block description %}Запрошенный адрес не найден на сайте {{ config.title }}.{% endblock %}
+{% block title %}404 — {{ config.title }}{% endblock %}
+{% block description %}The requested URL could not be found on {{ config.title }}.{% endblock %}
 {% block canonical %}{% endblock %}
+{% block hreflang %}{% endblock %}
 
 {% block content %}
 <section class="container page-header" style="padding-block: 6rem;">
-  <p class="eyebrow eyebrow--accent">Ошибка 404</p>
-  <h1 class="page-header__title">Страница не найдена.</h1>
+  <p class="eyebrow eyebrow--accent">{{ trans(key="not_found_eyebrow", lang=lang) }}</p>
+  <h1 class="page-header__title">{{ trans(key="not_found_title", lang=lang) }}</h1>
   <p class="page-header__lead">
-    Запрошенная страница отсутствует. Перейдите в раздел «Серии», «Полевой журнал» или на главную страницу.
+    {{ trans(key="not_found_lead", lang=lang) }}
   </p>
   <div class="hero__actions">
-    <a class="btn btn--primary" href="{{ get_url(path='/') }}">На главную</a>
-    <a class="btn btn--ghost" href="{{ get_url(path='research-archives/') }}">Серии</a>
-    <a class="btn btn--ghost" href="{{ get_url(path='contacts/') }}">Контакты</a>
+    <a class="btn btn--primary" href="{{ get_url(path='/', lang=lang, trailing_slash=true) }}">{{ trans(key="not_found_home", lang=lang) }}</a>
+    <a class="btn btn--ghost" href="{{ get_url(path='research-archives/', lang=lang, trailing_slash=true) }}">{{ trans(key="nav_archives", lang=lang) }}</a>
+    <a class="btn btn--ghost" href="{{ get_url(path='/', lang='ru', trailing_slash=true) }}" hreflang="ru">Русская версия (RU)</a>
   </div>
 </section>
 {% endblock %}

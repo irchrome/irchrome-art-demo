@@ -1,5 +1,5 @@
 +++
 title = "IR & Chrome ART"
-description = "IR & Chrome ART — Инфракрасная и аэрохромная фотография: Археология, история и повседневность."
+description = "Extended-spectrum infrared and IR-Chrome photography by Alexandr Korolev — research archives, essays, and historical timelines."
 template = "index.html"
 +++
